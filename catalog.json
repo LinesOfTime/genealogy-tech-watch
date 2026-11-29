@@ -37200,5 +37200,105 @@
         "https://api.github.com/repos/fmadore/zmo-ai-pipelines/contents/LICENSE?ref=03c49e44e006ffea1c2f33c752f6cac5c27c7fc3"
       ]
     }
+  },
+  {
+    "name": "Strom Research",
+    "url": "https://github.com/ACiDekCZ/strom-research",
+    "section": "ИИ, агенты и поиск",
+    "description": "Локальная исследовательская папка с историей, агентный поиск по архивам, подтверждение решений человеком и экспорт GEDCOM. Поддержка Codex и OpenCode заявлена разработчиком.",
+    "use_case": "На копии дерева проверить сохранение доказательств, отказ от неподтверждённых фактов и экспорт GEDCOM.",
+    "limitations": "README разработчика проверен 29.11.2026; независимых испытаний нет, лицензия и применимость к российским источникам не проверены.",
+    "license": "Не проверена",
+    "license_status": "Требует чтения LICENSE",
+    "priority": "P1",
+    "verification": "README разработчика проверен 29.11.2026; независимых испытаний нет, лицензия и применимость к российским источникам не проверены.",
+    "verified_at": "2026-11-29",
+    "test_status": "Не тестировалось независимо",
+    "source": "https://github.com/ACiDekCZ/strom-research",
+    "status": "Кандидат GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "editorial-2026-11-29-acidekcz/strom-research",
+        "date": "2026-11-29",
+        "change": "Локальная исследовательская папка с историей, агентный поиск по архивам, подтверждение решений человеком и экспорт GEDCOM. Поддержка Codex и OpenCode заявлена разработчиком.",
+        "url": "https://github.com/ACiDekCZ/strom-research",
+        "review_status": "source-linked-not-pipeline-approved",
+        "independent_test": false
+      }
+    ],
+    "origin": "GitHub Watch",
+    "priority_status": "Предварительный",
+    "components": [
+      "Research Workspace",
+      "GEDCOM/data model",
+      "provenance/evidence",
+      "API/MCP"
+    ]
+  },
+  {
+    "name": "Open Archives MCP Server",
+    "url": "https://github.com/coret/openarchieven-mcp-server",
+    "section": "ИИ, агенты и поиск",
+    "description": "MCP/HTTP-сервер на основе OpenAPI для поиска генеалогических записей и транскрипций; структурированные ответы и ссылки на ресурсы. Российское покрытие не подтверждено.",
+    "use_case": "Изучить генерацию инструментов из OpenAPI, пагинацию и передачу ссылок на оригиналы.",
+    "limitations": "README разработчика проверен 29.11.2026; независимых испытаний нет, лицензия и применимость к российским источникам не проверены.",
+    "license": "Не проверена",
+    "license_status": "Требует чтения LICENSE",
+    "priority": "P1",
+    "verification": "README разработчика проверен 29.11.2026; независимых испытаний нет, лицензия и применимость к российским источникам не проверены.",
+    "verified_at": "2026-11-29",
+    "test_status": "Не тестировалось независимо",
+    "source": "https://github.com/coret/openarchieven-mcp-server",
+    "status": "Кандидат GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "editorial-2026-11-29-coret/openarchieven-mcp-server",
+        "date": "2026-11-29",
+        "change": "MCP/HTTP-сервер на основе OpenAPI для поиска генеалогических записей и транскрипций; структурированные ответы и ссылки на ресурсы. Российское покрытие не подтверждено.",
+        "url": "https://github.com/coret/openarchieven-mcp-server",
+        "review_status": "source-linked-not-pipeline-approved",
+        "independent_test": false
+      }
+    ],
+    "origin": "GitHub Watch",
+    "priority_status": "Предварительный",
+    "components": [
+      "Archive Adapter",
+      "API/MCP",
+      "provenance/evidence"
+    ]
+  },
+  {
+    "name": "Archive Suite",
+    "url": "https://github.com/charlesapetersen/Archive-Suite",
+    "section": "Источники, OCR и архивы",
+    "description": "Три приложения macOS: OCR и каталогизация PDF, чтение и поиск, заметки с устойчивыми ссылками на страницы. По README доступна сборка из исходников, публичный DMG пока отсутствует.",
+    "use_case": "Изучить контракты метаданных и устойчивых ссылок; Windows-совместимость и качество исторической кириллицы не подтверждены.",
+    "limitations": "README разработчика проверен 29.11.2026; независимых испытаний нет, лицензия и применимость к российским источникам не проверены.",
+    "license": "Не проверена",
+    "license_status": "Требует чтения LICENSE",
+    "priority": "P1",
+    "verification": "README разработчика проверен 29.11.2026; независимых испытаний нет, лицензия и применимость к российским источникам не проверены.",
+    "verified_at": "2026-11-29",
+    "test_status": "Не тестировалось независимо",
+    "source": "https://github.com/charlesapetersen/Archive-Suite",
+    "status": "Кандидат GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "editorial-2026-11-29-charlesapetersen/archive-suite",
+        "date": "2026-11-29",
+        "change": "Три приложения macOS: OCR и каталогизация PDF, чтение и поиск, заметки с устойчивыми ссылками на страницы. По README доступна сборка из исходников, публичный DMG пока отсутствует.",
+        "url": "https://github.com/charlesapetersen/Archive-Suite",
+        "review_status": "source-linked-not-pipeline-approved",
+        "independent_test": false
+      }
+    ],
+    "origin": "GitHub Watch",
+    "priority_status": "Предварительный",
+    "components": [
+      "OCR/HTR",
+      "Research Workspace",
+      "provenance/evidence"
+    ]
   }
 ]
