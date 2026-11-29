@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Доказательное агентное исследование, архивный MCP и локальная обработка документов",
+    "summary": "Три проекта проверены по README разработчиков 29 ноября; дата обнаружения, не дата релиза. Независимые испытания и проверка лицензий не проводились. Приоритеты предварительные.",
+    "items": [
+      {
+        "repo": "ACiDekCZ/strom-research",
+        "priority": "P1",
+        "change": "Локальная папка исследования с историей, агентный поиск по архивам, подтверждение решений человеком и экспорт GEDCOM. Поддержка Codex и OpenCode заявлена разработчиком.",
+        "link": "https://github.com/ACiDekCZ/strom-research",
+        "components": "Research Workspace · GEDCOM/data model · provenance/evidence · API/MCP",
+        "action": "На копии дерева проверить сохранение доказательств, отказ от неподтверждённых фактов и экспорт GEDCOM."
+      },
+      {
+        "repo": "coret/openarchieven-mcp-server",
+        "priority": "P1",
+        "change": "MCP/HTTP-сервер на основе OpenAPI для поиска генеалогических записей и транскрипций; структурированные ответы и ссылки на ресурсы. Российское покрытие не подтверждено.",
+        "link": "https://github.com/coret/openarchieven-mcp-server",
+        "components": "Archive Adapter · API/MCP · provenance/evidence",
+        "action": "Изучить генерацию инструментов из OpenAPI, пагинацию и передачу ссылок на оригиналы."
+      },
+      {
+        "repo": "charlesapetersen/Archive-Suite",
+        "priority": "P1",
+        "change": "Три приложения macOS: OCR и каталогизация PDF, чтение и поиск, заметки с устойчивыми ссылками на страницы. По README доступна сборка из исходников, публичный DMG пока отсутствует.",
+        "link": "https://github.com/charlesapetersen/Archive-Suite",
+        "components": "OCR/HTR · Research Workspace · provenance/evidence",
+        "action": "Изучить контракты метаданных и устойчивых ссылок; Windows-совместимость и качество исторической кириллицы не подтверждены."
+      }
+    ]
+  },
+  {
     "date": "2026-11-25",
     "title": "Автономные архивы, архивный MCP и локальное рабочее пространство; локальный OCR",
     "summary": "Четыре кандидата для мониторинга; не обязательно новые релизы. Независимые испытания не проводились.",
