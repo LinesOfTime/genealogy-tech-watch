@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "2ac5a00dab8ca9319acef3b773eedaa43f0c8d7b2ec8513b775b01795014e97b",
+  "source_hash": "796cd0357addee5c5b2688b76e002fb9511a6b253f44930b30ef1edfcc9a498e",
   "tasks": [
     {
       "id": "transcribe",
@@ -1128,14 +1128,14 @@
       ],
       "practical_priority": {
         "project": "ai-riksarkivet/ra-mcp",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-01",
         "method_version": "2026-11-04",
         "role": "Архивный MCP/CLI",
         "task": "Искать транскрибированные шведские документы",
         "scope": "Швеция; коллекции Riksarkivet, покрытие не равно всему архиву",
         "input_output": "Имя/место → найденная страница и транскрипция",
-        "rationale": "Удалённый endpoint и поддержка клиента требуют проверки; AI/HTR-текст сверять со сканом.",
-        "pilot": "Найти заранее известную страницу по имени и месту, сохранить архивный шифр и сверить чтение с изображением.",
+        "rationale": "Шаблон машиночитаемого описания архивного адаптера и исторической географии.; оценка основана на чтении источников, не испытании.",
+        "pilot": "Сопоставить новый Skill с требованиями российских архивных адаптеров.",
         "recheck_trigger": "Если endpoint недоступен или нужная коллекция не покрыта — уточнить доступ.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -1146,10 +1146,10 @@
           "https://api.github.com/repos/AI-Riksarkivet/ra-mcp/contents/LICENSE?ref=e4b739c35a2b16be87348e7433e56d13a0d5d157"
         ],
         "priority": "P1",
-        "previous_priority": "Не оценён",
+        "previous_priority": "P1",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-01T09:50:10.321334+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -1216,14 +1216,14 @@
       ],
       "practical_priority": {
         "project": "ai-riksarkivet/ra-mcp",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-01",
         "method_version": "2026-11-04",
         "role": "Архивный MCP/CLI",
         "task": "Искать транскрибированные шведские документы",
         "scope": "Швеция; коллекции Riksarkivet, покрытие не равно всему архиву",
         "input_output": "Имя/место → найденная страница и транскрипция",
-        "rationale": "Удалённый endpoint и поддержка клиента требуют проверки; AI/HTR-текст сверять со сканом.",
-        "pilot": "Найти заранее известную страницу по имени и месту, сохранить архивный шифр и сверить чтение с изображением.",
+        "rationale": "Шаблон машиночитаемого описания архивного адаптера и исторической географии.; оценка основана на чтении источников, не испытании.",
+        "pilot": "Сопоставить новый Skill с требованиями российских архивных адаптеров.",
         "recheck_trigger": "Если endpoint недоступен или нужная коллекция не покрыта — уточнить доступ.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -1234,10 +1234,10 @@
           "https://api.github.com/repos/AI-Riksarkivet/ra-mcp/contents/LICENSE?ref=e4b739c35a2b16be87348e7433e56d13a0d5d157"
         ],
         "priority": "P1",
-        "previous_priority": "Не оценён",
+        "previous_priority": "P1",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-01T09:50:10.321334+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -1288,7 +1288,25 @@
           "basis": "Компонент каталога"
         }
       ],
-      "practical_priority": null,
+      "practical_priority": {
+        "priority": "P2",
+        "previous_priority": "Не оценён",
+        "project": "ai-riksarkivet/workbench",
+        "reviewed_on": "2026-12-01",
+        "rationale": "Образец разделения черновой, проверенной и опубликованной индексации для UNO.; оценка основана на чтении источников, не испытании.",
+        "pilot": "Проверить архитектурную схему публикации на небольшом локальном наборе записей.",
+        "review_status": "approved",
+        "approved_at": "2026-12-01T09:50:10.321334+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "source_urls": [
+          "https://github.com/AI-Riksarkivet/workbench/commit/a0d1c714899005ecd29b789523b869ea446d3100",
+          "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/PUBLISHED-LABELS.md",
+          "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/adr/0038-a-publish-writes-to-the-workbenchs-own-warehouse-in-keyed-batches.md"
+        ],
+        "independent_test": false,
+        "evidence_level": "E1",
+        "origin_discovery_id": "github:ai-riksarkivet/workbench:watch-2026-12-01-a0d1c71"
+      },
       "role": {
         "id": "unknown",
         "label": "Роль требует уточнения",
@@ -1348,7 +1366,25 @@
           "basis": "Компонент каталога"
         }
       ],
-      "practical_priority": null,
+      "practical_priority": {
+        "priority": "P2",
+        "previous_priority": "Не оценён",
+        "project": "ai-riksarkivet/workbench",
+        "reviewed_on": "2026-12-01",
+        "rationale": "Образец разделения черновой, проверенной и опубликованной индексации для UNO.; оценка основана на чтении источников, не испытании.",
+        "pilot": "Проверить архитектурную схему публикации на небольшом локальном наборе записей.",
+        "review_status": "approved",
+        "approved_at": "2026-12-01T09:50:10.321334+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "source_urls": [
+          "https://github.com/AI-Riksarkivet/workbench/commit/a0d1c714899005ecd29b789523b869ea446d3100",
+          "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/PUBLISHED-LABELS.md",
+          "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/adr/0038-a-publish-writes-to-the-workbenchs-own-warehouse-in-keyed-batches.md"
+        ],
+        "independent_test": false,
+        "evidence_level": "E1",
+        "origin_discovery_id": "github:ai-riksarkivet/workbench:watch-2026-12-01-a0d1c71"
+      },
       "role": {
         "id": "unknown",
         "label": "Роль требует уточнения",
@@ -1408,7 +1444,25 @@
           "basis": "Компонент каталога"
         }
       ],
-      "practical_priority": null,
+      "practical_priority": {
+        "priority": "P2",
+        "previous_priority": "Не оценён",
+        "project": "ai-riksarkivet/workbench",
+        "reviewed_on": "2026-12-01",
+        "rationale": "Образец разделения черновой, проверенной и опубликованной индексации для UNO.; оценка основана на чтении источников, не испытании.",
+        "pilot": "Проверить архитектурную схему публикации на небольшом локальном наборе записей.",
+        "review_status": "approved",
+        "approved_at": "2026-12-01T09:50:10.321334+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "source_urls": [
+          "https://github.com/AI-Riksarkivet/workbench/commit/a0d1c714899005ecd29b789523b869ea446d3100",
+          "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/PUBLISHED-LABELS.md",
+          "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/adr/0038-a-publish-writes-to-the-workbenchs-own-warehouse-in-keyed-batches.md"
+        ],
+        "independent_test": false,
+        "evidence_level": "E1",
+        "origin_discovery_id": "github:ai-riksarkivet/workbench:watch-2026-12-01-a0d1c71"
+      },
       "role": {
         "id": "unknown",
         "label": "Роль требует уточнения",
@@ -18949,6 +19003,199 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "places",
+      "project": "artemray/janka",
+      "url": "https://github.com/artemray/Janka",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "artemray/janka",
+          "field": "use_case",
+          "excerpt": "Сравнить архитектуру приходских карточек и поиска с UNO и генеалогическим кабинетом.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "artemray/janka",
+          "field": "components",
+          "excerpt": "Archive Adapter · Indexer · Place Resolver/АТД · Research Workspace",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "artemray/janka",
+          "field": "editorial_use_case",
+          "excerpt": "Сравнить архитектуру приходских карточек и поиска с UNO и генеалогическим кабинетом.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Региональная генеалогическая информационная система"
+        }
+      },
+      "purpose": "Региональная система публикации индексов исторических документов Беларуси.",
+      "use_case": "Сравнить архитектуру приходских карточек и поиска с UNO и генеалогическим кабинетом.",
+      "license": "Не установлено",
+      "limitations": "Не подтверждены права на повторное использование, качество индексов и полнота охвата.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проверьте историческое название, нужный год и административную принадлежность по источнику. Совпадение современного названия не подтверждает место события."
+    },
+    {
+      "task": "research",
+      "project": "artemray/janka",
+      "url": "https://github.com/artemray/Janka",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "artemray/janka",
+          "field": "components",
+          "excerpt": "Archive Adapter · Indexer · Place Resolver/АТД · Research Workspace",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Региональная генеалогическая информационная система"
+        }
+      },
+      "purpose": "Региональная система публикации индексов исторических документов Беларуси.",
+      "use_case": "Сравнить архитектуру приходских карточек и поиска с UNO и генеалогическим кабинетом.",
+      "license": "Не установлено",
+      "limitations": "Не подтверждены права на повторное использование, качество индексов и полнота охвата.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "transcribe",
+      "project": "13fragments/kurrent-pages",
+      "url": "https://github.com/13fragments/kurrent-pages",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "13fragments/kurrent-pages",
+          "field": "description",
+          "excerpt": "Методика сравнительной оценки HTR исторических немецких документов.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "13fragments/kurrent-pages",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "13fragments/kurrent-pages",
+          "field": "editorial_summary",
+          "excerpt": "Методика сравнительной оценки HTR исторических немецких документов.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "data",
+        "label": "Наборы данных и примеры",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский benchmark"
+        }
+      },
+      "purpose": "Методика сравнительной оценки HTR исторических немецких документов.",
+      "use_case": "Разработать сопоставимый протокол оценки исторической кириллицы.",
+      "license": "Не установлено",
+      "limitations": "Закрытый эталон; лицензии отдельных материалов и переносимость требуют проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "leiverkus/research-superpowers",
+      "url": "https://github.com/leiverkus/research-superpowers",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "leiverkus/research-superpowers",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский агентный инструментарий"
+        }
+      },
+      "purpose": "Исследовательские инструменты, включающие автоматический аудит цитат.",
+      "use_case": "Проверять связь цитат с конкретными страницами и фиксировать неопределенность.",
+      "license": "Не установлено",
+      "limitations": "Не подтверждена пригодность для архивных сканов на русском языке.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "agents",
+      "project": "leiverkus/research-superpowers",
+      "url": "https://github.com/leiverkus/research-superpowers",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "leiverkus/research-superpowers",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский агентный инструментарий"
+        }
+      },
+      "purpose": "Исследовательские инструменты, включающие автоматический аудит цитат.",
+      "use_case": "Проверять связь цитат с конкретными страницами и фиксировать неопределенность.",
+      "license": "Не установлено",
+      "limitations": "Не подтверждена пригодность для архивных сканов на русском языке.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
     }
   ]
 }

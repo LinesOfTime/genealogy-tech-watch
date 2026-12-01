@@ -17176,6 +17176,39 @@
         "reviewer": "Пользователь: явное поручение в чате завершить публикацию четырёх перечисленных проектов в PR #13; проверка первоисточников выполнена Codex",
         "reviewed_at": "2026-10-28T17:30:49.142091+00:00",
         "reviewed_content_hash": "229befe1240eb1e523ba3a8344dc66a9816bc92ab2c59dcf018fd5d9960f62f4"
+      },
+      {
+        "discovery_id": "github:ai-riksarkivet/ra-mcp:watch-2026-12-01-524eaef",
+        "date": "2026-11-30",
+        "change": "Новый Skill /apis Национального архива Швеции описывает прямой доступ к Search API, IIIF, OAI-PMH, linked data, TORA и каталогу данных.",
+        "previous_state": "Архивный MCP и ранее известные Skills",
+        "new_state": "Добавлено руководство прямых API для массовой работы и задач вне MCP с правилами цитирования и сетевого доступа.",
+        "significance_reason": "Шаблон машиночитаемого описания архивного адаптера и исторической географии.",
+        "source_urls": [
+          {
+            "type": "commit",
+            "url": "https://github.com/AI-Riksarkivet/ra-mcp/commit/524eaef8d753f62805a695e92e5e92d309eb33b5"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/AI-Riksarkivet/ra-mcp/blob/524eaef8d753f62805a695e92e5e92d309eb33b5/plugins/ra-mcp-tools/skills/apis/SKILL.md"
+          }
+        ],
+        "url": "https://github.com/AI-Riksarkivet/ra-mcp/commit/524eaef8d753f62805a695e92e5e92d309eb33b5",
+        "claims_vs_verified": {
+          "verified": "Проверены указанные файлы и метаданные коммита на GitHub.",
+          "author_claims": "Наличие документации подтверждено; работоспособность API не проверялась.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Не проверены доступность API и покрытие источников"
+        ],
+        "license": "Не установлено в этом проходе",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-01T09:50:10.321334+00:00",
+        "reviewed_content_hash": "9a5368a31847aa27650268ada1ae6e6414970fbac4d15c13fe733fdf8c7582ee"
       }
     ],
     "editorial_summary": "MCP-сервер и CLI для поиска и просмотра материалов Национального архива Швеции. Документация разделяет поиск метаданных, оцифрованные изображения, AI-транскрипции и дополнительные наборы данных.",
@@ -17233,14 +17266,14 @@
     },
     "practical_priority": {
       "project": "ai-riksarkivet/ra-mcp",
-      "reviewed_on": "2026-11-04",
+      "reviewed_on": "2026-12-01",
       "method_version": "2026-11-04",
       "role": "Архивный MCP/CLI",
       "task": "Искать транскрибированные шведские документы",
       "scope": "Швеция; коллекции Riksarkivet, покрытие не равно всему архиву",
       "input_output": "Имя/место → найденная страница и транскрипция",
-      "rationale": "Удалённый endpoint и поддержка клиента требуют проверки; AI/HTR-текст сверять со сканом.",
-      "pilot": "Найти заранее известную страницу по имени и месту, сохранить архивный шифр и сверить чтение с изображением.",
+      "rationale": "Шаблон машиночитаемого описания архивного адаптера и исторической географии.; оценка основана на чтении источников, не испытании.",
+      "pilot": "Сопоставить новый Skill с требованиями российских архивных адаптеров.",
       "recheck_trigger": "Если endpoint недоступен или нужная коллекция не покрыта — уточнить доступ.",
       "evidence_level": "E1",
       "independent_test": false,
@@ -17251,10 +17284,10 @@
         "https://api.github.com/repos/AI-Riksarkivet/ra-mcp/contents/LICENSE?ref=e4b739c35a2b16be87348e7433e56d13a0d5d157"
       ],
       "priority": "P1",
-      "previous_priority": "Не оценён",
+      "previous_priority": "P1",
       "review_status": "approved",
-      "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-      "approved_at": "2026-11-04T18:26:40.963239+00:00",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-01T09:50:10.321334+00:00",
       "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
     }
   },
@@ -19965,6 +19998,43 @@
         "reviewer": "GitHub @LinesOfTime",
         "reviewed_at": "2026-11-18T17:04:23.602625+00:00",
         "reviewed_content_hash": "f227fa893995eab6859be5ac60663149ef1e33d111043da505fd9c30186cbe62"
+      },
+      {
+        "discovery_id": "github:ai-riksarkivet/workbench:watch-2026-12-01-a0d1c71",
+        "date": "2026-11-30",
+        "change": "Workbench: публикация утвержденной разметки в отдельную таблицу с происхождением данных и возобновлением пакетной записи.",
+        "previous_state": "Черновики и публикация разметки в Lance",
+        "new_state": "ADR 0038 и спецификация опубликованных меток описывают собственное хранилище, идемпотентные пакеты и сохранение provenance.",
+        "significance_reason": "Образец разделения черновой, проверенной и опубликованной индексации для UNO.",
+        "source_urls": [
+          {
+            "type": "commit",
+            "url": "https://github.com/AI-Riksarkivet/workbench/commit/a0d1c714899005ecd29b789523b869ea446d3100"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/PUBLISHED-LABELS.md"
+          },
+          {
+            "type": "ADR",
+            "url": "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/adr/0038-a-publish-writes-to-the-workbenchs-own-warehouse-in-keyed-batches.md"
+          }
+        ],
+        "url": "https://github.com/AI-Riksarkivet/workbench/commit/a0d1c714899005ecd29b789523b869ea446d3100",
+        "claims_vs_verified": {
+          "verified": "Проверены указанные файлы и метаданные коммита на GitHub.",
+          "author_claims": "Документация и изменения исходников подтверждены; производственная надежность не проверялась.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Зависимости от инфраструктуры и права не проверены"
+        ],
+        "license": "Не установлено в этом проходе",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-01T09:50:10.321334+00:00",
+        "reviewed_content_hash": "60a2356aa7970c801353b3b22af4679f110fe2b7940498206628c4927c968636"
       }
     ],
     "editorial_summary": "Workbench: просмотр, поиск, ручная разметка и запуск модельных конвейеров над архивными наборами данных, включая озеро данных rask.",
@@ -20030,7 +20100,26 @@
           "value": "Workbench: просмотр, поиск, ручная разметка и запуск модельных конвейеров над архивными наборами данных, включая озеро данных rask."
         }
       }
-    ]
+    ],
+    "practical_priority": {
+      "priority": "P2",
+      "previous_priority": "Не оценён",
+      "project": "ai-riksarkivet/workbench",
+      "reviewed_on": "2026-12-01",
+      "rationale": "Образец разделения черновой, проверенной и опубликованной индексации для UNO.; оценка основана на чтении источников, не испытании.",
+      "pilot": "Проверить архитектурную схему публикации на небольшом локальном наборе записей.",
+      "review_status": "approved",
+      "approved_at": "2026-12-01T09:50:10.321334+00:00",
+      "approved_by": "GitHub @LinesOfTime",
+      "source_urls": [
+        "https://github.com/AI-Riksarkivet/workbench/commit/a0d1c714899005ecd29b789523b869ea446d3100",
+        "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/PUBLISHED-LABELS.md",
+        "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/adr/0038-a-publish-writes-to-the-workbenchs-own-warehouse-in-keyed-batches.md"
+      ],
+      "independent_test": false,
+      "evidence_level": "E1",
+      "origin_discovery_id": "github:ai-riksarkivet/workbench:watch-2026-12-01-a0d1c71"
+    }
   },
   "nbadino/tabularium": {
     "watch_events": [
@@ -20807,6 +20896,235 @@
         {
           "type": "README",
           "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "artemray/janka": {
+    "watch_events": [
+      {
+        "discovery_id": "github:artemray/janka:watch-2026-12-01-e5ad797",
+        "date": "2026-12-01",
+        "change": "Янка — региональная система приходских индексов Беларуси, карта, поиск по историческим документам, выгрузки и готовый поисковый индекс.",
+        "previous_state": "Отсутствует в каталоге",
+        "new_state": "Обнаружена действующая система с поиском по метрическим книгам, ревизиям и инвентарям; 79 карточек приходов, 69 с ненулевой статистикой; сумма счетчиков крещений, браков и погребений 127261.",
+        "significance_reason": "Практический пример публикации индексов и исторической географии бывшей Российской империи.",
+        "source_urls": [
+          {
+            "type": "commit",
+            "url": "https://github.com/artemray/Janka/commit/e5ad7971052220f51423b21234d12fcce93790d3"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/README.md"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/data/places.json"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/assets/js/poisk.js"
+          }
+        ],
+        "url": "https://github.com/artemray/Janka/commit/e5ad7971052220f51423b21234d12fcce93790d3",
+        "claims_vs_verified": {
+          "verified": "Проверены указанные файлы и метаданные коммита на GitHub.",
+          "author_claims": "Статистика вычислена по полям JSON, не является числом уникальных людей.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Лицензия кода и данных не установлена",
+          "Работа интерфейса не проверена"
+        ],
+        "license": "Не установлено",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-01T09:50:10.321334+00:00",
+        "reviewed_content_hash": "e33c7aafea3a13cebbc49544803d958ab6234e43ea58b5acaba01b1b88b4356d"
+      }
+    ],
+    "editorial_summary": "Региональная система публикации индексов исторических документов Беларуси.",
+    "editorial_use_case": "Сравнить архитектуру приходских карточек и поиска с UNO и генеалогическим кабинетом.",
+    "editorial_limitations": "Не подтверждены права на повторное использование, качество индексов и полнота охвата.",
+    "project_type": "Региональная генеалогическая информационная система",
+    "license": "Не установлено",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-01",
+    "source_evidence": "https://github.com/artemray/Janka/commit/e5ad7971052220f51423b21234d12fcce93790d3",
+    "maturity": "Публичный проект с данными и исходным кодом; поиск в браузере не тестировался.",
+    "profile_provenance": {
+      "discovery_id": "github:artemray/janka:watch-2026-12-01-e5ad797",
+      "reviewed_content_hash": "e33c7aafea3a13cebbc49544803d958ab6234e43ea58b5acaba01b1b88b4356d",
+      "source_urls": [
+        {
+          "type": "commit",
+          "url": "https://github.com/artemray/Janka/commit/e5ad7971052220f51423b21234d12fcce93790d3"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/README.md"
+        },
+        {
+          "type": "commit",
+          "url": "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/data/places.json"
+        },
+        {
+          "type": "commit",
+          "url": "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/assets/js/poisk.js"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "13fragments/kurrent-pages": {
+    "watch_events": [
+      {
+        "discovery_id": "github:13fragments/kurrent-pages:watch-2026-12-01-7ae6f4c",
+        "date": "2026-12-01",
+        "change": "Kurrent Pages — benchmark исторического немецкого письма с дипломатической транскрипцией, CER и отдельными показателями выдуманного текста и отказов.",
+        "previous_state": "Отсутствует в каталоге",
+        "new_state": "Документирована оценка Kurrent, Sütterlin и Fraktur; закрытый эталон на 53 страницах по описанию авторов.",
+        "significance_reason": "Методика оценки HTR полезна для русских метрических книг и ревизий.",
+        "source_urls": [
+          {
+            "type": "commit",
+            "url": "https://github.com/13fragments/kurrent-pages/commit/7ae6f4c5a2ec74e4b3f349f7a93f5bc8f8cf7463"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/13fragments/kurrent-pages/blob/7ae6f4c5a2ec74e4b3f349f7a93f5bc8f8cf7463/README.md"
+          }
+        ],
+        "url": "https://github.com/13fragments/kurrent-pages/commit/7ae6f4c5a2ec74e4b3f349f7a93f5bc8f8cf7463",
+        "claims_vs_verified": {
+          "verified": "Проверены указанные файлы и метаданные коммита на GitHub.",
+          "author_claims": "Размер эталона и процедура двойного ввода сообщены авторами; не проверены независимо.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Закрытый эталон",
+          "Переносимость на кириллицу неизвестна"
+        ],
+        "license": "Не установлено",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-01T09:50:10.321334+00:00",
+        "reviewed_content_hash": "3f03da0a244ee3ae09c79eed1a37c7ecb698ad289b76c7deb61f653734175fd8"
+      }
+    ],
+    "editorial_summary": "Методика сравнительной оценки HTR исторических немецких документов.",
+    "editorial_use_case": "Разработать сопоставимый протокол оценки исторической кириллицы.",
+    "editorial_limitations": "Закрытый эталон; лицензии отдельных материалов и переносимость требуют проверки.",
+    "project_type": "Исследовательский benchmark",
+    "license": "Не установлено",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-01",
+    "source_evidence": "https://github.com/13fragments/kurrent-pages/commit/7ae6f4c5a2ec74e4b3f349f7a93f5bc8f8cf7463",
+    "maturity": "Исследовательский benchmark; эталон закрыт",
+    "profile_provenance": {
+      "discovery_id": "github:13fragments/kurrent-pages:watch-2026-12-01-7ae6f4c",
+      "reviewed_content_hash": "3f03da0a244ee3ae09c79eed1a37c7ecb698ad289b76c7deb61f653734175fd8",
+      "source_urls": [
+        {
+          "type": "commit",
+          "url": "https://github.com/13fragments/kurrent-pages/commit/7ae6f4c5a2ec74e4b3f349f7a93f5bc8f8cf7463"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/13fragments/kurrent-pages/blob/7ae6f4c5a2ec74e4b3f349f7a93f5bc8f8cf7463/README.md"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "leiverkus/research-superpowers": {
+    "watch_events": [
+      {
+        "discovery_id": "github:leiverkus/research-superpowers:watch-2026-12-01-e66c3a6",
+        "date": "2026-12-01",
+        "change": "Research Superpowers — проверка цитат с учетом перевода, повторов на разных страницах и отсутствующего текстового слоя PDF.",
+        "previous_state": "Отсутствует в каталоге",
+        "new_state": "В коммите документированы исправления проверки цитат; раздел Unreleased, номер релиза не подтвержден.",
+        "significance_reason": "Различение неподтвержденной цитаты и недоступного для проверки скана важно для генеалогических доказательств.",
+        "source_urls": [
+          {
+            "type": "commit",
+            "url": "https://github.com/leiverkus/research-superpowers/commit/e66c3a604f91b64f6dfd1efe3b2af84b261f31a9"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/leiverkus/research-superpowers/blob/e66c3a604f91b64f6dfd1efe3b2af84b261f31a9/CHANGELOG.md"
+          }
+        ],
+        "url": "https://github.com/leiverkus/research-superpowers/commit/e66c3a604f91b64f6dfd1efe3b2af84b261f31a9",
+        "claims_vs_verified": {
+          "verified": "Проверены указанные файлы и метаданные коммита на GitHub.",
+          "author_claims": "Снижение предупреждений с 27 до 18 — авторское наблюдение, не независимый тест.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Версия релиза не подтверждена",
+          "Поддержка русских цитат и сканов не проверена"
+        ],
+        "license": "Не установлено",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-01T09:50:10.321334+00:00",
+        "reviewed_content_hash": "c714fd05f6d563b30db34993c919d3c1c01beddf9f9f81337f01cd0b7b24ada3"
+      }
+    ],
+    "editorial_summary": "Исследовательские инструменты, включающие автоматический аудит цитат.",
+    "editorial_use_case": "Проверять связь цитат с конкретными страницами и фиксировать неопределенность.",
+    "editorial_limitations": "Не подтверждена пригодность для архивных сканов на русском языке.",
+    "project_type": "Исследовательский агентный инструментарий",
+    "license": "Не установлено",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-01",
+    "source_evidence": "https://github.com/leiverkus/research-superpowers/commit/e66c3a604f91b64f6dfd1efe3b2af84b261f31a9",
+    "maturity": "Набор исследовательских инструментов; не тестировался",
+    "profile_provenance": {
+      "discovery_id": "github:leiverkus/research-superpowers:watch-2026-12-01-e66c3a6",
+      "reviewed_content_hash": "c714fd05f6d563b30db34993c919d3c1c01beddf9f9f81337f01cd0b7b24ada3",
+      "source_urls": [
+        {
+          "type": "commit",
+          "url": "https://github.com/leiverkus/research-superpowers/commit/e66c3a604f91b64f6dfd1efe3b2af84b261f31a9"
+        },
+        {
+          "type": "commit",
+          "url": "https://github.com/leiverkus/research-superpowers/blob/e66c3a604f91b64f6dfd1efe3b2af84b261f31a9/CHANGELOG.md"
         }
       ],
       "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"

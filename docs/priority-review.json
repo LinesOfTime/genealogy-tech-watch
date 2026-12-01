@@ -2,18 +2,18 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 211,
+    "total": 214,
     "priorities": {
       "P3": 3,
-      "P2": 93,
-      "P1": 80,
+      "P2": 94,
+      "P1": 82,
       "Не оценён": 35
     },
     "states": {
       "reference_issue": 3,
       "missing": 22,
       "changed": 0,
-      "triaged": 6,
+      "triaged": 9,
       "proposed": 0,
       "approved": 0,
       "practical_approved": 180
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 36,
+    "missing_evaluations": 39,
     "independent_reports": 0
   },
   "states": {
@@ -1396,14 +1396,14 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Сохранены проверяемые источники исходной оценки. Полная сверка текущих условий доступа, лицензии, входа/результата и пилота не выполнена.",
-        "assessment_approved_at": "2026-11-04T18:26:40.963239+00:00",
-        "assessment_reviewed_on": "2026-11-04",
-        "last_substantive_source_check": "2026-11-04",
+        "reason": "После редакционной проверки изменилось основание оценки; нужна новая сверка.",
+        "assessment_approved_at": "2026-12-01T09:50:10.321334+00:00",
+        "assessment_reviewed_on": "2026-12-01",
+        "last_substantive_source_check": "2026-12-01",
         "reviewed_at": "2026-11-09",
         "sources": [
           {
-            "checked_at": "2026-11-04",
+            "checked_at": "2026-12-01",
             "kind": "assessment_basis",
             "urls": [
               "https://api.github.com/repos/AI-Riksarkivet/ra-mcp/contents/README.md?ref=e4b739c35a2b16be87348e7433e56d13a0d5d157",
@@ -1421,6 +1421,14 @@
               "https://raw.githubusercontent.com/AI-Riksarkivet/ra-mcp/09de121b651d77c79d122afad617f98aa35daaa7/docs/how-it-works/data-sources.md",
               "https://raw.githubusercontent.com/AI-Riksarkivet/ra-mcp/09de121b651d77c79d122afad617f98aa35daaa7/LICENSE",
               "https://raw.githubusercontent.com/AI-Riksarkivet/ra-mcp/09de121b651d77c79d122afad617f98aa35daaa7/README.md"
+            ]
+          },
+          {
+            "checked_at": "2026-12-01T09:50:10.321334+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://github.com/AI-Riksarkivet/ra-mcp/commit/524eaef8d753f62805a695e92e5e92d309eb33b5",
+              "https://github.com/AI-Riksarkivet/ra-mcp/blob/524eaef8d753f62805a695e92e5e92d309eb33b5/plugins/ra-mcp-tools/skills/apis/SKILL.md"
             ]
           }
         ],
@@ -1452,9 +1460,9 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": null,
-      "latest_source_review": "2026-10-28",
+      "latest_source_review": "2026-12-01",
       "rationale": "Обоснование оценки отсутствует.",
-      "next_action": "Найти заранее известную страницу по имени и месту, сохранить архивный шифр и сверить чтение с изображением.",
+      "next_action": "Сопоставить новый Skill с требованиями российских архивных адаптеров.",
       "source_urls": [],
       "flags": [],
       "independent_report": null,
@@ -1462,7 +1470,7 @@
       "practical_proposal": {
         "project": "ai-riksarkivet/ra-mcp",
         "review_status": "approved",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-01",
         "method_version": "2026-11-04",
         "previous": {
           "priority": "Не оценён",
@@ -1474,8 +1482,8 @@
         "task": "Искать транскрибированные шведские документы",
         "scope": "Швеция; коллекции Riksarkivet, покрытие не равно всему архиву",
         "input_output": "Имя/место → найденная страница и транскрипция",
-        "rationale": "Удалённый endpoint и поддержка клиента требуют проверки; AI/HTR-текст сверять со сканом.",
-        "pilot": "Найти заранее известную страницу по имени и месту, сохранить архивный шифр и сверить чтение с изображением.",
+        "rationale": "Шаблон машиночитаемого описания архивного адаптера и исторической географии.; оценка основана на чтении источников, не испытании.",
+        "pilot": "Сопоставить новый Skill с требованиями российских архивных адаптеров.",
         "recheck_trigger": "Если endpoint недоступен или нужная коллекция не покрыта — уточнить доступ.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -1485,8 +1493,8 @@
           "https://api.github.com/repos/AI-Riksarkivet/ra-mcp/contents/README.md?ref=e4b739c35a2b16be87348e7433e56d13a0d5d157",
           "https://api.github.com/repos/AI-Riksarkivet/ra-mcp/contents/LICENSE?ref=e4b739c35a2b16be87348e7433e56d13a0d5d157"
         ],
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00"
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-01T09:50:10.321334+00:00"
       }
     },
     {
@@ -1499,12 +1507,21 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Утверждённая практическая оценка отсутствует.",
-        "assessment_approved_at": null,
-        "assessment_reviewed_on": null,
-        "last_substantive_source_check": "2026-11-18",
+        "reason": "Текущие условия пилота и основания оценки полностью не сверены.",
+        "assessment_approved_at": "2026-12-01T09:50:10.321334+00:00",
+        "assessment_reviewed_on": "2026-12-01",
+        "last_substantive_source_check": "2026-12-01",
         "reviewed_at": null,
         "sources": [
+          {
+            "checked_at": "2026-12-01",
+            "kind": "assessment_basis",
+            "urls": [
+              "https://github.com/AI-Riksarkivet/workbench/commit/a0d1c714899005ecd29b789523b869ea446d3100",
+              "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/PUBLISHED-LABELS.md",
+              "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/adr/0038-a-publish-writes-to-the-workbenchs-own-warehouse-in-keyed-batches.md"
+            ]
+          },
           {
             "checked_at": "2026-11-18T17:04:23.602625+00:00",
             "kind": "watch_source_review",
@@ -1513,13 +1530,28 @@
               "https://raw.githubusercontent.com/AI-Riksarkivet/workbench/bcbec0eabcfa79d99921d04583afcbf9132906d7/README.md",
               "https://raw.githubusercontent.com/AI-Riksarkivet/workbench/bcbec0eabcfa79d99921d04583afcbf9132906d7/LICENSE"
             ]
+          },
+          {
+            "checked_at": "2026-12-01T09:50:10.321334+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://github.com/AI-Riksarkivet/workbench/commit/a0d1c714899005ecd29b789523b869ea446d3100",
+              "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/PUBLISHED-LABELS.md",
+              "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/adr/0038-a-publish-writes-to-the-workbenchs-own-warehouse-in-keyed-batches.md"
+            ]
           }
         ],
         "pending_proposal": null,
-        "evidence_level": null,
-        "assessment_sources": []
+        "evidence_level": "E1",
+        "assessment_sources": [
+          "https://github.com/AI-Riksarkivet/workbench/commit/a0d1c714899005ecd29b789523b869ea446d3100",
+          "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/PUBLISHED-LABELS.md",
+          "https://github.com/AI-Riksarkivet/workbench/blob/a0d1c714899005ecd29b789523b869ea446d3100/docs/adr/0038-a-publish-writes-to-the-workbenchs-own-warehouse-in-keyed-batches.md"
+        ]
       },
-      "practical_priority": null,
+      "practical_priority": {
+        "priority": "P2"
+      },
       "priority_original": "Не оценён",
       "state": "missing",
       "legacy_state": "missing",
@@ -1538,7 +1570,7 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": null,
-      "latest_source_review": "2026-11-18",
+      "latest_source_review": "2026-12-01",
       "rationale": "Обоснование оценки отсутствует.",
       "next_action": "Выбрать задачу и роль проекта; проверить первоисточники и условия небольшой пробы до назначения приоритета.",
       "source_urls": [],
@@ -22756,6 +22788,179 @@
           "file": "docs/research.json",
           "field": "project_type",
           "excerpt": "Локальный парсер документов и OCR"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-01",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "artemray/janka",
+      "url": "https://github.com/artemray/Janka",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-01",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-01T09:50:10.321334+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://github.com/artemray/Janka/commit/e5ad7971052220f51423b21234d12fcce93790d3",
+              "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/README.md",
+              "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/data/places.json",
+              "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/assets/js/poisk.js"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Региональная генеалогическая информационная система"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-01",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "13fragments/kurrent-pages",
+      "url": "https://github.com/13fragments/kurrent-pages",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-01",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-01T09:50:10.321334+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://github.com/13fragments/kurrent-pages/commit/7ae6f4c5a2ec74e4b3f349f7a93f5bc8f8cf7463",
+              "https://github.com/13fragments/kurrent-pages/blob/7ae6f4c5a2ec74e4b3f349f7a93f5bc8f8cf7463/README.md"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "data",
+        "label": "Наборы данных и примеры",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский benchmark"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-01",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "leiverkus/research-superpowers",
+      "url": "https://github.com/leiverkus/research-superpowers",
+      "legacy_priority": "P2",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-01",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-01T09:50:10.321334+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://github.com/leiverkus/research-superpowers/commit/e66c3a604f91b64f6dfd1efe3b2af84b261f31a9",
+              "https://github.com/leiverkus/research-superpowers/blob/e66c3a604f91b64f6dfd1efe3b2af84b261f31a9/CHANGELOG.md"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский агентный инструментарий"
         }
       },
       "evidence_level": null,

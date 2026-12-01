@@ -59,5 +59,10 @@
   "github:knuckles-team/gramps-mcp:3e91c26feaadf3bb0ff49c0b19b1fb8f806d8270": "ac4b92acba9ef98310691f555251bb007265456cb3c7fe94e62ef996c157e9dc",
   "github:wyrdsekai/researchzosho:4a8ed0651996eacd32819204374e8b85e6bd7c43": "492b2e1c4b457bcb0acabac11b8f07964a3baecf28f6baaf279d054a34683bce",
   "github:igormel81/gene_archive:b6c445c3aed8a265542b99f77ae73970d50f748b": "d6e8acc07679f20ce66e4fe96f248d5c896880b24635b71826d0bff2275c24a1",
-  "github:run-llama/liteparse:reconcile-2026-11-25": "0fd5b5b6d6d74f94726cd1f3a815a621c74d46e7a2a51205cbce5b9ef3656453"
+  "github:run-llama/liteparse:reconcile-2026-11-25": "0fd5b5b6d6d74f94726cd1f3a815a621c74d46e7a2a51205cbce5b9ef3656453",
+  "github:artemray/janka:watch-2026-12-01-e5ad797": "e33c7aafea3a13cebbc49544803d958ab6234e43ea58b5acaba01b1b88b4356d",
+  "github:13fragments/kurrent-pages:watch-2026-12-01-7ae6f4c": "3f03da0a244ee3ae09c79eed1a37c7ecb698ad289b76c7deb61f653734175fd8",
+  "github:leiverkus/research-superpowers:watch-2026-12-01-e66c3a6": "c714fd05f6d563b30db34993c919d3c1c01beddf9f9f81337f01cd0b7b24ada3",
+  "github:ai-riksarkivet/ra-mcp:watch-2026-12-01-524eaef": "9a5368a31847aa27650268ada1ae6e6414970fbac4d15c13fe733fdf8c7582ee",
+  "github:ai-riksarkivet/workbench:watch-2026-12-01-a0d1c71": "60a2356aa7970c801353b3b22af4679f110fe2b7940498206628c4927c968636"
 }
