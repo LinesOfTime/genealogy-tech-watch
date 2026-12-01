@@ -123,7 +123,17 @@ def build_plan(root, records, edition_date):
                                  approved_by=r['reviewer'])
                 card['practical_priority'] = practical
             else:
-                card['practical_priority'] = proposed
+                # A first review is structured just like later assessments.
+                # Preserve the reviewed event as the source, without inventing a test.
+                card['practical_priority'] = dict(
+                    priority=proposed, previous_priority=previous,
+                    project=card['name'].lower(), reviewed_on=r['reviewed_at'][:10],
+                    rationale=priority_review['reason'], pilot=priority_review['next_action'],
+                    review_status='approved', approved_at=r['reviewed_at'],
+                    approved_by=r['reviewer'],
+                    source_urls=[s['url'] for s in r['source_urls']],
+                    independent_test=False, evidence_level='E1',
+                    origin_discovery_id=r['discovery_id'])
             card['practical_priority_reason'] = priority_review['reason']
             card['practical_priority_next_action'] = priority_review['next_action']
         target = card['url']
