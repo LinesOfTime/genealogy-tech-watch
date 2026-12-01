@@ -14,9 +14,15 @@ VERSION = 'editorial-purpose-v1'
 UNCERTAINTY = re.compile(r'кандидат\w*|возмож\w*|может\b|могут\b|потенциальн\w*|вероятн\w*|предполож\w*', re.I)
 
 
+def is_placeholder(value):
+    """Match an entire unknown-purpose label, never a caveat in real prose."""
+    return isinstance(value, str) and bool(re.fullmatch(
+        r'(?:(?:тип|назначение|описание)\s*:\s*)?(?:не установлен[ао]?|не определ[её]н[ао]?|не указан[ао]?)\s*[.!]?',
+        value.strip(), re.I))
+
+
 def meaningful(value):
-    return isinstance(value, str) and bool(value.strip()) and not re.search(
-        r'не установлен|не определ[её]н|не указан', value, re.I)
+    return isinstance(value, str) and bool(value.strip()) and not is_placeholder(value)
 
 
 def select_purpose(research):
@@ -39,7 +45,7 @@ def restore(catalog, research):
     rows = []
     for card in result:
         old_meta = card.get('description_provenance')
-        targeted = isinstance(card.get('description'), str) and 'не установлен' in card['description'].lower()
+        targeted = is_placeholder(card.get('description'))
         if not targeted and not (isinstance(old_meta, dict) and old_meta.get('migration') == VERSION):
             continue
         key = card['name'].lower()
@@ -77,7 +83,7 @@ def restore(catalog, research):
                          additional_verification_required=True, review_reasons=review_reasons,
                          source_limitations=limitation_lines,
                          project_type_preserved=r.get('project_type')))
-    report = dict(scope='Only descriptions containing «Не установлен», or records restored by this migration',
+    report = dict(scope='Only unknown-purpose placeholder descriptions, or records restored by this migration',
                   independent_research_performed=False, summary=dict(total=len(rows),
                     restored=sum(row['restored'] for row in rows),
                     unresolved=sum(not row['restored'] for row in rows),
