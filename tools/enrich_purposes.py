@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 from apply_changes import encoded,sync_payloads,write_plan,digest_bytes
 from build_task_matches import build
-from restore_descriptions import restore,markdown
+from restore_descriptions import restore,markdown,is_placeholder
 
 
 def enrich(catalog,research,fixes):
@@ -20,7 +20,7 @@ def enrich(catalog,research,fixes):
             if record.get('editorial_summary')!=fix['summary'] or prior[0]['sources']!=fix['sources']:
                 raise ValueError('Conflicting purpose correction: '+key)
             continue
-        if 'не установлен' not in card.get('description','').lower():
+        if not is_placeholder(card.get('description')):
             raise ValueError('Refusing to replace established purpose: '+key)
         if record.get('editorial_summary','').strip():
             raise ValueError('Refusing to replace existing summary: '+key)

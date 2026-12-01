@@ -25,13 +25,26 @@ class PurposeTests(unittest.TestCase):
         altered=copy.deepcopy(new_c);altered[0]['description']='Подмена'
         with self.assertRaises(ValueError):enrich(altered,new_r,fixes)
 
+    def test_refuses_to_replace_a_real_description_with_unknown_license(self):
+        c=[dict(name='a/b',description='Инструмент OCR. Лицензия не установлена.')]
+        r={'a/b':dict(editorial_summary='')}
+        fixes=[dict(project='a/b',summary='Другая цель',sources=['https://example.org/'])]
+        with self.assertRaisesRegex(ValueError,'established purpose'):
+            enrich(c,r,fixes)
+
     def test_real_cohort_keeps_qualifiers_and_other_fields(self):
         c=json.loads((ROOT/'catalog.json').read_text(encoding='utf-8'))
         r=json.loads((ROOT/'docs/research.json').read_text(encoding='utf-8'))
         fixes=json.loads((ROOT/'data/purpose-corrections.json').read_text(encoding='utf-8'))
+        # Verify the original migration independently of newly added projects.
+        historical=json.loads((ROOT/'reports/description-restoration.json').read_text(encoding='utf-8'))
+        names={row['name'].lower() for row in historical['records']}
+        self.assertEqual(len(names),46)
+        c=[card for card in c if card['name'].lower() in names]
+        self.assertEqual(len(c),len(names))
         updated,research,report=enrich(c,r,fixes)
         self.assertEqual(updated,c);self.assertEqual(research,r)
-        self.assertEqual(report['summary']['total'],46)
+        self.assertEqual(report['summary']['total'],len(names))
         self.assertEqual(sum(row['result']=='restored_provisional' for row in report['records']
                              if row['source'] and row['source']['field']=='guide_excerpt'),17)
         self.assertEqual(report['summary']['sources'],{'guide_excerpt':42,'editorial_summary':4})

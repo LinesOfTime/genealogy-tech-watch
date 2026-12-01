@@ -248,7 +248,8 @@ def build_plan(root, records, edition_date):
                        digest_bytes(data)] for name, data in sorted(files.items())}
     for name in dependencies:
         if name not in manifest:manifest[name]=[digest_bytes(before[name]) if before[name] is not None else None]*2
-    plan_hash = digest_bytes(encoded(manifest))
+    # Canonicalize all entries, including evidence dependencies, before hashing.
+    plan_hash = digest_bytes(encoded(dict(sorted(manifest.items()))))
     diff = ''.join(''.join(difflib.unified_diff(
         (before[name] or b'').decode('utf-8').splitlines(True), data.decode('utf-8').splitlines(True),
         fromfile='a/' + name, tofile='b/' + name)) for name, data in files.items())

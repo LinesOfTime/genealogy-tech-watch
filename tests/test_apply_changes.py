@@ -215,6 +215,24 @@ class ApplyTests(unittest.TestCase):
         self.assertEqual(cards[-1]['test_status'], 'Не тестировалось')
         self.assertEqual(cards[0], self.card)
 
+    def test_plan_hash_independent_of_evidence_enumeration_order(self):
+        # The preview and publication may extract the same evidence in different orders.
+        source = self.root / self.record['source_checks'][0]['evidence_file']
+        extra = self.root / 'data/evidence/another.json'
+        extra.write_bytes(source.read_bytes())
+        original_glob = Path.glob
+
+        def reversed_glob(path, pattern):
+            return iter(reversed(list(original_glob(path, pattern))))
+
+        first = self.plan()
+        with patch.object(Path, 'glob', reversed_glob):
+            second = self.plan()
+        self.assertEqual(first['files'], second['files'])
+        self.assertEqual(first['plan_hash'], second['plan_hash'])
+        extra.write_bytes(extra.read_bytes() + b'\n')
+        self.assertNotEqual(first['plan_hash'], self.plan()['plan_hash'])
+
     def test_bad_hash_and_concurrent_edit(self):
         plan = self.plan()
         before = self.snapshot()
