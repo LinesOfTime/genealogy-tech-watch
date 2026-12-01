@@ -12,6 +12,7 @@ function fixture(seed) {
   get('usage-seed').textContent = read('docs/usage-context.json');
   const context = vm.createContext({document:{getElementById:get, title:''}, URL, URLSearchParams, structuredClone,
     location:{search:''}, localStorage:{getItem(){throw Error('Storage must never override published data');},setItem(){throw Error('No persistence');}}, console});
+  vm.runInContext(read('docs/section-data.js'), context);
   vm.runInContext(read('docs/watch-ui.js'), context);
   vm.runInContext(read('docs/catalog-io.js'), context);
   return {get,context};
