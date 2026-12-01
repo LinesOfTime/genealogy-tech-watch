@@ -5153,7 +5153,32 @@
       }
     ],
     "origin": "GitHub Watch",
-    "priority_status": "Предварительный"
+    "priority_status": "Предварительный",
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "ИИ, агенты и поиск",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": null,
+      "reviewed_at": null,
+      "sources": [],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   },
   {
     "name": "cabout-me/gramps-mcp",
@@ -9401,7 +9426,32 @@
       }
     ],
     "origin": "GitHub Watch",
-    "priority_status": "Предварительный"
+    "priority_status": "Предварительный",
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Источники, OCR и архивы",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": null,
+      "reviewed_at": null,
+      "sources": [],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   },
   {
     "name": "fisharebest/webtrees",
@@ -23679,7 +23729,32 @@
       }
     ],
     "origin": "GitHub Watch",
-    "priority_status": "Предварительный"
+    "priority_status": "Предварительный",
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Источники, OCR и архивы",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": null,
+      "reviewed_at": null,
+      "sources": [],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   },
   {
     "name": "microsoft/graphrag",
@@ -34801,7 +34876,32 @@
       }
     ],
     "origin": "GitHub Watch",
-    "priority_status": "Предварительный"
+    "priority_status": "Предварительный",
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Источники, OCR и архивы",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": null,
+      "reviewed_at": null,
+      "sources": [],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   },
   {
     "name": "umb-oconnorgroup/ibdtools",
@@ -37233,7 +37333,32 @@
       "GEDCOM/data model",
       "provenance/evidence",
       "API/MCP"
-    ]
+    ],
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "ИИ, агенты и поиск",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": null,
+      "reviewed_at": null,
+      "sources": [],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   },
   {
     "name": "Open Archives MCP Server",
@@ -37266,7 +37391,32 @@
       "Archive Adapter",
       "API/MCP",
       "provenance/evidence"
-    ]
+    ],
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "ИИ, агенты и поиск",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": null,
+      "reviewed_at": null,
+      "sources": [],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   },
   {
     "name": "Archive Suite",
@@ -37299,6 +37449,164 @@
       "OCR/HTR",
       "Research Workspace",
       "provenance/evidence"
-    ]
+    ],
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Источники, OCR и архивы",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": null,
+      "reviewed_at": null,
+      "sources": [],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "run-llama/liteparse",
+    "url": "https://github.com/run-llama/liteparse",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Локальный парсер PDF LiteParse с опциональным OCRia-nano-1, извлечением пространственного текста, анализом таблиц и разметки страниц.",
+    "use_case": "Печатные архивные описи, таблицы, извлечение текста и координат для индексатора.",
+    "limitations": "Историческая кириллица и рукописи не проверены; коммерческое применение весов ограничено отдельной лицензией.",
+    "license": "Apache-2.0 (код); OCRia-nano-1 Model License (веса, ограниченные коммерческие сценарии)",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-11-25",
+    "test_status": "Не тестировалось",
+    "source": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:run-llama/liteparse:reconcile-2026-11-25",
+        "date": "2026-11-25",
+        "change": "Восстановление отсутствующей карточки LiteParse/OCRia-nano-1 по выпуску 25 ноября. Локальный анализ PDF и OCR на CPU, координаты текста, таблицы и Markdown/JSON; отдельно уточнены условия лицензирования весов.",
+        "previous_state": "Проект упомянут в дайджесте 25 ноября, карточка каталога отсутствует.",
+        "new_state": "Проверены README и лицензия кода, карточка модели и ограничения использования весов.",
+        "significance_reason": "Локальный конвейер для печатных описей и таблиц; восстановление согласованности каталога и дайджеста.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/LICENSE"
+          },
+          {
+            "type": "README",
+            "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+          }
+        ],
+        "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены README, LICENSE и карточка модели.",
+          "author_claims": "8,1 млн параметров; ParseBench-2 59,2; 27,8 стр./с на 16 vCPU — данные разработчика.",
+          "independent_testing": "Не проводилось; историческая кириллица и рукописи не проверены."
+        },
+        "risks": [
+          "Полный текст лицензии весов не изучен; конкурирующие OCR-продукты требуют коммерческой лицензии по карточке модели",
+          "Скорость и качество на архивных документах не подтверждены"
+        ],
+        "license": "Apache-2.0 (код); OCRia-nano-1 Model License (веса, ограниченные коммерческие сценарии)",
+        "license_evidence": [
+          "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/LICENSE",
+          "https://huggingface.co/llamaindex/OCRia-nano-1"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-01T09:41:24.852851+00:00",
+        "reviewed_content_hash": "0fd5b5b6d6d74f94726cd1f3a815a621c74d46e7a2a51205cbce5b9ef3656453"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "OCR/HTR",
+      "Indexer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Восстановление отсутствующей карточки LiteParse/OCRia-nano-1 по выпуску 25 ноября. Локальный анализ PDF и OCR на CPU, координаты текста, таблицы и Markdown/JSON; отдельно уточнены условия лицензирования весов.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/LICENSE"
+        },
+        {
+          "type": "README",
+          "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+        }
+      ],
+      "discovery_id": "github:run-llama/liteparse:reconcile-2026-11-25",
+      "reviewed_content_hash": "0fd5b5b6d6d74f94726cd1f3a815a621c74d46e7a2a51205cbce5b9ef3656453",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Локальный парсер документов и OCR",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-01",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-01T09:41:24.852851+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md",
+            "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/LICENSE",
+            "https://huggingface.co/llamaindex/OCRia-nano-1"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   }
 ]

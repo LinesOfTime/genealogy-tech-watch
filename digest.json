@@ -62,10 +62,33 @@
       {
         "repo": "run-llama/liteparse",
         "priority": "P1",
-        "change": "OCRia-nano-1 — локальный CPU-конвейер OCR и анализа структуры документов в LiteParse. 8,1 млн параметров; показатели скорости и качества заявлены разработчиком. Код Apache-2.0, веса имеют отдельную лицензию. Историческая кириллица и рукописи не проверены.",
-        "link": "https://huggingface.co/llamaindex/OCRia-nano-1",
+        "change": "Восстановление отсутствующей карточки LiteParse/OCRia-nano-1 по выпуску 25 ноября. Локальный анализ PDF и OCR на CPU, координаты текста, таблицы и Markdown/JSON; отдельно уточнены условия лицензирования весов.",
+        "link": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md",
         "components": "OCR/HTR · Indexer",
-        "action": "Испытать на печатных описях, дореформенной печати и таблицах; измерить CER, точность структуры и скорость. Проверить лицензию весов."
+        "action": "Испытать на печатных описях и таблицах; измерить CER, структуру и скорость; проверить лицензию весов до внедрения.",
+        "event_date": "2026-11-25",
+        "significance_reason": "Локальный конвейер для печатных описей и таблиц; восстановление согласованности каталога и дайджеста.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-01T09:41:24.852851+00:00",
+        "discovery_id": "github:run-llama/liteparse:reconcile-2026-11-25",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/LICENSE"
+          },
+          {
+            "type": "README",
+            "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+          }
+        ],
+        "research_link": "project.html?repo=run-llama%2Fliteparse",
+        "previous_state": "Проект упомянут в дайджесте 25 ноября, карточка каталога отсутствует.",
+        "new_state": "Проверены README и лицензия кода, карточка модели и ограничения использования весов."
       }
     ]
   },

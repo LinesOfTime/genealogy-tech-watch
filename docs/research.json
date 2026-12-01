@@ -20735,5 +20735,87 @@
     "test_status": "Не тестировалось независимо",
     "source_evidence": "https://github.com/charlesapetersen/Archive-Suite",
     "guide_excerpt": "Назначение: Три приложения macOS: OCR и каталогизация PDF, чтение и поиск, заметки с устойчивыми ссылками на страницы. По README доступна сборка из исходников, публичный DMG пока отсутствует.\nСценарий: Изучить контракты метаданных и устойчивых ссылок; Windows-совместимость и качество исторической кириллицы не подтверждены."
+  },
+  "run-llama/liteparse": {
+    "watch_events": [
+      {
+        "discovery_id": "github:run-llama/liteparse:reconcile-2026-11-25",
+        "date": "2026-11-25",
+        "change": "Восстановление отсутствующей карточки LiteParse/OCRia-nano-1 по выпуску 25 ноября. Локальный анализ PDF и OCR на CPU, координаты текста, таблицы и Markdown/JSON; отдельно уточнены условия лицензирования весов.",
+        "previous_state": "Проект упомянут в дайджесте 25 ноября, карточка каталога отсутствует.",
+        "new_state": "Проверены README и лицензия кода, карточка модели и ограничения использования весов.",
+        "significance_reason": "Локальный конвейер для печатных описей и таблиц; восстановление согласованности каталога и дайджеста.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/LICENSE"
+          },
+          {
+            "type": "README",
+            "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+          }
+        ],
+        "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены README, LICENSE и карточка модели.",
+          "author_claims": "8,1 млн параметров; ParseBench-2 59,2; 27,8 стр./с на 16 vCPU — данные разработчика.",
+          "independent_testing": "Не проводилось; историческая кириллица и рукописи не проверены."
+        },
+        "risks": [
+          "Полный текст лицензии весов не изучен; конкурирующие OCR-продукты требуют коммерческой лицензии по карточке модели",
+          "Скорость и качество на архивных документах не подтверждены"
+        ],
+        "license": "Apache-2.0 (код); OCRia-nano-1 Model License (веса, ограниченные коммерческие сценарии)",
+        "license_evidence": [
+          "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/LICENSE",
+          "https://huggingface.co/llamaindex/OCRia-nano-1"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-01T09:41:24.852851+00:00",
+        "reviewed_content_hash": "0fd5b5b6d6d74f94726cd1f3a815a621c74d46e7a2a51205cbce5b9ef3656453"
+      }
+    ],
+    "editorial_summary": "Локальный парсер PDF LiteParse с опциональным OCRia-nano-1, извлечением пространственного текста, анализом таблиц и разметки страниц.",
+    "editorial_use_case": "Печатные архивные описи, таблицы, извлечение текста и координат для индексатора.",
+    "editorial_limitations": "Историческая кириллица и рукописи не проверены; коммерческое применение весов ограничено отдельной лицензией.",
+    "project_type": "Локальный парсер документов и OCR",
+    "license": "Apache-2.0 (код); OCRia-nano-1 Model License (веса, ограниченные коммерческие сценарии)",
+    "license_evidence": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/LICENSE; https://huggingface.co/llamaindex/OCRia-nano-1",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-01",
+    "source_evidence": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md",
+    "maturity": "Публичный код и распространяемые модели; независимый запуск не выполнялся.",
+    "profile_provenance": {
+      "discovery_id": "github:run-llama/liteparse:reconcile-2026-11-25",
+      "reviewed_content_hash": "0fd5b5b6d6d74f94726cd1f3a815a621c74d46e7a2a51205cbce5b9ef3656453",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/run-llama/liteparse/blob/38fec5319e4e2cf87deb0a48fdd4d316d778101d/LICENSE"
+        },
+        {
+          "type": "README",
+          "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }
