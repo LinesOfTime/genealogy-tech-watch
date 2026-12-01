@@ -45,6 +45,17 @@ class DescriptionTests(unittest.TestCase):
         self.assertEqual(updated,c)
         self.assertEqual(report['summary']['total'],1)
 
+    def test_license_caveat_is_not_an_unknown_purpose(self):
+        description = 'Инструмент распознавания рукописей. Лицензия кода не установлена.'
+        c = [dict(name='a/b', description=description)]
+        updated, report = restore(c, {'a/b': dict(editorial_summary='Иное назначение')})
+        self.assertEqual(updated, c)
+        self.assertEqual(report['summary']['total'], 0)
+        updated, report = restore([dict(name='a/b', description='Не установлен')],
+                                  {'a/b': dict(editorial_summary=description)})
+        self.assertEqual(updated[0]['description'], PREFIX + description)
+        self.assertEqual(report['summary']['restored'], 1)
+
     def test_conflicting_edit_and_source_blocked(self):
         r={'a/b':dict(editorial_summary='Назначение')}
         updated,_=restore([dict(name='a/b',description='Не установлен')],r)
@@ -55,8 +66,14 @@ class DescriptionTests(unittest.TestCase):
     def test_actual_47_preserve_other_data_and_qualifiers(self):
         c=json.loads((ROOT/'catalog.json').read_text(encoding='utf-8'))
         r=json.loads((ROOT/'docs/research.json').read_text(encoding='utf-8'))
+        # The migration cohort is historical; later catalog growth is not a failure.
+        historical=json.loads((ROOT/'reports/description-restoration.json').read_text(encoding='utf-8'))
+        names={row['name'].lower() for row in historical['records']}
+        self.assertEqual(len(names),46)
+        c=[card for card in c if card['name'].lower() in names]
+        self.assertEqual(len(c),len(names))
         updated,report=restore(c,r)
-        self.assertEqual(report['summary']['total'],46)
+        self.assertEqual(report['summary']['total'],len(names))
         self.assertEqual(report['summary']['restored'],46)
         self.assertEqual(report['summary']['unresolved'],0)
         self.assertEqual(sum(row['result']=='restored_provisional' for row in report['records']
