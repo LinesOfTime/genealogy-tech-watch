@@ -87,7 +87,17 @@ class UpdaterTests(unittest.TestCase):
         plan = authorize(self.root, packet, key, key, 'editor', self.stamp)
         write_plan(self.root, plan, plan['plan_hash'])
         card = json.loads((self.root / 'catalog.json').read_text())[0]
-        self.assertEqual(card['practical_priority'], 'P2')
+        assessment = card['practical_priority']
+        self.assertIsInstance(assessment, dict)
+        self.assertEqual(assessment['priority'], 'P2')
+        self.assertEqual(assessment['previous_priority'], 'P2')
+        self.assertEqual(assessment['origin_discovery_id'], event['discovery_id'])
+        self.assertEqual(assessment['source_urls'], [s['url'] for s in event['source_urls']])
+        self.assertEqual(assessment['review_status'], 'approved')
+        self.assertFalse(assessment['independent_test'])
+        research = json.loads((self.root / 'docs/research.json').read_text())
+        self.assertEqual(research['a/repo']['practical_priority'], assessment)
+        self.assertEqual(validate(self.root)['errors'], 0)
         self.assertEqual(card['practical_priority_history'][-1]['proposed'], 'P2')
         self.assertEqual(card['practical_priority_next_action'], 'Test API on a small sample')
 
