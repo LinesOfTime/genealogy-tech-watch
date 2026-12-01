@@ -59,6 +59,7 @@ function count(html, className) { return (html.match(new RegExp('<article class=
   assert.match(helper.limitations(openrefine,openResearch),/не доказательство тождества людей/);
   if (fs.existsSync(path.join(root,'docs/task-matches.json'))) {
     const taskData=JSON.parse(read('docs/task-matches.json')), taskPage=fixture(null);
+    taskPage.get('task-matches.json').textContent=JSON.stringify(taskData);
     taskPage.context.fetch=async()=>({ok:true,json:async()=>taskData});
     await vm.runInContext(read('docs/tasks-ui.js'),taskPage.context);
     assert.match(taskPage.get('stats').textContent,/Выберите задачу/);
@@ -93,10 +94,10 @@ function count(html, className) { return (html.match(new RegExp('<article class=
   assert.equal(count(page.get('cards').innerHTML,'card'),0);
   page.get('search').value=''; page.get('priority').value='P1'; page.get('russia').value='Высокий';
   vm.runInContext('render()', page.context);
-  assert.equal(count(page.get('cards').innerHTML,'card'), catalog.filter(x => !x.repository_reference_issue && (x.practical_priority?.priority||x.priority)==='P1' && x.russia_applicability.rating==='Высокий').length);
+  assert.equal(count(page.get('cards').innerHTML,'card'), catalog.filter(x => (!x.repository_reference_issue || x.repository_reference_issue.result==='resolved_relocated') && x.practical_priority?.priority==='P1' && x.russia_applicability?.rating==='Высокий').length);
   page.get('russia').value='';
   vm.runInContext('render()', page.context);
-  assert.equal(count(page.get('cards').innerHTML,'card'), catalog.filter(c=>c.practical_priority?.priority==='P1'&&c.repository_reference_issue?.result!=='not_found').length);
+  assert.equal(count(page.get('cards').innerHTML,'card'), catalog.filter(c=>c.practical_priority?.priority==='P1'&&(!c.repository_reference_issue||c.repository_reference_issue.result==='resolved_relocated')).length);
   page.get('priority').value='Проверить ссылку';
   vm.runInContext('render()', page.context);
   assert.equal(count(page.get('cards').innerHTML,'card'), catalog.filter(c=>c.repository_reference_issue&&c.repository_reference_issue.result!=='resolved_relocated').length);
