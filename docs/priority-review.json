@@ -2,18 +2,18 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 215,
+    "total": 216,
     "priorities": {
       "P3": 3,
       "P2": 94,
-      "P1": 83,
+      "P1": 84,
       "Не оценён": 35
     },
     "states": {
       "reference_issue": 3,
       "missing": 22,
       "changed": 0,
-      "triaged": 10,
+      "triaged": 11,
       "proposed": 0,
       "approved": 0,
       "practical_approved": 180
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 40,
+    "missing_evaluations": 41,
     "independent_reports": 0
   },
   "states": {
@@ -23019,6 +23019,62 @@
           "file": "docs/research.json",
           "field": "project_type",
           "excerpt": "Архив генеалогических сообществ"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-02",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "gebleaalex/rowmatch",
+      "url": "https://github.com/GebleaAlex/rowmatch",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-02",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-02T06:57:39.074744+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://github.com/GebleaAlex/rowmatch/commit/e96c9e5230e166b05ece931a4dd79b43b096eb68"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека record linkage"
         }
       },
       "evidence_level": null,

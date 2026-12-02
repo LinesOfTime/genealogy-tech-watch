@@ -188,6 +188,29 @@
         "research_link": "project.html?repo=ai-riksarkivet%2Fworkbench",
         "previous_state": "Черновики и публикация разметки в Lance",
         "new_state": "ADR 0038 и спецификация опубликованных меток описывают собственное хранилище, идемпотентные пакеты и сохранение provenance."
+      },
+      {
+        "repo": "gebleaalex/rowmatch",
+        "priority": "P1",
+        "change": "Rowmatch: сопоставление записей с обучением на селективных блоках. В авторском benchmark F1 для Splink blocking и cohesion вырос с 0,867 до 0,930.",
+        "link": "https://github.com/GebleaAlex/rowmatch/commit/e96c9e5230e166b05ece931a4dd79b43b096eb68",
+        "components": "Person Resolver · Indexer",
+        "action": "Проверить на размеченных парах ревизских записей и измерить ложные объединения.",
+        "event_date": "2026-11-28",
+        "significance_reason": "Потенциальная идентификация персон в разных исторических источниках; распространённые имена требуют отдельного контроля.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T06:57:39.074744+00:00",
+        "discovery_id": "2026-12-01-rowmatch-e96c9e5",
+        "source_urls": [
+          {
+            "type": "commit",
+            "url": "https://github.com/GebleaAlex/rowmatch/commit/e96c9e5230e166b05ece931a4dd79b43b096eb68"
+          }
+        ],
+        "research_link": "project.html?repo=gebleaalex%2Frowmatch",
+        "previous_state": "Отсутствует в каталоге",
+        "new_state": "Изменён механизм оценки совпадений, исключающий чрезмерно широкие блоки из обучения."
       }
     ]
   },

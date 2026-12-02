@@ -21215,5 +21215,68 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "gebleaalex/rowmatch": {
+    "watch_events": [
+      {
+        "discovery_id": "2026-12-01-rowmatch-e96c9e5",
+        "date": "2026-11-28",
+        "change": "Rowmatch: сопоставление записей с обучением на селективных блоках. В авторском benchmark F1 для Splink blocking и cohesion вырос с 0,867 до 0,930.",
+        "previous_state": "Отсутствует в каталоге",
+        "new_state": "Изменён механизм оценки совпадений, исключающий чрезмерно широкие блоки из обучения.",
+        "significance_reason": "Потенциальная идентификация персон в разных исторических источниках; распространённые имена требуют отдельного контроля.",
+        "source_urls": [
+          {
+            "type": "commit",
+            "url": "https://github.com/GebleaAlex/rowmatch/commit/e96c9e5230e166b05ece931a4dd79b43b096eb68"
+          }
+        ],
+        "url": "https://github.com/GebleaAlex/rowmatch/commit/e96c9e5230e166b05ece931a4dd79b43b096eb68",
+        "claims_vs_verified": {
+          "verified": "Изменения README, benchmark и исходного кода подтверждены коммитом.",
+          "author_claims": "F1 0,867 → 0,930 для конкретной конфигурации; не общий показатель.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Не проверено на русских исторических данных",
+          "Лицензия и доступность пакета не подтверждены"
+        ],
+        "license": "Не установлено",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T06:57:39.074744+00:00",
+        "reviewed_content_hash": "80f372e636097f37646ff7585bc7144f8d88d2c971acfb7395ae105e31290ead"
+      }
+    ],
+    "editorial_summary": "Библиотека сопоставления записей с оценкой совпадений и кластеризацией.",
+    "editorial_use_case": "Пилот идентификации персон между ревизиями и метрическими книгами.",
+    "editorial_limitations": "Авторские результаты не подтверждены независимо; лицензия не установлена.",
+    "project_type": "Библиотека record linkage",
+    "license": "Не установлено",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-01",
+    "source_evidence": "https://github.com/GebleaAlex/rowmatch/commit/e96c9e5230e166b05ece931a4dd79b43b096eb68",
+    "maturity": "Ранняя библиотека; запуск не проверен",
+    "profile_provenance": {
+      "discovery_id": "2026-12-01-rowmatch-e96c9e5",
+      "reviewed_content_hash": "80f372e636097f37646ff7585bc7144f8d88d2c971acfb7395ae105e31290ead",
+      "source_urls": [
+        {
+          "type": "commit",
+          "url": "https://github.com/GebleaAlex/rowmatch/commit/e96c9e5230e166b05ece931a4dd79b43b096eb68"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }

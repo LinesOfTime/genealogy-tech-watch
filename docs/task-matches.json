@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "a8af84d22f172e8119222759018f3abbe2e63a1003fab784b75819b0c0faf0fd",
+  "source_hash": "5c8a0dc9db52e63b9b492676704c68b9e0f512cf090f4dfe740e2573d7c5fd15",
   "tasks": [
     {
       "id": "transcribe",
@@ -19229,6 +19229,53 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "resolve",
+      "project": "gebleaalex/rowmatch",
+      "url": "https://github.com/GebleaAlex/rowmatch",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "gebleaalex/rowmatch",
+          "field": "description",
+          "excerpt": "Библиотека сопоставления записей с оценкой совпадений и кластеризацией.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "gebleaalex/rowmatch",
+          "field": "components",
+          "excerpt": "Person Resolver · Indexer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "gebleaalex/rowmatch",
+          "field": "editorial_summary",
+          "excerpt": "Библиотека сопоставления записей с оценкой совпадений и кластеризацией.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека record linkage"
+        }
+      },
+      "purpose": "Библиотека сопоставления записей с оценкой совпадений и кластеризацией.",
+      "use_case": "Пилот идентификации персон между ревизиями и метрическими книгами.",
+      "license": "Не установлено",
+      "limitations": "Авторские результаты не подтверждены независимо; лицензия не установлена.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "На копии данных проверьте известный дубль и двух разных однофамильцев. Сравните источники и убедитесь, что ошибочное объединение можно отменить."
     }
   ]
 }
