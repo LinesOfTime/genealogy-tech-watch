@@ -146,6 +146,7 @@
               "initial",
               "watch",
               "manual",
+              "external",
               "unknown"
             ]
           },

@@ -29,7 +29,7 @@ DOMAINS = {
     'evaluation': 'Оценка качества и тестирование',
 }
 ORIGINS = {'initial': 'Первоначальный реестр', 'watch': 'GitHub Watch',
-           'manual': 'Ручное добавление', 'unknown': 'Не установлено'}
+           'manual': 'Ручное добавление', 'external': 'Внешний мониторинг', 'unknown': 'Не установлено'}
 CURRENCY = {'current': 'Актуален', 'reassess': 'Требует переоценки',
             'insufficient': 'Недостаточно данных', 'proposed': 'Предложена новая оценка'}
 LEGAL_NOTE_IDS = ('publication', 'external_processing', 'genetic_data', 'archive_access')
@@ -60,8 +60,9 @@ def protected_values(card):
 
 def classification(card, decision):
     if not decision:
+        origin = 'external' if card.get('origin') == 'Внешний мониторинг' else 'unknown'
         return dict(version=1, primary_type='unknown', type_label=TYPES['unknown'],
-                    domains=[], domain_labels=[], origin='unknown', origin_label=ORIGINS['unknown'],
+                    domains=[], domain_labels=[], origin=origin, origin_label=ORIGINS[origin],
                     original_section=card.get('section'), sources=[],
                     reason='Новая запись ожидает редакционной классификации.')
     return dict(version=1, primary_type=decision['primary_type'], type_label=TYPES[decision['primary_type']],

@@ -9,7 +9,8 @@ import re
 from urllib.parse import urlsplit
 
 UPDATER_WORKFLOW = '.github/workflows/watch-updater.yml'
-KNOWN_WORKFLOWS = {UPDATER_WORKFLOW, '.github/workflows/priority-review-queue.yml'}
+KNOWN_WORKFLOWS = {UPDATER_WORKFLOW, '.github/workflows/priority-review-queue.yml',
+                   '.github/workflows/catalog-ci.yml'}
 
 
 def canonical_url(value):

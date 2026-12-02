@@ -15,20 +15,33 @@ DECISIONS = {'publish', 'research_only', 'watch', 'reject'}
 
 
 def repo_key(value):
+    """Preserve GitHub identities; use explicit HTTPS identities for external projects."""
     if not isinstance(value, str):
         return None
     value = value.strip()
     if '://' in value:
         try:
             p = urlsplit(value)
-            if p.scheme != 'https' or p.netloc.lower() not in ('github.com', 'www.github.com'):
+            if p.scheme != 'https' or not p.hostname:
                 return None
-            value = p.path
+            if p.netloc.lower() in ('github.com', 'www.github.com'):
+                value = p.path
+            else:
+                if p.username or p.password or p.port is not None or p.query or p.fragment:
+                    return None
+                host = p.hostname.lower()
+                if not re.fullmatch(r'[a-z0-9.-]+', host) or '.' not in host:
+                    return None
+                path = p.path.rstrip('/')
+                if not re.fullmatch(r'(?:/[A-Za-z0-9._~-]+)*', path):
+                    return None
+                if any(part in ('.', '..') for part in path.split('/')):
+                    return None
+                return 'https://' + host + path
         except ValueError:
             return None
     value = re.sub(r'\.git$', '', value.strip('/'), flags=re.I)
     return value.lower() if re.fullmatch(r'[\w.-]+/[\w.-]+', value, re.ASCII) else None
-
 
 def read_jsonl(path):
     records = []
@@ -71,7 +84,7 @@ def compare(root, records):
         errors = []
         identity = repo_key(r.get('repo_full_name'))
         if not identity or repo_key(r.get('canonical_url')) != identity:
-            errors.append('repo_full_name/canonical_url must identify the same GitHub repository')
+            errors.append('repo_full_name/canonical_url must identify the same project')
         aliases = r.get('aliases', [])
         if not isinstance(aliases, list) or any(not repo_key(a) for a in aliases):
             errors.append('aliases must be repository names or URLs')
