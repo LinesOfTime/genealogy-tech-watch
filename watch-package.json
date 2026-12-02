@@ -1,283 +1,283 @@
 {
-  "version": 1,
-  "edition_date": "2026-12-02",
-  "events": [
-    {
-      "discovery_id": "external:glyphforge:2026-12-02",
-      "repo_full_name": "https://glyphforge.com/",
-      "canonical_url": "https://glyphforge.com/",
-      "aliases": [],
-      "detected_at": "2026-12-02T14:33:00+00:00",
-      "event_date": "2026-12-02",
-      "event_type": "new_project",
-      "source_urls": [
+    "version": 1,
+    "edition_date": "2026-12-02",
+    "events": [
         {
-          "type": "README",
-          "url": "https://glyphforge.com/"
-        }
-      ],
-      "change_summary": "GlyphForge: Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
-      "previous_state": "Отдельный редакционный обзор, вне основного каталога",
-      "new_state": "Структурированная исследовательская карточка внешнего проекта",
-      "significance_reason": "Проверить переход от изображения документа к структурированным утверждениям с источником.",
-      "components": [
-        "OCR/HTR",
-        "Indexer",
-        "Person Resolver"
-      ],
-      "maturity": "Публичный сайт; зрелость не проверена",
-      "license": "Не установлена",
-      "license_evidence": [],
-      "claims_vs_verified": {
-        "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
-        "author_claims": "Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
-        "independent_testing": "Не проводилось"
-      },
-      "risks": [
-        "Доступность полноценного рабочего режима, русский язык, качество и лицензия не подтверждены."
-      ],
-      "decision": "research_only",
-      "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
-      "review_status": "pending",
-      "catalog_profile": {
-        "description": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
-        "use_case": "Проверить переход от изображения документа к структурированным утверждениям с источником.",
-        "limitations": "Доступность полноценного рабочего режима, русский язык, качество и лицензия не подтверждены.",
-        "project_type": "OCR/HTR · извлечение связей"
-      },
-      "initialize_research_profile": true,
-      "source_checks": [
+            "discovery_id": "external:glyphforge:2026-12-02",
+            "repo_full_name": "https://glyphforge.com/",
+            "canonical_url": "https://glyphforge.com/",
+            "aliases": [],
+            "detected_at": "2026-12-02T14:33:00+00:00",
+            "event_date": "2026-12-02",
+            "event_type": "new_project",
+            "source_urls": [
+                {
+                    "type": "README",
+                    "url": "https://glyphforge.com/"
+                }
+            ],
+            "change_summary": "GlyphForge: Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+            "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+            "new_state": "Структурированная исследовательская карточка внешнего проекта",
+            "significance_reason": "Проверить переход от изображения документа к структурированным утверждениям с источником.",
+            "components": [
+                "OCR/HTR",
+                "Indexer",
+                "Person Resolver"
+            ],
+            "maturity": "Публичный сайт; зрелость не проверена",
+            "license": "Не установлена",
+            "license_evidence": [],
+            "claims_vs_verified": {
+                "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+                "author_claims": "Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+                "independent_testing": "Не проводилось"
+            },
+            "risks": [
+                "Доступность полноценного рабочего режима, русский язык, качество и лицензия не подтверждены."
+            ],
+            "decision": "research_only",
+            "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
+            "review_status": "pending",
+            "catalog_profile": {
+                "description": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+                "use_case": "Проверить переход от изображения документа к структурированным утверждениям с источником.",
+                "limitations": "Доступность полноценного рабочего режима, русский язык, качество и лицензия не подтверждены.",
+                "project_type": "OCR/HTR · извлечение связей"
+            },
+            "initialize_research_profile": true,
+            "source_checks": [
+                {
+                    "url": "https://glyphforge.com/",
+                    "checked_at": "2026-12-02T14:34:11.618791+00:00",
+                    "evidence_file": "data/evidence/updater/external-2026-12-02/glyphforge.json",
+                    "sha256": "61e6c589e820939207933441e440a3467822314d58b0feccdd4875a559907aa8",
+                    "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
+                }
+            ]
+        },
         {
-          "url": "https://glyphforge.com/",
-          "checked_at": "2026-12-02T14:34:11.618791+00:00",
-          "evidence_file": "data/evidence/updater/external-2026-12-02/glyphforge.json",
-          "sha256": "61e6c589e820939207933441e440a3467822314d58b0feccdd4875a559907aa8",
-          "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
-        }
-      ]
-    },
-    {
-      "discovery_id": "external:geneagenie:2026-12-02",
-      "repo_full_name": "https://www.geneagenie.be/en/",
-      "canonical_url": "https://www.geneagenie.be/en/",
-      "aliases": [],
-      "detected_at": "2026-12-02T14:33:00+00:00",
-      "event_date": "2026-12-02",
-      "event_type": "new_project",
-      "source_urls": [
+            "discovery_id": "external:geneagenie:2026-12-02",
+            "repo_full_name": "https://www.geneagenie.be/en/",
+            "canonical_url": "https://www.geneagenie.be/en/",
+            "aliases": [],
+            "detected_at": "2026-12-02T14:33:00+00:00",
+            "event_date": "2026-12-02",
+            "event_type": "new_project",
+            "source_urls": [
+                {
+                    "type": "README",
+                    "url": "https://www.geneagenie.be/en/"
+                }
+            ],
+            "change_summary": "GeneaGenie: Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+            "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+            "new_state": "Структурированная исследовательская карточка внешнего проекта",
+            "significance_reason": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
+            "components": [
+                "OCR/HTR",
+                "Archive Adapter",
+                "API/MCP/agent layer"
+            ],
+            "maturity": "Публичный сайт; зрелость не проверена",
+            "license": "Не установлена",
+            "license_evidence": [],
+            "claims_vs_verified": {
+                "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+                "author_claims": "Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+                "independent_testing": "Не проводилось"
+            },
+            "risks": [
+                "Основное покрытие: Бельгия, Нидерланды и север Франции. Часть функций платная. Лицензия кода и точность не установлены."
+            ],
+            "decision": "research_only",
+            "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
+            "review_status": "pending",
+            "catalog_profile": {
+                "description": "GeneaGenie. Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+                "use_case": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
+                "limitations": "Основное покрытие: Бельгия, Нидерланды и север Франции. Часть функций платная. Лицензия кода и точность не установлены.",
+                "project_type": "Архивный поиск · OCR/HTR · MCP"
+            },
+            "initialize_research_profile": true,
+            "source_checks": [
+                {
+                    "url": "https://www.geneagenie.be/en/",
+                    "checked_at": "2026-12-02T14:34:12.605221+00:00",
+                    "evidence_file": "data/evidence/updater/external-2026-12-02/geneagenie.json",
+                    "sha256": "45aa12a4e2d14b7d9f8962f4f020b0bbddabdd1985d65d20ee5e01c5019b7057",
+                    "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
+                }
+            ]
+        },
         {
-          "type": "README",
-          "url": "https://www.geneagenie.be/en/"
-        }
-      ],
-      "change_summary": "GeneaGenie: Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
-      "previous_state": "Отдельный редакционный обзор, вне основного каталога",
-      "new_state": "Структурированная исследовательская карточка внешнего проекта",
-      "significance_reason": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
-      "components": [
-        "OCR/HTR",
-        "Archive Adapter",
-        "API/MCP/agent layer"
-      ],
-      "maturity": "Публичный сайт; зрелость не проверена",
-      "license": "Не установлена",
-      "license_evidence": [],
-      "claims_vs_verified": {
-        "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
-        "author_claims": "Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
-        "independent_testing": "Не проводилось"
-      },
-      "risks": [
-        "Основное покрытие: Бельгия, Нидерланды и север Франции. Часть функций платная. Лицензия кода и точность не установлены."
-      ],
-      "decision": "research_only",
-      "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
-      "review_status": "pending",
-      "catalog_profile": {
-        "description": "GeneaGenie. Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
-        "use_case": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
-        "limitations": "Основное покрытие: Бельгия, Нидерланды и север Франции. Часть функций платная. Лицензия кода и точность не установлены.",
-        "project_type": "Архивный поиск · OCR/HTR · MCP"
-      },
-      "initialize_research_profile": true,
-      "source_checks": [
+            "discovery_id": "external:askgenealogy:2026-12-02",
+            "repo_full_name": "https://askgenealogy.com/",
+            "canonical_url": "https://askgenealogy.com/",
+            "aliases": [],
+            "detected_at": "2026-12-02T14:33:00+00:00",
+            "event_date": "2026-12-02",
+            "event_type": "new_project",
+            "source_urls": [
+                {
+                    "type": "README",
+                    "url": "https://askgenealogy.com/"
+                }
+            ],
+            "change_summary": "AskGenealogy: Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+            "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+            "new_state": "Структурированная исследовательская карточка внешнего проекта",
+            "significance_reason": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
+            "components": [
+                "Research Workspace",
+                "provenance/evidence",
+                "API/MCP/agent layer"
+            ],
+            "maturity": "Публичный сайт; зрелость не проверена",
+            "license": "Не установлена",
+            "license_evidence": [],
+            "claims_vs_verified": {
+                "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+                "author_claims": "Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+                "independent_testing": "Не проводилось"
+            },
+            "risks": [
+                "Российское покрытие и точность не проверены. Условия обработки личных данных и лицензия требуют проверки."
+            ],
+            "decision": "research_only",
+            "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
+            "review_status": "pending",
+            "catalog_profile": {
+                "description": "AskGenealogy. Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+                "use_case": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
+                "limitations": "Российское покрытие и точность не проверены. Условия обработки личных данных и лицензия требуют проверки.",
+                "project_type": "Исследовательский кабинет · ИИ"
+            },
+            "initialize_research_profile": true,
+            "source_checks": [
+                {
+                    "url": "https://askgenealogy.com/",
+                    "checked_at": "2026-12-02T14:34:14.196595+00:00",
+                    "evidence_file": "data/evidence/updater/external-2026-12-02/askgenealogy.json",
+                    "sha256": "a903c9899cbd7a4d788da94cd7ef0e26c0a68ffae264a0db24ad41e992e6e705",
+                    "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
+                }
+            ]
+        },
         {
-          "url": "https://www.geneagenie.be/en/",
-          "checked_at": "2026-12-02T14:34:12.605221+00:00",
-          "evidence_file": "data/evidence/updater/external-2026-12-02/geneagenie.json",
-          "sha256": "45aa12a4e2d14b7d9f8962f4f020b0bbddabdd1985d65d20ee5e01c5019b7057",
-          "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
-        }
-      ]
-    },
-    {
-      "discovery_id": "external:askgenealogy:2026-12-02",
-      "repo_full_name": "https://askgenealogy.com/",
-      "canonical_url": "https://askgenealogy.com/",
-      "aliases": [],
-      "detected_at": "2026-12-02T14:33:00+00:00",
-      "event_date": "2026-12-02",
-      "event_type": "new_project",
-      "source_urls": [
+            "discovery_id": "external:leaves:2026-12-02",
+            "repo_full_name": "https://leaves.family/",
+            "canonical_url": "https://leaves.family/",
+            "aliases": [],
+            "detected_at": "2026-12-02T14:33:00+00:00",
+            "event_date": "2026-12-02",
+            "event_type": "new_project",
+            "source_urls": [
+                {
+                    "type": "README",
+                    "url": "https://leaves.family/"
+                }
+            ],
+            "change_summary": "Leaves: Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+            "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+            "new_state": "Структурированная исследовательская карточка внешнего проекта",
+            "significance_reason": "Сопоставить хранение неопределённых дат и уверенности для каждой пары факт–источник.",
+            "components": [
+                "Research Workspace",
+                "provenance/evidence",
+                "GEDCOM/data model"
+            ],
+            "maturity": "Публичный сайт; зрелость не проверена",
+            "license": "Не установлена",
+            "license_evidence": [],
+            "claims_vs_verified": {
+                "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+                "author_claims": "Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+                "independent_testing": "Не проводилось"
+            },
+            "risks": [
+                "Облачное хранение, часть возможностей совместной работы платная. Лицензия кода не установлена."
+            ],
+            "decision": "research_only",
+            "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
+            "review_status": "pending",
+            "catalog_profile": {
+                "description": "Leaves. Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+                "use_case": "Сопоставить хранение неопределённых дат и уверенности для каждой пары факт–источник.",
+                "limitations": "Облачное хранение, часть возможностей совместной работы платная. Лицензия кода не установлена.",
+                "project_type": "Генеалогический кабинет · доказательность"
+            },
+            "initialize_research_profile": true,
+            "source_checks": [
+                {
+                    "url": "https://leaves.family/",
+                    "checked_at": "2026-12-02T14:34:14.640287+00:00",
+                    "evidence_file": "data/evidence/updater/external-2026-12-02/leaves.json",
+                    "sha256": "6a2cb119788013043ca759daa240267adaebc3e06a6bdfcf00707d30432c30a2",
+                    "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
+                }
+            ]
+        },
         {
-          "type": "README",
-          "url": "https://askgenealogy.com/"
+            "discovery_id": "external:treeily:2026-12-02",
+            "repo_full_name": "https://treeily.com/",
+            "canonical_url": "https://treeily.com/",
+            "aliases": [],
+            "detected_at": "2026-12-02T14:33:00+00:00",
+            "event_date": "2026-12-02",
+            "event_type": "new_project",
+            "source_urls": [
+                {
+                    "type": "README",
+                    "url": "https://treeily.com/"
+                }
+            ],
+            "change_summary": "Treeily (ранее GED-VIEW): Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
+            "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+            "new_state": "Структурированная исследовательская карточка внешнего проекта",
+            "significance_reason": "Проверить на синтетическом дереве сохранность источников, связей, нестандартных тегов и кириллицы.",
+            "components": [
+                "GEDCOM/data model",
+                "Person Resolver",
+                "provenance/evidence"
+            ],
+            "maturity": "Публичный сайт; зрелость не проверена",
+            "license": "Не установлена",
+            "license_evidence": [],
+            "claims_vs_verified": {
+                "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+                "author_claims": "Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
+                "independent_testing": "Не проводилось"
+            },
+            "risks": [
+                "Заявление об отсутствии отправки данных не проверено инструментально. Лицензия кода не установлена."
+            ],
+            "decision": "research_only",
+            "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
+            "review_status": "pending",
+            "catalog_profile": {
+                "description": "Treeily (ранее GED-VIEW). Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
+                "use_case": "Проверить на синтетическом дереве сохранность источников, связей, нестандартных тегов и кириллицы.",
+                "limitations": "Заявление об отсутствии отправки данных не проверено инструментально. Лицензия кода не установлена.",
+                "project_type": "GEDCOM · проверка и обмен"
+            },
+            "initialize_research_profile": true,
+            "source_checks": [
+                {
+                    "url": "https://treeily.com/",
+                    "checked_at": "2026-12-02T14:34:14.896071+00:00",
+                    "evidence_file": "data/evidence/updater/external-2026-12-02/treeily.json",
+                    "sha256": "3cfb1c4f737eced19cca59a5f1dcdd9e9d76a15e7f04db885f785a14402e5919",
+                    "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
+                }
+            ]
         }
-      ],
-      "change_summary": "AskGenealogy: Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
-      "previous_state": "Отдельный редакционный обзор, вне основного каталога",
-      "new_state": "Структурированная исследовательская карточка внешнего проекта",
-      "significance_reason": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
-      "components": [
-        "Research Workspace",
-        "provenance/evidence",
-        "API/MCP/agent layer"
-      ],
-      "maturity": "Публичный сайт; зрелость не проверена",
-      "license": "Не установлена",
-      "license_evidence": [],
-      "claims_vs_verified": {
-        "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
-        "author_claims": "Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
-        "independent_testing": "Не проводилось"
-      },
-      "risks": [
-        "Российское покрытие и точность не проверены. Условия обработки личных данных и лицензия требуют проверки."
-      ],
-      "decision": "research_only",
-      "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
-      "review_status": "pending",
-      "catalog_profile": {
-        "description": "AskGenealogy. Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
-        "use_case": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
-        "limitations": "Российское покрытие и точность не проверены. Условия обработки личных данных и лицензия требуют проверки.",
-        "project_type": "Исследовательский кабинет · ИИ"
-      },
-      "initialize_research_profile": true,
-      "source_checks": [
-        {
-          "url": "https://askgenealogy.com/",
-          "checked_at": "2026-12-02T14:34:14.196595+00:00",
-          "evidence_file": "data/evidence/updater/external-2026-12-02/askgenealogy.json",
-          "sha256": "a903c9899cbd7a4d788da94cd7ef0e26c0a68ffae264a0db24ad41e992e6e705",
-          "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
-        }
-      ]
-    },
-    {
-      "discovery_id": "external:leaves:2026-12-02",
-      "repo_full_name": "https://leaves.family/",
-      "canonical_url": "https://leaves.family/",
-      "aliases": [],
-      "detected_at": "2026-12-02T14:33:00+00:00",
-      "event_date": "2026-12-02",
-      "event_type": "new_project",
-      "source_urls": [
-        {
-          "type": "README",
-          "url": "https://leaves.family/"
-        }
-      ],
-      "change_summary": "Leaves: Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
-      "previous_state": "Отдельный редакционный обзор, вне основного каталога",
-      "new_state": "Структурированная исследовательская карточка внешнего проекта",
-      "significance_reason": "Сопоставить хранение неопределённых дат и уверенности для каждой пары факт–источник.",
-      "components": [
-        "Research Workspace",
-        "provenance/evidence",
-        "GEDCOM/data model"
-      ],
-      "maturity": "Публичный сайт; зрелость не проверена",
-      "license": "Не установлена",
-      "license_evidence": [],
-      "claims_vs_verified": {
-        "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
-        "author_claims": "Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
-        "independent_testing": "Не проводилось"
-      },
-      "risks": [
-        "Облачное хранение, часть возможностей совместной работы платная. Лицензия кода не установлена."
-      ],
-      "decision": "research_only",
-      "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
-      "review_status": "pending",
-      "catalog_profile": {
-        "description": "Leaves. Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
-        "use_case": "Сопоставить хранение неопределённых дат и уверенности для каждой пары факт–источник.",
-        "limitations": "Облачное хранение, часть возможностей совместной работы платная. Лицензия кода не установлена.",
-        "project_type": "Генеалогический кабинет · доказательность"
-      },
-      "initialize_research_profile": true,
-      "source_checks": [
-        {
-          "url": "https://leaves.family/",
-          "checked_at": "2026-12-02T14:34:14.640287+00:00",
-          "evidence_file": "data/evidence/updater/external-2026-12-02/leaves.json",
-          "sha256": "6a2cb119788013043ca759daa240267adaebc3e06a6bdfcf00707d30432c30a2",
-          "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
-        }
-      ]
-    },
-    {
-      "discovery_id": "external:treeily:2026-12-02",
-      "repo_full_name": "https://treeily.com/",
-      "canonical_url": "https://treeily.com/",
-      "aliases": [],
-      "detected_at": "2026-12-02T14:33:00+00:00",
-      "event_date": "2026-12-02",
-      "event_type": "new_project",
-      "source_urls": [
-        {
-          "type": "README",
-          "url": "https://treeily.com/"
-        }
-      ],
-      "change_summary": "Treeily (ранее GED-VIEW): Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
-      "previous_state": "Отдельный редакционный обзор, вне основного каталога",
-      "new_state": "Структурированная исследовательская карточка внешнего проекта",
-      "significance_reason": "Проверить на синтетическом дереве сохранность источников, связей, нестандартных тегов и кириллицы.",
-      "components": [
-        "GEDCOM/data model",
-        "Person Resolver",
-        "provenance/evidence"
-      ],
-      "maturity": "Публичный сайт; зрелость не проверена",
-      "license": "Не установлена",
-      "license_evidence": [],
-      "claims_vs_verified": {
-        "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
-        "author_claims": "Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
-        "independent_testing": "Не проводилось"
-      },
-      "risks": [
-        "Заявление об отсутствии отправки данных не проверено инструментально. Лицензия кода не установлена."
-      ],
-      "decision": "research_only",
-      "decision_reason": "Перенос утверждённой карточки; дата регистрации, не дата релиза.",
-      "review_status": "pending",
-      "catalog_profile": {
-        "description": "Treeily (ранее GED-VIEW). Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
-        "use_case": "Проверить на синтетическом дереве сохранность источников, связей, нестандартных тегов и кириллицы.",
-        "limitations": "Заявление об отсутствии отправки данных не проверено инструментально. Лицензия кода не установлена.",
-        "project_type": "GEDCOM · проверка и обмен"
-      },
-      "initialize_research_profile": true,
-      "source_checks": [
-        {
-          "url": "https://treeily.com/",
-          "checked_at": "2026-12-02T14:34:14.896071+00:00",
-          "evidence_file": "data/evidence/updater/external-2026-12-02/treeily.json",
-          "sha256": "3cfb1c4f737eced19cca59a5f1dcdd9e9d76a15e7f04db885f785a14402e5919",
-          "verified_scope": "Публичная страница проекта; текстовое извлечение и авторские заявления, не независимый тест."
-        }
-      ]
+    ],
+    "evidence": {
+        "data/evidence/updater/external-2026-12-02/glyphforge.json": "{\"url\":\"https://glyphforge.com/\",\"checked_at\":\"2026-12-02T14:34:11.618791+00:00\",\"http_status\":200,\"content\":\"Extracted data is ingested into Neo4j and validated with 30+ integrity checks.\",\"original_sha256\":\"780c668932d4e4b841830e460236fd734d9c34ec969585f8bf169f34060301e9\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}",
+        "data/evidence/updater/external-2026-12-02/geneagenie.json": "{\"url\":\"https://www.geneagenie.be/en/\",\"checked_at\":\"2026-12-02T14:34:12.605221+00:00\",\"http_status\":200,\"content\":\"two handwriting recognition models read every line, an AI corrects them\",\"original_sha256\":\"d79b9527bddeba94f56a34a63489b62eaaeba99c17d7b7a5b86d6a61417ae8ea\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}",
+        "data/evidence/updater/external-2026-12-02/askgenealogy.json": "{\"url\":\"https://askgenealogy.com/\",\"checked_at\":\"2026-12-02T14:34:14.196595+00:00\",\"http_status\":200,\"content\":\"Nothing changes in your tree until you accept.\",\"original_sha256\":\"cf08a46e272612b5168a253b1c4d02b660e6179c20ea4eefcff797b233c7252d\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}",
+        "data/evidence/updater/external-2026-12-02/leaves.json": "{\"url\":\"https://leaves.family/\",\"checked_at\":\"2026-12-02T14:34:14.640287+00:00\",\"http_status\":200,\"content\":\"Confidence belongs to each source-and-fact pairing: high, medium or low.\",\"original_sha256\":\"59178d3ef68b1a5a3f60ff245a41882865a8007168ebcfa877ec5c2e03129afa\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}",
+        "data/evidence/updater/external-2026-12-02/treeily.json": "{\"url\":\"https://treeily.com/\",\"checked_at\":\"2026-12-02T14:34:14.896071+00:00\",\"http_status\":200,\"content\":\"Treeily was called GED-VIEW until November 2026.\",\"original_sha256\":\"775258d63a85cf3dbd4046262a549b62a579d4cb4ed1333a8d24480be5927890\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}"
     }
-  ],
-  "evidence": {
-    "data/evidence/updater/external-2026-12-02/glyphforge.json": "{\"url\":\"https://glyphforge.com/\",\"checked_at\":\"2026-12-02T14:34:11.618791+00:00\",\"http_status\":200,\"content\":\"Extracted data is ingested into Neo4j and validated with 30+ integrity checks.\",\"original_sha256\":\"780c668932d4e4b841830e460236fd734d9c34ec969585f8bf169f34060301e9\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}",
-    "data/evidence/updater/external-2026-12-02/geneagenie.json": "{\"url\":\"https://www.geneagenie.be/en/\",\"checked_at\":\"2026-12-02T14:34:12.605221+00:00\",\"http_status\":200,\"content\":\"two handwriting recognition models read every line, an AI corrects them\",\"original_sha256\":\"d79b9527bddeba94f56a34a63489b62eaaeba99c17d7b7a5b86d6a61417ae8ea\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}",
-    "data/evidence/updater/external-2026-12-02/askgenealogy.json": "{\"url\":\"https://askgenealogy.com/\",\"checked_at\":\"2026-12-02T14:34:14.196595+00:00\",\"http_status\":200,\"content\":\"Nothing changes in your tree until you accept.\",\"original_sha256\":\"cf08a46e272612b5168a253b1c4d02b660e6179c20ea4eefcff797b233c7252d\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}",
-    "data/evidence/updater/external-2026-12-02/leaves.json": "{\"url\":\"https://leaves.family/\",\"checked_at\":\"2026-12-02T14:34:14.640287+00:00\",\"http_status\":200,\"content\":\"Confidence belongs to each source-and-fact pairing: high, medium or low.\",\"original_sha256\":\"59178d3ef68b1a5a3f60ff245a41882865a8007168ebcfa877ec5c2e03129afa\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}",
-    "data/evidence/updater/external-2026-12-02/treeily.json": "{\"url\":\"https://treeily.com/\",\"checked_at\":\"2026-12-02T14:34:14.896071+00:00\",\"http_status\":200,\"content\":\"Treeily was called GED-VIEW until November 2026.\",\"original_sha256\":\"775258d63a85cf3dbd4046262a549b62a579d4cb4ed1333a8d24480be5927890\",\"capture_artifact\":\"15616588439\",\"representation\":\"verbatim text excerpt from captured HTML; original archived separately\"}"
-  }
 }
