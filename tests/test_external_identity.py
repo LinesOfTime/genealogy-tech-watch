@@ -4,6 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from discoveries import repo_key
+from catalog_model import classification, schema
 
 
 class ExternalIdentityTests(unittest.TestCase):
@@ -24,6 +25,12 @@ class ExternalIdentityTests(unittest.TestCase):
                       'https://example.org/#a', 'https://example.org/a/../b',
                       'https://github.com/a/b/blob/main/README.md'):
             self.assertIsNone(repo_key(value), value)
+
+    def test_external_origin_without_inferred_type(self):
+        c = classification({'origin': 'Внешний мониторинг', 'section': 'External'}, None)
+        self.assertEqual(c['origin'], 'external')
+        self.assertEqual(c['primary_type'], 'unknown')
+        self.assertIn('external', schema()['items']['properties']['classification']['properties']['origin']['enum'])
 
 
 if __name__ == '__main__':
