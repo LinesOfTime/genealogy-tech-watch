@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "8f0764893d76a68c3ea48dd93892e1c03c78cdd46cf4975844b3f4f7bf6167ec",
+  "source_hash": "f032c176bbecd2b4b8f5554d9fe55c838f2e617b2ea326f8e232666ad8c8bafe",
   "tasks": [
     {
       "id": "transcribe",
@@ -19450,6 +19450,545 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "transcribe",
+      "project": "https://glyphforge.com",
+      "url": "https://glyphforge.com/",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://glyphforge.com",
+          "field": "description",
+          "excerpt": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://glyphforge.com",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · Person Resolver",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://glyphforge.com",
+          "field": "editorial_summary",
+          "excerpt": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "OCR/HTR · извлечение связей"
+        }
+      },
+      "purpose": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+      "use_case": "Проверить переход от изображения документа к структурированным утверждениям с источником.",
+      "license": "Не установлена",
+      "limitations": "Доступность полноценного рабочего режима, русский язык, качество и лицензия не подтверждены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "resolve",
+      "project": "https://glyphforge.com",
+      "url": "https://glyphforge.com/",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://glyphforge.com",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · Person Resolver",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "OCR/HTR · извлечение связей"
+        }
+      },
+      "purpose": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+      "use_case": "Проверить переход от изображения документа к структурированным утверждениям с источником.",
+      "license": "Не установлена",
+      "limitations": "Доступность полноценного рабочего режима, русский язык, качество и лицензия не подтверждены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "На копии данных проверьте известный дубль и двух разных однофамильцев. Сравните источники и убедитесь, что ошибочное объединение можно отменить."
+    },
+    {
+      "task": "gedcom",
+      "project": "https://glyphforge.com",
+      "url": "https://glyphforge.com/",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://glyphforge.com",
+          "field": "description",
+          "excerpt": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://glyphforge.com",
+          "field": "editorial_summary",
+          "excerpt": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "OCR/HTR · извлечение связей"
+        }
+      },
+      "purpose": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+      "use_case": "Проверить переход от изображения документа к структурированным утверждениям с источником.",
+      "license": "Не установлена",
+      "limitations": "Доступность полноценного рабочего режима, русский язык, качество и лицензия не подтверждены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "transcribe",
+      "project": "https://www.geneagenie.be/en",
+      "url": "https://www.geneagenie.be/en/",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://www.geneagenie.be/en",
+          "field": "use_case",
+          "excerpt": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://www.geneagenie.be/en",
+          "field": "components",
+          "excerpt": "OCR/HTR · Archive Adapter · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://www.geneagenie.be/en",
+          "field": "editorial_use_case",
+          "excerpt": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный поиск · OCR/HTR · MCP"
+        }
+      },
+      "purpose": "GeneaGenie. Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+      "use_case": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
+      "license": "Не установлена",
+      "limitations": "Основное покрытие: Бельгия, Нидерланды и север Франции. Часть функций платная. Лицензия кода и точность не установлены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "resolve",
+      "project": "https://www.geneagenie.be/en",
+      "url": "https://www.geneagenie.be/en/",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://www.geneagenie.be/en",
+          "field": "description",
+          "excerpt": "GeneaGenie. Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://www.geneagenie.be/en",
+          "field": "editorial_summary",
+          "excerpt": "GeneaGenie. Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный поиск · OCR/HTR · MCP"
+        }
+      },
+      "purpose": "GeneaGenie. Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+      "use_case": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
+      "license": "Не установлена",
+      "limitations": "Основное покрытие: Бельгия, Нидерланды и север Франции. Часть функций платная. Лицензия кода и точность не установлены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "На копии данных проверьте известный дубль и двух разных однофамильцев. Сравните источники и убедитесь, что ошибочное объединение можно отменить."
+    },
+    {
+      "task": "agents",
+      "project": "https://www.geneagenie.be/en",
+      "url": "https://www.geneagenie.be/en/",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://www.geneagenie.be/en",
+          "field": "components",
+          "excerpt": "OCR/HTR · Archive Adapter · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный поиск · OCR/HTR · MCP"
+        }
+      },
+      "purpose": "GeneaGenie. Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+      "use_case": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
+      "license": "Не установлена",
+      "limitations": "Основное покрытие: Бельгия, Нидерланды и север Франции. Часть функций платная. Лицензия кода и точность не установлены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "research",
+      "project": "https://askgenealogy.com",
+      "url": "https://askgenealogy.com/",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://askgenealogy.com",
+          "field": "use_case",
+          "excerpt": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://askgenealogy.com",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://askgenealogy.com",
+          "field": "editorial_use_case",
+          "excerpt": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский кабинет · ИИ"
+        }
+      },
+      "purpose": "AskGenealogy. Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+      "use_case": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
+      "license": "Не установлена",
+      "limitations": "Российское покрытие и точность не проверены. Условия обработки личных данных и лицензия требуют проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "https://askgenealogy.com",
+      "url": "https://askgenealogy.com/",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://askgenealogy.com",
+          "field": "description",
+          "excerpt": "AskGenealogy. Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://askgenealogy.com",
+          "field": "editorial_summary",
+          "excerpt": "AskGenealogy. Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский кабинет · ИИ"
+        }
+      },
+      "purpose": "AskGenealogy. Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+      "use_case": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
+      "license": "Не установлена",
+      "limitations": "Российское покрытие и точность не проверены. Условия обработки личных данных и лицензия требуют проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "agents",
+      "project": "https://askgenealogy.com",
+      "url": "https://askgenealogy.com/",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://askgenealogy.com",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский кабинет · ИИ"
+        }
+      },
+      "purpose": "AskGenealogy. Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+      "use_case": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
+      "license": "Не установлена",
+      "limitations": "Российское покрытие и точность не проверены. Условия обработки личных данных и лицензия требуют проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "research",
+      "project": "https://leaves.family",
+      "url": "https://leaves.family/",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://leaves.family",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогический кабинет · доказательность"
+        }
+      },
+      "purpose": "Leaves. Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+      "use_case": "Сопоставить хранение неопределённых дат и уверенности для каждой пары факт–источник.",
+      "license": "Не установлена",
+      "limitations": "Облачное хранение, часть возможностей совместной работы платная. Лицензия кода не установлена.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "https://leaves.family",
+      "url": "https://leaves.family/",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://leaves.family",
+          "field": "description",
+          "excerpt": "Leaves. Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://leaves.family",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://leaves.family",
+          "field": "editorial_summary",
+          "excerpt": "Leaves. Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогический кабинет · доказательность"
+        }
+      },
+      "purpose": "Leaves. Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+      "use_case": "Сопоставить хранение неопределённых дат и уверенности для каждой пары факт–источник.",
+      "license": "Не установлена",
+      "limitations": "Облачное хранение, часть возможностей совместной работы платная. Лицензия кода не установлена.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "resolve",
+      "project": "https://treeily.com",
+      "url": "https://treeily.com/",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://treeily.com",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Person Resolver · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "GEDCOM · проверка и обмен"
+        }
+      },
+      "purpose": "Treeily (ранее GED-VIEW). Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
+      "use_case": "Проверить на синтетическом дереве сохранность источников, связей, нестандартных тегов и кириллицы.",
+      "license": "Не установлена",
+      "limitations": "Заявление об отсутствии отправки данных не проверено инструментально. Лицензия кода не установлена.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "На копии данных проверьте известный дубль и двух разных однофамильцев. Сравните источники и убедитесь, что ошибочное объединение можно отменить."
+    },
+    {
+      "task": "research",
+      "project": "https://treeily.com",
+      "url": "https://treeily.com/",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://treeily.com",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Person Resolver · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "GEDCOM · проверка и обмен"
+        }
+      },
+      "purpose": "Treeily (ранее GED-VIEW). Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
+      "use_case": "Проверить на синтетическом дереве сохранность источников, связей, нестандартных тегов и кириллицы.",
+      "license": "Не установлена",
+      "limitations": "Заявление об отсутствии отправки данных не проверено инструментально. Лицензия кода не установлена.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "https://treeily.com",
+      "url": "https://treeily.com/",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://treeily.com",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Person Resolver · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "GEDCOM · проверка и обмен"
+        }
+      },
+      "purpose": "Treeily (ранее GED-VIEW). Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
+      "use_case": "Проверить на синтетическом дереве сохранность источников, связей, нестандартных тегов и кириллицы.",
+      "license": "Не установлена",
+      "limitations": "Заявление об отсутствии отправки данных не проверено инструментально. Лицензия кода не установлена.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
     }
   ]
 }

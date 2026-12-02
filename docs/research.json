@@ -21422,5 +21422,315 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "https://glyphforge.com": {
+    "watch_events": [
+      {
+        "discovery_id": "external:glyphforge:2026-12-02",
+        "date": "2026-12-02",
+        "change": "GlyphForge: Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+        "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+        "new_state": "Структурированная исследовательская карточка внешнего проекта",
+        "significance_reason": "Проверить переход от изображения документа к структурированным утверждениям с источником.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://glyphforge.com/"
+          }
+        ],
+        "url": "https://glyphforge.com/",
+        "claims_vs_verified": {
+          "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+          "author_claims": "Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+          "independent_testing": "Не проводилось"
+        },
+        "risks": [
+          "Доступность полноценного рабочего режима, русский язык, качество и лицензия не подтверждены."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T14:56:23.392349+00:00",
+        "reviewed_content_hash": "3170340fc5cf9aee4e555393e1379f4676411035b220e14618c3f0556ea07cf3"
+      }
+    ],
+    "editorial_summary": "GlyphForge. Авторы описывают распознавание исторических рукописей, извлечение родства, построение дерева и GEDCOM.",
+    "editorial_use_case": "Проверить переход от изображения документа к структурированным утверждениям с источником.",
+    "editorial_limitations": "Доступность полноценного рабочего режима, русский язык, качество и лицензия не подтверждены.",
+    "project_type": "OCR/HTR · извлечение связей",
+    "license": "Не установлена",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-02",
+    "source_evidence": "https://glyphforge.com/",
+    "maturity": "Публичный сайт; зрелость не проверена",
+    "profile_provenance": {
+      "discovery_id": "external:glyphforge:2026-12-02",
+      "reviewed_content_hash": "3170340fc5cf9aee4e555393e1379f4676411035b220e14618c3f0556ea07cf3",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://glyphforge.com/"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "https://www.geneagenie.be/en": {
+    "watch_events": [
+      {
+        "discovery_id": "external:geneagenie:2026-12-02",
+        "date": "2026-12-02",
+        "change": "GeneaGenie: Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+        "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+        "new_state": "Структурированная исследовательская карточка внешнего проекта",
+        "significance_reason": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://www.geneagenie.be/en/"
+          }
+        ],
+        "url": "https://www.geneagenie.be/en/",
+        "claims_vs_verified": {
+          "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+          "author_claims": "Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+          "independent_testing": "Не проводилось"
+        },
+        "risks": [
+          "Основное покрытие: Бельгия, Нидерланды и север Франции. Часть функций платная. Лицензия кода и точность не установлены."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T14:56:23.392349+00:00",
+        "reviewed_content_hash": "898d162bd9617adfc62847b2212df52320cb05468daedba3cc7b25033ae3eccc"
+      }
+    ],
+    "editorial_summary": "GeneaGenie. Описаны нечёткое сопоставление записей, обработка сканов с ручной проверкой и агентный доступ к поиску.",
+    "editorial_use_case": "Сопоставить каскад двух HTR-моделей с последующей коррекцией и проверкой по оригиналу.",
+    "editorial_limitations": "Основное покрытие: Бельгия, Нидерланды и север Франции. Часть функций платная. Лицензия кода и точность не установлены.",
+    "project_type": "Архивный поиск · OCR/HTR · MCP",
+    "license": "Не установлена",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-02",
+    "source_evidence": "https://www.geneagenie.be/en/",
+    "maturity": "Публичный сайт; зрелость не проверена",
+    "profile_provenance": {
+      "discovery_id": "external:geneagenie:2026-12-02",
+      "reviewed_content_hash": "898d162bd9617adfc62847b2212df52320cb05468daedba3cc7b25033ae3eccc",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://www.geneagenie.be/en/"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "https://askgenealogy.com": {
+    "watch_events": [
+      {
+        "discovery_id": "external:askgenealogy:2026-12-02",
+        "date": "2026-12-02",
+        "change": "AskGenealogy: Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+        "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+        "new_state": "Структурированная исследовательская карточка внешнего проекта",
+        "significance_reason": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://askgenealogy.com/"
+          }
+        ],
+        "url": "https://askgenealogy.com/",
+        "claims_vs_verified": {
+          "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+          "author_claims": "Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+          "independent_testing": "Не проводилось"
+        },
+        "risks": [
+          "Российское покрытие и точность не проверены. Условия обработки личных данных и лицензия требуют проверки."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T14:56:23.392349+00:00",
+        "reviewed_content_hash": "ce6ca5d38458be033123809268eebf1d8ea9ae7ed4ad6a3cc7beb93f1e63e7a4"
+      }
+    ],
+    "editorial_summary": "AskGenealogy. Сервис описывает поиск в открытых архивах по дереву или GEDCOM и сохранение принятых предложений со ссылками на источники.",
+    "editorial_use_case": "Изучить предложенные записи, подтверждение пользователем и отделение гипотезы от доказательства.",
+    "editorial_limitations": "Российское покрытие и точность не проверены. Условия обработки личных данных и лицензия требуют проверки.",
+    "project_type": "Исследовательский кабинет · ИИ",
+    "license": "Не установлена",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-02",
+    "source_evidence": "https://askgenealogy.com/",
+    "maturity": "Публичный сайт; зрелость не проверена",
+    "profile_provenance": {
+      "discovery_id": "external:askgenealogy:2026-12-02",
+      "reviewed_content_hash": "ce6ca5d38458be033123809268eebf1d8ea9ae7ed4ad6a3cc7beb93f1e63e7a4",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://askgenealogy.com/"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "https://leaves.family": {
+    "watch_events": [
+      {
+        "discovery_id": "external:leaves:2026-12-02",
+        "date": "2026-12-02",
+        "change": "Leaves: Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+        "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+        "new_state": "Структурированная исследовательская карточка внешнего проекта",
+        "significance_reason": "Сопоставить хранение неопределённых дат и уверенности для каждой пары факт–источник.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://leaves.family/"
+          }
+        ],
+        "url": "https://leaves.family/",
+        "claims_vs_verified": {
+          "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+          "author_claims": "Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+          "independent_testing": "Не проводилось"
+        },
+        "risks": [
+          "Облачное хранение, часть возможностей совместной работы платная. Лицензия кода не установлена."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T14:56:23.392349+00:00",
+        "reviewed_content_hash": "170ec4e0e40a43e275988445aebc1770d9e98300a725700c604143d0dd5bf665"
+      }
+    ],
+    "editorial_summary": "Leaves. Публичная бета: привязка источников к утверждениям, степени уверенности, неопределённые даты и GEDCOM 7.",
+    "editorial_use_case": "Сопоставить хранение неопределённых дат и уверенности для каждой пары факт–источник.",
+    "editorial_limitations": "Облачное хранение, часть возможностей совместной работы платная. Лицензия кода не установлена.",
+    "project_type": "Генеалогический кабинет · доказательность",
+    "license": "Не установлена",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-02",
+    "source_evidence": "https://leaves.family/",
+    "maturity": "Публичный сайт; зрелость не проверена",
+    "profile_provenance": {
+      "discovery_id": "external:leaves:2026-12-02",
+      "reviewed_content_hash": "170ec4e0e40a43e275988445aebc1770d9e98300a725700c604143d0dd5bf665",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://leaves.family/"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "https://treeily.com": {
+    "watch_events": [
+      {
+        "discovery_id": "external:treeily:2026-12-02",
+        "date": "2026-12-02",
+        "change": "Treeily (ранее GED-VIEW): Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
+        "previous_state": "Отдельный редакционный обзор, вне основного каталога",
+        "new_state": "Структурированная исследовательская карточка внешнего проекта",
+        "significance_reason": "Проверить на синтетическом дереве сохранность источников, связей, нестандартных тегов и кириллицы.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://treeily.com/"
+          }
+        ],
+        "url": "https://treeily.com/",
+        "claims_vs_verified": {
+          "verified": "Получена и проверена публичная HTML-страница; сохранён точный фрагмент и SHA-256 исходного ответа.",
+          "author_claims": "Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
+          "independent_testing": "Не проводилось"
+        },
+        "risks": [
+          "Заявление об отсутствии отправки данных не проверено инструментально. Лицензия кода не установлена."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T14:56:23.392349+00:00",
+        "reviewed_content_hash": "3f6bcb3db6966b958d47b272c15a1f7916017bc9a5be03224a6f38ed4bcb2072"
+      }
+    ],
+    "editorial_summary": "Treeily (ранее GED-VIEW). Заявлены локальная обработка файла в браузере, сравнение, объединение, разделение, исправление и конвертация форматов.",
+    "editorial_use_case": "Проверить на синтетическом дереве сохранность источников, связей, нестандартных тегов и кириллицы.",
+    "editorial_limitations": "Заявление об отсутствии отправки данных не проверено инструментально. Лицензия кода не установлена.",
+    "project_type": "GEDCOM · проверка и обмен",
+    "license": "Не установлена",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-02",
+    "source_evidence": "https://treeily.com/",
+    "maturity": "Публичный сайт; зрелость не проверена",
+    "profile_provenance": {
+      "discovery_id": "external:treeily:2026-12-02",
+      "reviewed_content_hash": "3f6bcb3db6966b958d47b272c15a1f7916017bc9a5be03224a6f38ed4bcb2072",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://treeily.com/"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }
