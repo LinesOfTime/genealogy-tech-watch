@@ -52,8 +52,15 @@ var CatalogIO = (() => {
       for(const field of scalarFields)if(card[field]!==undefined&&typeof card[field]!=='string')throw Error(`Карточка ${i+1}: поле ${field} должно быть строкой.`);
       if(!card.name?.trim()||!card.url)throw Error(`Карточка ${i+1}: нужны name и url.`);
       let url;try{url=new URL(card.url)}catch{throw Error(`Карточка ${i+1}: неверный URL.`)}
-      if(url.protocol!=='https:'||!['github.com','www.github.com','gitlab.com'].includes(url.hostname)||url.username||url.password||url.port||url.search||url.hash||!/^\/[\w.-]+(?:\/[\w.-]+)?\/?$/.test(url.pathname))throw Error(`Карточка ${i+1}: нужен безопасный HTTPS-адрес GitHub или GitLab.`);
-      const identity=url.hostname.replace(/^www\./,'')+url.pathname.replace(/\/$/,'').replace(/\.git$/i,'').toLowerCase(),name=card.name.toLowerCase();
+      const repository=['github.com','www.github.com','gitlab.com'].includes(url.hostname);
+      const external=card.origin==='Внешний мониторинг';
+      const repositoryPath=/^\/[\w.-]+(?:\/[\w.-]+)?\/?$/.test(url.pathname);
+      const externalPath=/^(?:\/[A-Za-z0-9._~-]+)*\/?$/.test(url.pathname);
+      const externalHost=/^(?:[a-z0-9-]+\.)+[a-z0-9-]+$/.test(url.hostname)&&! /^(?:www\.)?(?:github|gitlab)\.com\./.test(url.hostname);
+      if(url.protocol!=='https:'||url.username||url.password||url.port||url.search||url.hash||
+          (repository?!repositoryPath:!external||!externalHost||!externalPath))throw Error(`Карточка ${i+1}: нужен безопасный HTTPS-адрес проекта.`);
+      const identity=repository?url.hostname.replace(/^www\./,'')+url.pathname.replace(/\/$/,'').replace(/\.git$/i,'').toLowerCase():url.hostname+url.pathname.replace(/\/$/,'');
+      const name=card.name.toLowerCase();
       if(names.has(name)||urls.has(identity))throw Error(`Карточка ${i+1}: повтор имени или адреса.`);
       names.add(name);urls.add(identity);
       if(card.legal_notes!==undefined){
