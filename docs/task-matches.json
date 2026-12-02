@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "796cd0357addee5c5b2688b76e002fb9511a6b253f44930b30ef1edfcc9a498e",
+  "source_hash": "a8af84d22f172e8119222759018f3abbe2e63a1003fab784b75819b0c0faf0fd",
   "tasks": [
     {
       "id": "transcribe",
@@ -19196,6 +19196,39 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "research",
+      "project": "uezdy/uezdy.github.io",
+      "url": "https://github.com/uezdy/uezdy.github.io",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "uezdy/uezdy.github.io",
+          "field": "components",
+          "excerpt": "Archive Adapter · Indexer · Research Workspace",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архив генеалогических сообществ"
+        }
+      },
+      "purpose": "Уезды (https://uezdy.github.io/) — статический веб-архив генеалогических Telegram-сообществ с автоматизированным экспортом и публикацией.",
+      "use_case": "Архитектурный образец для индексации коллективных генеалогических знаний и поиска упоминаний архивов, населенных пунктов и фамилий.",
+      "license": "Не установлено",
+      "limitations": "Лицензия кода и права на переписку не установлены; полнота и актуальность архива не проверены независимо; ИИ-функции не подтверждены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
     }
   ]
 }

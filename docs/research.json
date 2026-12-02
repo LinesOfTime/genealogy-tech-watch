@@ -21135,5 +21135,85 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "uezdy/uezdy.github.io": {
+    "watch_events": [
+      {
+        "discovery_id": "github:uezdy/uezdy.github.io:watch-2026-12-02-16f96f2",
+        "date": "2026-10-14",
+        "change": "Уезды — публичный статический архив генеалогических Telegram-сообществ: экспорт сообщений, темы и связи ответов, инкрементальное обновление, Next.js и GitHub Pages.",
+        "previous_state": "Проект отсутствует в каталоге.",
+        "new_state": "Проверены документация и конфигурация 17 групп; две отмечены skipExport. Настроен еженедельный экспорт и публикация.",
+        "significance_reason": "Архивирование коллективных генеалогических знаний и потенциальная основа для поиска архивных шифров, фамилий и исторической географии.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/data/groups.json"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/.github/workflows/deploy-pages.yml"
+          }
+        ],
+        "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md",
+        "claims_vs_verified": {
+          "verified": "На фиксированном коммите проверены README, список групп и workflow; 17 групп в конфигурации, две с skipExport. Лицензионный файл LICENSE по этому пути не найден.",
+          "author_claims": "README описывает первоначальный полный экспорт и последующее инкрементальное обновление, хранение тем и связей ответов.",
+          "independent_testing": "Не проводилось; фактическая полнота архива и актуальность всех групп не проверены."
+        },
+        "risks": [
+          "Права на код и повторное использование сообщений не установлены",
+          "Персональные данные участников и условия публикации переписки требуют проверки",
+          "Семантический поиск и извлечение сущностей не подтверждены как реализованные функции"
+        ],
+        "license": "Не установлено",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T06:52:16.371416+00:00",
+        "reviewed_content_hash": "636a571703e4b419ce2744f893da1c47178c3ffeab09ced0f91a1abeecae52b1"
+      }
+    ],
+    "editorial_summary": "Уезды (https://uezdy.github.io/) — статический веб-архив генеалогических Telegram-сообществ с автоматизированным экспортом и публикацией.",
+    "editorial_use_case": "Архитектурный образец для индексации коллективных генеалогических знаний и поиска упоминаний архивов, населенных пунктов и фамилий.",
+    "editorial_limitations": "Лицензия кода и права на переписку не установлены; полнота и актуальность архива не проверены независимо; ИИ-функции не подтверждены.",
+    "project_type": "Архив генеалогических сообществ",
+    "license": "Не установлено",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-02",
+    "source_evidence": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md",
+    "maturity": "Публичный репозиторий и сайт https://uezdy.github.io/; автоматизация описана кодом; независимое испытание не проводилось.",
+    "profile_provenance": {
+      "discovery_id": "github:uezdy/uezdy.github.io:watch-2026-12-02-16f96f2",
+      "reviewed_content_hash": "636a571703e4b419ce2744f893da1c47178c3ffeab09ced0f91a1abeecae52b1",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md"
+        },
+        {
+          "type": "commit",
+          "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/data/groups.json"
+        },
+        {
+          "type": "commit",
+          "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/.github/workflows/deploy-pages.yml"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }

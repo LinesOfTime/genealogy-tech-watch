@@ -38159,5 +38159,137 @@
       "evidence_level": null,
       "assessment_sources": []
     }
+  },
+  {
+    "name": "uezdy/uezdy.github.io",
+    "url": "https://github.com/uezdy/uezdy.github.io",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Уезды (https://uezdy.github.io/) — статический веб-архив генеалогических Telegram-сообществ с автоматизированным экспортом и публикацией.",
+    "use_case": "Архитектурный образец для индексации коллективных генеалогических знаний и поиска упоминаний архивов, населенных пунктов и фамилий.",
+    "limitations": "Лицензия кода и права на переписку не установлены; полнота и актуальность архива не проверены независимо; ИИ-функции не подтверждены.",
+    "license": "Не установлено",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-10-14",
+    "test_status": "Не тестировалось",
+    "source": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:uezdy/uezdy.github.io:watch-2026-12-02-16f96f2",
+        "date": "2026-10-14",
+        "change": "Уезды — публичный статический архив генеалогических Telegram-сообществ: экспорт сообщений, темы и связи ответов, инкрементальное обновление, Next.js и GitHub Pages.",
+        "previous_state": "Проект отсутствует в каталоге.",
+        "new_state": "Проверены документация и конфигурация 17 групп; две отмечены skipExport. Настроен еженедельный экспорт и публикация.",
+        "significance_reason": "Архивирование коллективных генеалогических знаний и потенциальная основа для поиска архивных шифров, фамилий и исторической географии.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/data/groups.json"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/.github/workflows/deploy-pages.yml"
+          }
+        ],
+        "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md",
+        "claims_vs_verified": {
+          "verified": "На фиксированном коммите проверены README, список групп и workflow; 17 групп в конфигурации, две с skipExport. Лицензионный файл LICENSE по этому пути не найден.",
+          "author_claims": "README описывает первоначальный полный экспорт и последующее инкрементальное обновление, хранение тем и связей ответов.",
+          "independent_testing": "Не проводилось; фактическая полнота архива и актуальность всех групп не проверены."
+        },
+        "risks": [
+          "Права на код и повторное использование сообщений не установлены",
+          "Персональные данные участников и условия публикации переписки требуют проверки",
+          "Семантический поиск и извлечение сущностей не подтверждены как реализованные функции"
+        ],
+        "license": "Не установлено",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T06:52:16.371416+00:00",
+        "reviewed_content_hash": "636a571703e4b419ce2744f893da1c47178c3ffeab09ced0f91a1abeecae52b1"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Archive Adapter",
+      "Indexer",
+      "Research Workspace"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Уезды — публичный статический архив генеалогических Telegram-сообществ: экспорт сообщений, темы и связи ответов, инкрементальное обновление, Next.js и GitHub Pages.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md"
+        },
+        {
+          "type": "commit",
+          "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/data/groups.json"
+        },
+        {
+          "type": "commit",
+          "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/.github/workflows/deploy-pages.yml"
+        }
+      ],
+      "discovery_id": "github:uezdy/uezdy.github.io:watch-2026-12-02-16f96f2",
+      "reviewed_content_hash": "636a571703e4b419ce2744f893da1c47178c3ffeab09ced0f91a1abeecae52b1",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Архив генеалогических сообществ",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-02",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-02T06:52:16.371416+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md",
+            "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/data/groups.json",
+            "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/.github/workflows/deploy-pages.yml"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   }
 ]

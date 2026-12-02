@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "Значимые изменения проектов",
+    "summary": "Утверждённые события; источники и дельты указаны в записях.",
+    "items": [
+      {
+        "repo": "uezdy/uezdy.github.io",
+        "priority": "P1",
+        "change": "Уезды — публичный статический архив генеалогических Telegram-сообществ: экспорт сообщений, темы и связи ответов, инкрементальное обновление, Next.js и GitHub Pages.",
+        "link": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md",
+        "components": "Archive Adapter · Indexer · Research Workspace",
+        "action": "Изучить архитектуру архивирования и построения поискового индекса; не копировать переписку без проверки прав и правовых оснований.",
+        "event_date": "2026-10-14",
+        "significance_reason": "Архивирование коллективных генеалогических знаний и потенциальная основа для поиска архивных шифров, фамилий и исторической географии.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T06:52:16.371416+00:00",
+        "discovery_id": "github:uezdy/uezdy.github.io:watch-2026-12-02-16f96f2",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/README.md"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/data/groups.json"
+          },
+          {
+            "type": "commit",
+            "url": "https://github.com/uezdy/uezdy.github.io/blob/16f96f26f0581987b0ce02bd23f792f2d63528be/.github/workflows/deploy-pages.yml"
+          }
+        ],
+        "research_link": "project.html?repo=uezdy%2Fuezdy.github.io",
+        "previous_state": "Проект отсутствует в каталоге.",
+        "new_state": "Проверены документация и конфигурация 17 групп; две отмечены skipExport. Настроен еженедельный экспорт и публикация."
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "title": "Значимые изменения проектов",
     "summary": "Утверждённые события; источники и дельты указаны в записях.",
