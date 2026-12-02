@@ -21278,5 +21278,149 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "montasim/rootstory": {
+    "watch_events": [
+      {
+        "discovery_id": "github:montasim/rootstory:watch-2026-12-02-c10fcb5",
+        "date": "2026-10-08",
+        "change": "Rootstory — локальный семейный архив в браузере: дерево, биографические данные, фотографии, хронология и календарь.",
+        "previous_state": "Отсутствует в каталоге",
+        "new_state": "Rootstory — локальный семейный архив в браузере: дерево, биографические данные, фотографии, хронология и календарь.",
+        "significance_reason": "Изучить локальное хранение и переносимый архив семейной истории, импорт GEDCOM и экспорт резервных копий. Для российского кабинета интересна архитектура автономного хранения.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/LICENSE"
+          }
+        ],
+        "url": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены README и LICENSE закреплённой ревизии; лицензия подтверждена текстом файла.",
+          "author_claims": "Rootstory — локальный семейный архив в браузере: дерево, биографические данные, фотографии, хронология и календарь.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Данные в IndexedDB могут исчезнуть при очистке браузера; автоматической синхронизации нет. GEDCOM/CSV теряют часть специфичных полей. Русский интерфейс и качество обмена не проверены."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T11:54:24.094930+00:00",
+        "reviewed_content_hash": "5b85eeec9c001adf78427096f60a345b6fdaa3999a0365913549cf7353ca8f77"
+      }
+    ],
+    "editorial_summary": "Rootstory — локальный семейный архив в браузере: дерево, биографические данные, фотографии, хронология и календарь.",
+    "editorial_use_case": "Изучить локальное хранение и переносимый архив семейной истории, импорт GEDCOM и экспорт резервных копий. Для российского кабинета интересна архитектура автономного хранения.",
+    "editorial_limitations": "Данные в IndexedDB могут исчезнуть при очистке браузера; автоматической синхронизации нет. GEDCOM/CSV теряют часть специфичных полей. Русский интерфейс и качество обмена не проверены.",
+    "project_type": "Готовое приложение",
+    "license": "MIT",
+    "license_evidence": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-02",
+    "source_evidence": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/README.md",
+    "maturity": "Документированное браузерное приложение с исходным кодом; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:montasim/rootstory:watch-2026-12-02-c10fcb5",
+      "reviewed_content_hash": "5b85eeec9c001adf78427096f60a345b6fdaa3999a0365913549cf7353ca8f77",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "shefelchana/genealogy-guide-ru": {
+    "watch_events": [
+      {
+        "discovery_id": "github:shefelchana/genealogy-guide-ru:watch-2026-12-02-98fa8a3",
+        "date": "2026-11-24",
+        "change": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами.",
+        "previous_state": "Отсутствует в каталоге",
+        "new_state": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами.",
+        "significance_reason": "Сопоставить маршрут поиска, фиксацию гипотез, проверку сканов и источников, инструкции AGENTS.md и llms.txt с методикой генеалогического кабинета.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/LICENSE"
+          }
+        ],
+        "url": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены README и LICENSE закреплённой ревизии; лицензия подтверждена текстом файла.",
+          "author_claims": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Автор указывает преимущественное внимание к еврейским семьям Подолии, Киевщины и Бессарабии; православные, крестьянские линии и ранние ревизии освещены ограниченно. Сторонние материалы не входят в лицензию руководства. Проверка ссылок и практический пилот необходимы."
+        ],
+        "license": "CC BY 4.0 (тексты); MIT (код)",
+        "license_evidence": [
+          "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T11:54:24.094930+00:00",
+        "reviewed_content_hash": "9daf21ed621c02f126c8eaf1d3091fdd5bc6e1edb0330b1758c108120779fc9d"
+      }
+    ],
+    "editorial_summary": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами.",
+    "editorial_use_case": "Сопоставить маршрут поиска, фиксацию гипотез, проверку сканов и источников, инструкции AGENTS.md и llms.txt с методикой генеалогического кабинета.",
+    "editorial_limitations": "Автор указывает преимущественное внимание к еврейским семьям Подолии, Киевщины и Бессарабии; православные, крестьянские линии и ранние ревизии освещены ограниченно. Сторонние материалы не входят в лицензию руководства. Проверка ссылок и практический пилот необходимы.",
+    "project_type": "Методика / справочник",
+    "license": "CC BY 4.0 (тексты); MIT (код)",
+    "license_evidence": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-02",
+    "source_evidence": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/README.md",
+    "maturity": "Опубликованное руководство, версия 0.5.11; проверена документация, не воспроизводилось исследование.",
+    "profile_provenance": {
+      "discovery_id": "github:shefelchana/genealogy-guide-ru:watch-2026-12-02-98fa8a3",
+      "reviewed_content_hash": "9daf21ed621c02f126c8eaf1d3091fdd5bc6e1edb0330b1758c108120779fc9d",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }

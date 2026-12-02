@@ -34,6 +34,60 @@
         "research_link": "project.html?repo=uezdy%2Fuezdy.github.io",
         "previous_state": "Проект отсутствует в каталоге.",
         "new_state": "Проверены документация и конфигурация 17 групп; две отмечены skipExport. Настроен еженедельный экспорт и публикация."
+      },
+      {
+        "repo": "montasim/rootstory",
+        "priority": "P2",
+        "change": "Rootstory — локальный семейный архив в браузере: дерево, биографические данные, фотографии, хронология и календарь.",
+        "link": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/README.md",
+        "components": "Research Workspace · GEDCOM/data model",
+        "action": "Пользователь утвердил пакет; добавить новую карточку с явными ограничениями и источниками.",
+        "event_date": "2026-10-08",
+        "significance_reason": "Изучить локальное хранение и переносимый архив семейной истории, импорт GEDCOM и экспорт резервных копий. Для российского кабинета интересна архитектура автономного хранения.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T11:54:24.094930+00:00",
+        "discovery_id": "github:montasim/rootstory:watch-2026-12-02-c10fcb5",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/montasim/rootstory/blob/c10fcb5e5345bf4b3d560767bc4045bc8546c86d/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=montasim%2Frootstory",
+        "previous_state": "Отсутствует в каталоге",
+        "new_state": "Rootstory — локальный семейный архив в браузере: дерево, биографические данные, фотографии, хронология и календарь."
+      },
+      {
+        "repo": "shefelchana/genealogy-guide-ru",
+        "priority": "P1",
+        "change": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами.",
+        "link": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/README.md",
+        "components": "Research Workspace · provenance/evidence · Archive Adapter · API/MCP/agent layer",
+        "action": "Пользователь утвердил пакет; добавить новую карточку с явными ограничениями и источниками.",
+        "event_date": "2026-11-24",
+        "significance_reason": "Сопоставить маршрут поиска, фиксацию гипотез, проверку сканов и источников, инструкции AGENTS.md и llms.txt с методикой генеалогического кабинета.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-02T11:54:24.094930+00:00",
+        "discovery_id": "github:shefelchana/genealogy-guide-ru:watch-2026-12-02-98fa8a3",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/shefelchana/genealogy-guide-ru/blob/98fa8a361102c1bdc12c4ea2957fb2250be9b358/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=shefelchana%2Fgenealogy-guide-ru",
+        "previous_state": "Отсутствует в каталоге",
+        "new_state": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами."
       }
     ]
   },

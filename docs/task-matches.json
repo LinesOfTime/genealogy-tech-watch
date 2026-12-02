@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "5c8a0dc9db52e63b9b492676704c68b9e0f512cf090f4dfe740e2573d7c5fd15",
+  "source_hash": "8f0764893d76a68c3ea48dd93892e1c03c78cdd46cf4975844b3f4f7bf6167ec",
   "tasks": [
     {
       "id": "transcribe",
@@ -19276,6 +19276,180 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "На копии данных проверьте известный дубль и двух разных однофамильцев. Сравните источники и убедитесь, что ошибочное объединение можно отменить."
+    },
+    {
+      "task": "research",
+      "project": "montasim/rootstory",
+      "url": "https://github.com/montasim/rootstory",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "montasim/rootstory",
+          "field": "components",
+          "excerpt": "Research Workspace · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Готовое приложение"
+        }
+      },
+      "purpose": "Rootstory — локальный семейный архив в браузере: дерево, биографические данные, фотографии, хронология и календарь.",
+      "use_case": "Изучить локальное хранение и переносимый архив семейной истории, импорт GEDCOM и экспорт резервных копий. Для российского кабинета интересна архитектура автономного хранения.",
+      "license": "MIT",
+      "limitations": "Данные в IndexedDB могут исчезнуть при очистке браузера; автоматической синхронизации нет. GEDCOM/CSV теряют часть специфичных полей. Русский интерфейс и качество обмена не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "montasim/rootstory",
+      "url": "https://github.com/montasim/rootstory",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "montasim/rootstory",
+          "field": "use_case",
+          "excerpt": "Изучить локальное хранение и переносимый архив семейной истории, импорт GEDCOM и экспорт резервных копий. Для российского кабинета интересна архитектура автономного хранения.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "montasim/rootstory",
+          "field": "components",
+          "excerpt": "Research Workspace · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "montasim/rootstory",
+          "field": "editorial_use_case",
+          "excerpt": "Изучить локальное хранение и переносимый архив семейной истории, импорт GEDCOM и экспорт резервных копий. Для российского кабинета интересна архитектура автономного хранения.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Готовое приложение"
+        }
+      },
+      "purpose": "Rootstory — локальный семейный архив в браузере: дерево, биографические данные, фотографии, хронология и календарь.",
+      "use_case": "Изучить локальное хранение и переносимый архив семейной истории, импорт GEDCOM и экспорт резервных копий. Для российского кабинета интересна архитектура автономного хранения.",
+      "license": "MIT",
+      "limitations": "Данные в IndexedDB могут исчезнуть при очистке браузера; автоматической синхронизации нет. GEDCOM/CSV теряют часть специфичных полей. Русский интерфейс и качество обмена не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "research",
+      "project": "shefelchana/genealogy-guide-ru",
+      "url": "https://github.com/shefelchana/genealogy-guide-ru",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "shefelchana/genealogy-guide-ru",
+          "field": "use_case",
+          "excerpt": "Сопоставить маршрут поиска, фиксацию гипотез, проверку сканов и источников, инструкции AGENTS.md и llms.txt с методикой генеалогического кабинета.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "shefelchana/genealogy-guide-ru",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · Archive Adapter · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "shefelchana/genealogy-guide-ru",
+          "field": "editorial_use_case",
+          "excerpt": "Сопоставить маршрут поиска, фиксацию гипотез, проверку сканов и источников, инструкции AGENTS.md и llms.txt с методикой генеалогического кабинета.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "reference",
+        "label": "Спецификации и методики",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Методика / справочник"
+        }
+      },
+      "purpose": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами.",
+      "use_case": "Сопоставить маршрут поиска, фиксацию гипотез, проверку сканов и источников, инструкции AGENTS.md и llms.txt с методикой генеалогического кабинета.",
+      "license": "CC BY 4.0 (тексты); MIT (код)",
+      "limitations": "Автор указывает преимущественное внимание к еврейским семьям Подолии, Киевщины и Бессарабии; православные, крестьянские линии и ранние ревизии освещены ограниченно. Сторонние материалы не входят в лицензию руководства. Проверка ссылок и практический пилот необходимы.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "agents",
+      "project": "shefelchana/genealogy-guide-ru",
+      "url": "https://github.com/shefelchana/genealogy-guide-ru",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "shefelchana/genealogy-guide-ru",
+          "field": "description",
+          "excerpt": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "shefelchana/genealogy-guide-ru",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · Archive Adapter · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "shefelchana/genealogy-guide-ru",
+          "field": "editorial_summary",
+          "excerpt": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "reference",
+        "label": "Спецификации и методики",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Методика / справочник"
+        }
+      },
+      "purpose": "«Поиск предков» — русскоязычное руководство версии 0.5.11 по генеалогическим источникам Российской империи и СССР и работе с ИИ-агентами.",
+      "use_case": "Сопоставить маршрут поиска, фиксацию гипотез, проверку сканов и источников, инструкции AGENTS.md и llms.txt с методикой генеалогического кабинета.",
+      "license": "CC BY 4.0 (тексты); MIT (код)",
+      "limitations": "Автор указывает преимущественное внимание к еврейским семьям Подолии, Киевщины и Бессарабии; православные, крестьянские линии и ранние ревизии освещены ограниченно. Сторонние материалы не входят в лицензию руководства. Проверка ссылок и практический пилот необходимы.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
     }
   ]
 }
