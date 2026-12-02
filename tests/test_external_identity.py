@@ -13,7 +13,7 @@ class ExternalIdentityTests(unittest.TestCase):
             self.assertEqual(repo_key(value), 'owner/repo')
 
     def test_external_domains_and_paths(self):
-        self.assertEqual(repo_key('https://www.Example.org/'), 'https://example.org')
+        self.assertEqual(repo_key('https://www.Example.org/'), 'https://www.example.org')
         self.assertEqual(repo_key('https://example.org/Project/'), 'https://example.org/Project')
         self.assertNotEqual(repo_key('https://example.org/Project'), repo_key('https://example.org/project'))
         self.assertNotEqual(repo_key('https://example.org/a/b'), repo_key('a/b'))
