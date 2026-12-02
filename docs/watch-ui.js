@@ -148,3 +148,17 @@ WatchUI.bindFilterState = (ids, render, resetId) => {
   restore();
   return true;
 };
+
+// Editorial external resources are separate from the GitHub-only catalogue.
+if (typeof document !== 'undefined') {
+  const addExternalProjectsLink = () => {
+    const nav = document.querySelector('.site-nav__links');
+    if (!nav || nav.querySelector('a[href="external-projects.html"]')) return;
+    const link = document.createElement('a');
+    link.href = 'external-projects.html';
+    link.textContent = 'Внешние проекты';
+    nav.appendChild(link);
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addExternalProjectsLink, {once:true});
+  else addExternalProjectsLink();
+}
