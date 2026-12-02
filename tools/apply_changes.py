@@ -83,13 +83,15 @@ def build_plan(root, records, edition_date):
         card = next((c for c in catalog if c['url'] in match), None)
         if card is None:
             # No inferred factual description, priority or license claim.
-            card = dict(name=identity, url=r['canonical_url'], section='Новые исследования / GitHub Watch',
+            external = identity.startswith('https://')
+            card = dict(name=identity, url=r['canonical_url'], section=('Новые исследования / внешние проекты' if external else 'Новые исследования / GitHub Watch'),
                         description=r['change_summary'], use_case='Не оценено', limitations='Не оценено',
                         license=r['license'], license_status='См. источники события; независимая проверка не заявлена',
                         priority='Не оценён', priority_original='Не оценён',
                         verification='Редакционная проверка источников события; см. историю', verified_at=r['event_date'],
                         test_status='Не тестировалось', source=r['source_urls'][0]['url'],
-                        status='Дополнение из GitHub Watch', history=[], origin='GitHub Watch',
+                        status=('Дополнение из мониторинга внешних проектов' if external else 'Дополнение из GitHub Watch'),
+                        history=[], origin=('Внешний мониторинг' if external else 'GitHub Watch'),
                         components=r['components'])
             profile = r.get('catalog_profile')
             if profile is not None:
