@@ -36,5 +36,12 @@ for(let i=0;i<original.length;i++){
   assert.equal(exported[i].research?.editorial_summary,research[original[i].name.toLowerCase()]?.editorial_summary);
   assert.equal(JSON.stringify(exported[i].history?.map(event=>event.change)),JSON.stringify(original[i].history?.map(event=>event.change)));
 }
+const external={name:'External',url:'https://example.org/',origin:'Внешний мониторинг'};
+assert.equal(JSON.stringify(validate([external])),JSON.stringify([external]));
+assert.throws(()=>validate([{...external,url:'http://example.org/'}]));
+assert.throws(()=>validate([{...external,url:'https://user@example.org/'}]));
+assert.throws(()=>validate([{...external,url:'https://github.com.evil.example/a/b'}]));
+assert.throws(()=>validate([external,{...external,name:'Duplicate',url:'https://example.org'}]));
+assert.equal(validate([{...external,url:'https://example.org/A'},{...external,name:'Other',url:'https://example.org/a'}]).length,2);
 assert.equal(validate([]).length,0);
 console.log('Catalog JSON IO passed: lossless object round-trip, unsafe URLs, duplicates and malformed fields rejected.');
