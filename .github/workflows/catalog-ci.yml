@@ -23,5 +23,9 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Validate published catalogue
         run: python3 tools/watch_pipeline.py validate
+      - name: JavaScript catalogue and interface tests
+        run: |
+          node tests/catalog_io.cjs
+          node tests/ui_smoke.cjs
       - name: Check whitespace
         run: git diff --check
