@@ -10,11 +10,15 @@ function fixture(seed) {
   const get = id => { if (!elements.has(id)) elements.set(id, {value:'', innerHTML:'', textContent:'', addEventListener(){}}); return elements.get(id); };
   get('seed').textContent = JSON.stringify(seed);
   get('usage-seed').textContent = read('docs/usage-context.json');
-  const context = vm.createContext({document:{getElementById:get, title:''}, URL, URLSearchParams, structuredClone,
+  const links=[];
+  const nav={querySelector(){return links.find(a=>a.href==='external-projects.html')||null;},appendChild(a){links.push(a);}};
+  const context = vm.createContext({document:{getElementById:get, title:'',querySelector(selector){return selector==='.site-nav__links'?nav:null;},createElement(){return {};}}, URL, URLSearchParams, structuredClone,
     location:{search:''}, localStorage:{getItem(){throw Error('Storage must never override published data');},setItem(){throw Error('No persistence');}}, console});
   vm.runInContext(read('docs/section-data.js'), context);
   vm.runInContext(read('docs/watch-ui.js'), context);
   vm.runInContext(read('docs/catalog-io.js'), context);
+  assert.equal(links.length,1);
+  assert.equal(links[0].href,'external-projects.html');
   return {get,context};
 }
 function count(html, className) { return (html.match(new RegExp('<article class="' + className, 'g')) || []).length; }
