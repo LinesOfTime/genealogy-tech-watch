@@ -70,9 +70,17 @@
       "corpus": {
         "language": "French",
         "records": 7720,
-        "train": 6178,
-        "validation": 784,
-        "test": 758
+        "train": 6887,
+        "validation": 859,
+        "test": 806,
+        "previous_reported_split": {
+          "train": 6178,
+          "validation": 784,
+          "test": 758
+        },
+        "split_sum": 8552,
+        "split_checked_on": "2026-12-03",
+        "split_caveat": "Dataset summary still says 7720 records, current image split totals 8552; per-period benchmark counts sum to 758. Exact benchmark revision not established."
       },
       "results": [
         {
@@ -89,6 +97,76 @@
           "model": "Qwen2.5-VL-7B fine-tuned",
           "metric": "WER",
           "percent": 21.25
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "CER",
+          "percent": 31.2,
+          "subset": "before 1600",
+          "n_images": 13
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "WER",
+          "percent": 50.11,
+          "subset": "before 1600",
+          "n_images": 13
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "CER",
+          "percent": 15.77,
+          "subset": "1600–1650",
+          "n_images": 169
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "WER",
+          "percent": 30.5,
+          "subset": "1600–1650",
+          "n_images": 169
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "CER",
+          "percent": 8.91,
+          "subset": "1650–1700",
+          "n_images": 162
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "WER",
+          "percent": 20.45,
+          "subset": "1650–1700",
+          "n_images": 162
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "CER",
+          "percent": 8.82,
+          "subset": "1700–1750",
+          "n_images": 210
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "WER",
+          "percent": 20.18,
+          "subset": "1700–1750",
+          "n_images": 210
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "CER",
+          "percent": 7.19,
+          "subset": "1750–1800",
+          "n_images": 204
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "WER",
+          "percent": 18.88,
+          "subset": "1750–1800",
+          "n_images": 204
         }
       ],
       "links": [
@@ -96,7 +174,8 @@
           "target": "specialized-fine-tuning",
           "relation": "method"
         }
-      ]
+      ],
+      "benchmark_date_caveat": "Card labels benchmark May 2025 but includes later model generations; date requires clarification."
     },
     {
       "id": "belpop-vlm",
