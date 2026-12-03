@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "kind": "published_literature_results",
+  "editorial_date": "2026-12-03",
+  "limitations": [
+    "Reported by authors, not independently reproduced",
+    "Metrics from different corpora, segmentation and normalization regimes must not be pooled or ranked",
+    "Unknown fields are null; no inference of Russian handwriting performance"
+  ],
+  "studies": [
+    {
+      "id": "paleo-ocr",
+      "title": "Paleo-OCR",
+      "sources": [
+        "https://github.com/crlsrmrlsz/paleo-ocr"
+      ],
+      "corpus": {
+        "language": "Spanish",
+        "period": "16th century",
+        "pages": 55
+      },
+      "results": [
+        {
+          "model": "Transkribus Spanish Sage",
+          "metric": "CER",
+          "percent": 38.3,
+          "subset": "55-page study",
+          "normalization": "without normalization"
+        },
+        {
+          "model": "Agentic VLM pipeline with YOLO segmentation",
+          "metric": "CER",
+          "percent": 38.6,
+          "subset": "55-page study",
+          "normalization": "without normalization"
+        },
+        {
+          "model": "Claude Opus 4.6",
+          "metric": "CER",
+          "percent": 18.4,
+          "subset": "5 selected pages",
+          "resolution_px": 1568
+        },
+        {
+          "model": "Claude Opus 4.6",
+          "metric": "CER",
+          "percent": 57.4,
+          "subset": "5 selected pages",
+          "resolution_px": 512
+        }
+      ],
+      "links": [
+        {
+          "target": "segmentation",
+          "relation": "method"
+        },
+        {
+          "target": "resolution-control",
+          "relation": "experimental factor"
+        }
+      ]
+    },
+    {
+      "id": "dai-recordgold-atr",
+      "title": "DAI-CReTDHI-RecordGold-ATR",
+      "sources": [
+        "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR"
+      ],
+      "corpus": {
+        "language": "French",
+        "records": 7720,
+        "train": 6178,
+        "validation": 784,
+        "test": 758
+      },
+      "results": [
+        {
+          "model": "Qwen2.5-VL-7B",
+          "metric": "CER",
+          "percent": 44.1
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "CER",
+          "percent": 9.24
+        },
+        {
+          "model": "Qwen2.5-VL-7B fine-tuned",
+          "metric": "WER",
+          "percent": 21.25
+        }
+      ],
+      "links": [
+        {
+          "target": "specialized-fine-tuning",
+          "relation": "method"
+        }
+      ]
+    },
+    {
+      "id": "belpop-vlm",
+      "title": "Belpop-VLM-Benchmark",
+      "sources": [
+        "https://doi.org/10.1007/s42803-026-00137-9",
+        "https://github.com/gabriel-frossard/Belpop-VLM-Benchmark"
+      ],
+      "corpus": {
+        "language": "French",
+        "document_type": "historical death records"
+      },
+      "results": [],
+      "links": [
+        {
+          "target": "record-structure",
+          "relation": "evaluation topic"
+        }
+      ]
+    },
+    {
+      "id": "dare",
+      "title": "DARE",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s10032-026-00587-5",
+        "https://zenodo.org/records/17589563",
+        "https://github.com/TorbenSDJohansen/DARE"
+      ],
+      "corpus": {
+        "languages": [
+          "Danish",
+          "Swedish"
+        ],
+        "public_dataset_images": 3029166,
+        "public_dataset_test_images": 152414,
+        "public_dataset_tokens": 9682027
+      },
+      "results": [
+        {
+          "model": "EfficientNetV2",
+          "metric": "SeqAcc",
+          "percent_range": [
+            92,
+            99
+          ],
+          "subset": "reported range; exact experiment denominator not established in editorial summary"
+        }
+      ],
+      "links": [
+        {
+          "target": "date-extraction",
+          "relation": "specialized recognition"
+        }
+      ]
+    }
+  ]
+}
