@@ -77,5 +77,8 @@
   "github:crlsrmrlsz/paleo-ocr:watch-2026-12-03-81a35a1": "e0cbb5eeac8e276992fe0d653c4a554d598572c3fe7043a52b85258f6826429d",
   "github:TorbenSDJohansen/DARE:watch-2026-12-03-a9cb92d": "955a4bb6a87da8c5ed07f9de8edad4f9ada3b350ea82ff6b3428179122b5ecc0",
   "github:mgcrea/mcp-genealogy:watch-2026-12-03-e19730b": "a27204f7eab6901510d73525adf2949e0f1823771fc63d0a0de8c30ce5955c39",
-  "github:pdgoldsmith/genealogy_agent:watch-2026-12-03-366f29d": "418ed8d12379086dc628ef48046cf65126d73fe0fb37ecf3211fb28a13840b98"
+  "github:pdgoldsmith/genealogy_agent:watch-2026-12-03-366f29d": "418ed8d12379086dc628ef48046cf65126d73fe0fb37ecf3211fb28a13840b98",
+  "external:teklia:2026-12-03": "b384c623f5d11946bfc3ef6a0c790396c4f9dc1310b6b9e278feb636238c0778",
+  "external:pastpaths:2026-12-03": "f3f26fee65d7481bee6a336addebb06083a8e02cae413dd8214f1b33cc1c1da2",
+  "external:belpop:2026-12-03": "86da1e52ef94dc9a7306de68bff3a91a08bf4b7ffc0278e5ba07002d765b6e6f"
 }

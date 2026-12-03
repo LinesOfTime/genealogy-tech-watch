@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "4e9d5b43fe5db0ea2d2bcd1f644b0468e5ae06a5c8a240cc90729a58247aece7",
+  "source_hash": "c9a04f2ae954d26c6f12142144900fde5e25ef1eb9b8704feb36bf4559cc6e5e",
   "tasks": [
     {
       "id": "transcribe",
@@ -20391,6 +20391,194 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "transcribe",
+      "project": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR",
+      "url": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://huggingface.co/datasets/teklia/dai-cretdhi-recordgold-atr",
+          "field": "description",
+          "excerpt": "Teklia DAI-RecordGold-ATR — французские исторические записи и эталонные транскрипции.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://huggingface.co/datasets/teklia/dai-cretdhi-recordgold-atr",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://huggingface.co/datasets/teklia/dai-cretdhi-recordgold-atr",
+          "field": "editorial_summary",
+          "excerpt": "Teklia DAI-RecordGold-ATR — французские исторические записи и эталонные транскрипции.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "data",
+        "label": "Наборы данных и примеры",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Набор данных"
+        }
+      },
+      "purpose": "Teklia DAI-RecordGold-ATR — французские исторические записи и эталонные транскрипции.",
+      "use_case": "Изучить дообучение VLM и раздельную оценку исторических периодов.",
+      "license": "MIT",
+      "limitations": "В карточке набора расходятся размеры корпуса; права на исходные изображения отдельно не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "https://www.pastpaths.se/en",
+      "url": "https://www.pastpaths.se/en/",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://www.pastpaths.se/en",
+          "field": "components",
+          "excerpt": "Research Workspace · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Приложение"
+        }
+      },
+      "purpose": "PastPaths 1.14.0 — генеалогическое приложение; журнал изменений описывает GEDCOM, события, связи, резервные копии.",
+      "use_case": "Изучить контроль согласованности и обратимый импорт.",
+      "license": "Не установлена",
+      "limitations": "Лицензия кода и независимая проверка не установлены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "https://www.pastpaths.se/en",
+      "url": "https://www.pastpaths.se/en/",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://www.pastpaths.se/en",
+          "field": "description",
+          "excerpt": "PastPaths 1.14.0 — генеалогическое приложение; журнал изменений описывает GEDCOM, события, связи, резервные копии.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://www.pastpaths.se/en",
+          "field": "components",
+          "excerpt": "Research Workspace · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://www.pastpaths.se/en",
+          "field": "editorial_summary",
+          "excerpt": "PastPaths 1.14.0 — генеалогическое приложение; журнал изменений описывает GEDCOM, события, связи, резервные копии.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Приложение"
+        }
+      },
+      "purpose": "PastPaths 1.14.0 — генеалогическое приложение; журнал изменений описывает GEDCOM, события, связи, резервные копии.",
+      "use_case": "Изучить контроль согласованности и обратимый импорт.",
+      "license": "Не установлена",
+      "limitations": "Лицензия кода и независимая проверка не установлены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "transcribe",
+      "project": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+      "url": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+          "field": "description",
+          "excerpt": "Belpop-VLM — статья о сравнении VLM и традиционных HTR на французских исторических актах о смерти.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+          "field": "use_case",
+          "excerpt": "Изучить оценку транскрипции текста и полевых пометок.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+          "field": "components",
+          "excerpt": "OCR/HTR",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+          "field": "editorial_summary",
+          "excerpt": "Belpop-VLM — статья о сравнении VLM и традиционных HTR на французских исторических актах о смерти.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+          "field": "editorial_use_case",
+          "excerpt": "Изучить оценку транскрипции текста и полевых пометок.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Научная публикация"
+        }
+      },
+      "purpose": "Belpop-VLM — статья о сравнении VLM и традиционных HTR на французских исторических актах о смерти.",
+      "use_case": "Изучить оценку транскрипции текста и полевых пометок.",
+      "license": "Не установлена",
+      "limitations": "Доступность кода не подтверждена; показатели авторов не воспроизведены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
     }
   ]
 }

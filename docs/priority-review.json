@@ -2,16 +2,16 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 227,
+    "total": 230,
     "priorities": {
       "P3": 3,
       "P2": 95,
       "P1": 85,
-      "Не оценён": 44
+      "Не оценён": 47
     },
     "states": {
-      "reference_issue": 4,
-      "missing": 30,
+      "reference_issue": 5,
+      "missing": 32,
       "changed": 0,
       "triaged": 13,
       "proposed": 0,
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 52,
+    "missing_evaluations": 55,
     "independent_reports": 0
   },
   "states": {
@@ -23697,6 +23697,174 @@
           "file": "docs/research.json",
           "field": "project_type",
           "excerpt": "Исследовательский агент"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-03",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Выбрать задачу и роль проекта; проверить первоисточники и условия небольшой пробы до назначения приоритета.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR",
+      "url": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR",
+      "legacy_priority": "Не оценён",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-03",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-03T14:18:27.899872+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "missing",
+      "legacy_state": "missing",
+      "state_label": "Оценка отсутствует",
+      "role": {
+        "id": "data",
+        "label": "Наборы данных и примеры",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Набор данных"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-03",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Выбрать задачу и роль проекта; проверить первоисточники и условия небольшой пробы до назначения приоритета.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "https://www.pastpaths.se/en",
+      "url": "https://www.pastpaths.se/en/",
+      "legacy_priority": "Не оценён",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-03",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-03T14:18:27.899872+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://www.pastpaths.se/en/changelog/"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "reference_issue",
+      "legacy_state": "reference_issue",
+      "state_label": "Сначала проверить ссылку",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Приложение"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-03",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Это профиль владельца, не отдельный репозиторий. Разобрать семейство адаптеров и проверить нужный проект.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+      "url": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+      "legacy_priority": "Не оценён",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-03",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-03T14:18:27.899872+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://link.springer.com/article/10.1007/s42803-026-00137-9"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "missing",
+      "legacy_state": "missing",
+      "state_label": "Оценка отсутствует",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Научная публикация"
         }
       },
       "evidence_level": null,

@@ -39691,5 +39691,336 @@
       "evidence_level": null,
       "assessment_sources": []
     }
+  },
+  {
+    "name": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR",
+    "url": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR",
+    "section": "Новые исследования / внешние проекты",
+    "description": "Teklia DAI-RecordGold-ATR — французские исторические записи и эталонные транскрипции.",
+    "use_case": "Изучить дообучение VLM и раздельную оценку исторических периодов.",
+    "limitations": "В карточке набора расходятся размеры корпуса; права на исходные изображения отдельно не проверены.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "Не оценён",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-03",
+    "test_status": "Не тестировалось",
+    "source": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR",
+    "status": "Дополнение из мониторинга внешних проектов",
+    "history": [
+      {
+        "discovery_id": "external:teklia:2026-12-03",
+        "date": "2026-12-03",
+        "change": "Teklia DAI-RecordGold-ATR — французские исторические записи и эталонные транскрипции.",
+        "previous_state": "Редакционный обзор вне каталога",
+        "new_state": "Teklia DAI-RecordGold-ATR — французские исторические записи и эталонные транскрипции.",
+        "significance_reason": "Изучить дообучение VLM и раздельную оценку исторических периодов.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR"
+          }
+        ],
+        "url": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR",
+        "claims_vs_verified": {
+          "verified": "Получен и прочитан текст публичного источника.",
+          "author_claims": "Teklia DAI-RecordGold-ATR — французские исторические записи и эталонные транскрипции.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "В карточке набора расходятся размеры корпуса; права на исходные изображения отдельно не проверены."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-03T14:18:27.899872+00:00",
+        "reviewed_content_hash": "b384c623f5d11946bfc3ef6a0c790396c4f9dc1310b6b9e278feb636238c0778"
+      }
+    ],
+    "origin": "Внешний мониторинг",
+    "components": [
+      "OCR/HTR",
+      "Indexer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Teklia DAI-RecordGold-ATR — французские исторические записи и эталонные транскрипции.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR"
+        }
+      ],
+      "discovery_id": "external:teklia:2026-12-03",
+      "reviewed_content_hash": "b384c623f5d11946bfc3ef6a0c790396c4f9dc1310b6b9e278feb636238c0778",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Набор данных",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "external",
+      "origin_label": "Внешний мониторинг",
+      "original_section": "Новые исследования / внешние проекты",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-03",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-03T14:18:27.899872+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://huggingface.co/datasets/Teklia/DAI-CReTDHI-RecordGold-ATR"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "https://www.pastpaths.se/en",
+    "url": "https://www.pastpaths.se/en/",
+    "section": "Новые исследования / внешние проекты",
+    "description": "PastPaths 1.14.0 — генеалогическое приложение; журнал изменений описывает GEDCOM, события, связи, резервные копии.",
+    "use_case": "Изучить контроль согласованности и обратимый импорт.",
+    "limitations": "Лицензия кода и независимая проверка не установлены.",
+    "license": "Не установлена",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "Не оценён",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-11-29",
+    "test_status": "Не тестировалось",
+    "source": "https://www.pastpaths.se/en/changelog/",
+    "status": "Дополнение из мониторинга внешних проектов",
+    "history": [
+      {
+        "discovery_id": "external:pastpaths:2026-12-03",
+        "date": "2026-11-29",
+        "change": "PastPaths 1.14.0 — генеалогическое приложение; журнал изменений описывает GEDCOM, события, связи, резервные копии.",
+        "previous_state": "Редакционный обзор вне каталога",
+        "new_state": "PastPaths 1.14.0 — генеалогическое приложение; журнал изменений описывает GEDCOM, события, связи, резервные копии.",
+        "significance_reason": "Изучить контроль согласованности и обратимый импорт.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://www.pastpaths.se/en/changelog/"
+          }
+        ],
+        "url": "https://www.pastpaths.se/en/changelog/",
+        "claims_vs_verified": {
+          "verified": "Получен и прочитан текст публичного источника.",
+          "author_claims": "PastPaths 1.14.0 — генеалогическое приложение; журнал изменений описывает GEDCOM, события, связи, резервные копии.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Лицензия кода и независимая проверка не установлены."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-03T14:18:27.899872+00:00",
+        "reviewed_content_hash": "f3f26fee65d7481bee6a336addebb06083a8e02cae413dd8214f1b33cc1c1da2"
+      }
+    ],
+    "origin": "Внешний мониторинг",
+    "components": [
+      "Research Workspace",
+      "GEDCOM/data model"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "PastPaths 1.14.0 — генеалогическое приложение; журнал изменений описывает GEDCOM, события, связи, резервные копии.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://www.pastpaths.se/en/changelog/"
+        }
+      ],
+      "discovery_id": "external:pastpaths:2026-12-03",
+      "reviewed_content_hash": "f3f26fee65d7481bee6a336addebb06083a8e02cae413dd8214f1b33cc1c1da2",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Приложение",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "external",
+      "origin_label": "Внешний мониторинг",
+      "original_section": "Новые исследования / внешние проекты",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-03",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-03T14:18:27.899872+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://www.pastpaths.se/en/changelog/"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+    "url": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+    "section": "Новые исследования / внешние проекты",
+    "description": "Belpop-VLM — статья о сравнении VLM и традиционных HTR на французских исторических актах о смерти.",
+    "use_case": "Изучить оценку транскрипции текста и полевых пометок.",
+    "limitations": "Доступность кода не подтверждена; показатели авторов не воспроизведены.",
+    "license": "Не установлена",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "Не оценён",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-10-19",
+    "test_status": "Не тестировалось",
+    "source": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+    "status": "Дополнение из мониторинга внешних проектов",
+    "history": [
+      {
+        "discovery_id": "external:belpop:2026-12-03",
+        "date": "2026-10-19",
+        "change": "Belpop-VLM — статья о сравнении VLM и традиционных HTR на французских исторических актах о смерти.",
+        "previous_state": "Редакционный обзор вне каталога",
+        "new_state": "Belpop-VLM — статья о сравнении VLM и традиционных HTR на французских исторических актах о смерти.",
+        "significance_reason": "Изучить оценку транскрипции текста и полевых пометок.",
+        "source_urls": [
+          {
+            "type": "paper",
+            "url": "https://link.springer.com/article/10.1007/s42803-026-00137-9"
+          }
+        ],
+        "url": "https://link.springer.com/article/10.1007/s42803-026-00137-9",
+        "claims_vs_verified": {
+          "verified": "Получен и прочитан текст публичного источника.",
+          "author_claims": "Belpop-VLM — статья о сравнении VLM и традиционных HTR на французских исторических актах о смерти.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Доступность кода не подтверждена; показатели авторов не воспроизведены."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-03T14:18:27.899872+00:00",
+        "reviewed_content_hash": "86da1e52ef94dc9a7306de68bff3a91a08bf4b7ffc0278e5ba07002d765b6e6f"
+      }
+    ],
+    "origin": "Внешний мониторинг",
+    "components": [
+      "OCR/HTR"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Belpop-VLM — статья о сравнении VLM и традиционных HTR на французских исторических актах о смерти.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "paper",
+          "url": "https://link.springer.com/article/10.1007/s42803-026-00137-9"
+        }
+      ],
+      "discovery_id": "external:belpop:2026-12-03",
+      "reviewed_content_hash": "86da1e52ef94dc9a7306de68bff3a91a08bf4b7ffc0278e5ba07002d765b6e6f",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Научная публикация",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "external",
+      "origin_label": "Внешний мониторинг",
+      "original_section": "Новые исследования / внешние проекты",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-03",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-03T14:18:27.899872+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://link.springer.com/article/10.1007/s42803-026-00137-9"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   }
 ]
