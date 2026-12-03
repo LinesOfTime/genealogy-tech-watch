@@ -12,7 +12,8 @@
       "id": "paleo-ocr",
       "title": "Paleo-OCR",
       "sources": [
-        "https://github.com/crlsrmrlsz/paleo-ocr"
+        "https://github.com/crlsrmrlsz/paleo-ocr",
+        "https://github.com/crlsrmrlsz/paleo-ocr/blob/81a35a19c4f26240b53e7b3fb3fb7ea06d4e7f06/README.md"
       ],
       "corpus": {
         "language": "Spanish",
@@ -114,7 +115,12 @@
           "target": "record-structure",
           "relation": "evaluation topic"
         }
-      ]
+      ],
+      "source_access": {
+        "checked_on": "2026-12-03",
+        "repository": "GitHub API 404; code availability stated by article but not independently confirmed",
+        "article": "publisher abstract available"
+      }
     },
     {
       "id": "dare",
@@ -122,7 +128,8 @@
       "sources": [
         "https://link.springer.com/article/10.1007/s10032-026-00587-5",
         "https://zenodo.org/records/17589563",
-        "https://github.com/TorbenSDJohansen/DARE"
+        "https://github.com/TorbenSDJohansen/DARE",
+        "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/README.md"
       ],
       "corpus": {
         "languages": [
@@ -141,7 +148,15 @@
             92,
             99
           ],
-          "subset": "reported range; exact experiment denominator not established in editorial summary"
+          "subset": "reported range; exact experiment denominator not established in editorial summary; typical range, not minimum or maximum across all models"
+        },
+        {
+          "model": "M-PR-2",
+          "metric": "SeqAcc",
+          "percent": 84.2,
+          "subset": "PR-2; single-dataset model",
+          "sequence": "DD-M-YY",
+          "source": "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/README.md"
         }
       ],
       "links": [
