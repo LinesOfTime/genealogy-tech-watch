@@ -73,5 +73,9 @@
   "external:geneagenie:2026-12-02": "898d162bd9617adfc62847b2212df52320cb05468daedba3cc7b25033ae3eccc",
   "external:askgenealogy:2026-12-02": "ce6ca5d38458be033123809268eebf1d8ea9ae7ed4ad6a3cc7beb93f1e63e7a4",
   "external:leaves:2026-12-02": "170ec4e0e40a43e275988445aebc1770d9e98300a725700c604143d0dd5bf665",
-  "external:treeily:2026-12-02": "3f6bcb3db6966b958d47b272c15a1f7916017bc9a5be03224a6f38ed4bcb2072"
+  "external:treeily:2026-12-02": "3f6bcb3db6966b958d47b272c15a1f7916017bc9a5be03224a6f38ed4bcb2072",
+  "github:crlsrmrlsz/paleo-ocr:watch-2026-12-03-81a35a1": "e0cbb5eeac8e276992fe0d653c4a554d598572c3fe7043a52b85258f6826429d",
+  "github:TorbenSDJohansen/DARE:watch-2026-12-03-a9cb92d": "955a4bb6a87da8c5ed07f9de8edad4f9ada3b350ea82ff6b3428179122b5ecc0",
+  "github:mgcrea/mcp-genealogy:watch-2026-12-03-e19730b": "a27204f7eab6901510d73525adf2949e0f1823771fc63d0a0de8c30ce5955c39",
+  "github:pdgoldsmith/genealogy_agent:watch-2026-12-03-366f29d": "418ed8d12379086dc628ef48046cf65126d73fe0fb37ecf3211fb28a13840b98"
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "f032c176bbecd2b4b8f5554d9fe55c838f2e617b2ea326f8e232666ad8c8bafe",
+  "source_hash": "4e9d5b43fe5db0ea2d2bcd1f644b0468e5ae06a5c8a240cc90729a58247aece7",
   "tasks": [
     {
       "id": "transcribe",
@@ -19989,6 +19989,408 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "transcribe",
+      "project": "crlsrmrlsz/paleo-ocr",
+      "url": "https://github.com/crlsrmrlsz/paleo-ocr",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "crlsrmrlsz/paleo-ocr",
+          "field": "description",
+          "excerpt": "Paleo-OCR — сравнение HTR и агентных VLM на 55 страницах испанской скорописи.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "crlsrmrlsz/paleo-ocr",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "crlsrmrlsz/paleo-ocr",
+          "field": "editorial_summary",
+          "excerpt": "Paleo-OCR — сравнение HTR и агентных VLM на 55 страницах испанской скорописи.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский код"
+        }
+      },
+      "purpose": "Paleo-OCR — сравнение HTR и агентных VLM на 55 страницах испанской скорописи.",
+      "use_case": "Сравнить сегментацию и эффективное разрешение на русском корпусе.",
+      "license": "MIT",
+      "limitations": "Результаты авторов, переносимость на кириллицу не установлена.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "transcribe",
+      "project": "torbensdjohansen/dare",
+      "url": "https://github.com/TorbenSDJohansen/DARE",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "torbensdjohansen/dare",
+          "field": "description",
+          "excerpt": "DARE — специализированное распознавание рукописных дат; семь наборов, модели и код.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "torbensdjohansen/dare",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "torbensdjohansen/dare",
+          "field": "editorial_summary",
+          "excerpt": "DARE — специализированное распознавание рукописных дат; семь наборов, модели и код.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский код"
+        }
+      },
+      "purpose": "DARE — специализированное распознавание рукописных дат; семь наборов, модели и код.",
+      "use_case": "Проверять даты отдельным модулем; сравнить SeqAcc по типам документов.",
+      "license": "MIT",
+      "limitations": "Модели обучены на зарубежных данных; лицензии весов и данных отдельно не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "mgcrea/mcp-genealogy",
+      "url": "https://github.com/mgcrea/mcp-genealogy",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "mgcrea/mcp-genealogy",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · API/MCP/agent layer · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "MCP"
+        }
+      },
+      "purpose": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+      "use_case": "Изучить модель данных и сохранение ссылок на источники.",
+      "license": "MIT",
+      "limitations": "Автор предупреждает о запрете автоматизированного доступа Geneanet; не рекомендовать подключение без разрешения.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "mgcrea/mcp-genealogy",
+      "url": "https://github.com/mgcrea/mcp-genealogy",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "mgcrea/mcp-genealogy",
+          "field": "description",
+          "excerpt": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "mgcrea/mcp-genealogy",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · API/MCP/agent layer · provenance/evidence",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "mgcrea/mcp-genealogy",
+          "field": "editorial_summary",
+          "excerpt": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "MCP"
+        }
+      },
+      "purpose": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+      "use_case": "Изучить модель данных и сохранение ссылок на источники.",
+      "license": "MIT",
+      "limitations": "Автор предупреждает о запрете автоматизированного доступа Geneanet; не рекомендовать подключение без разрешения.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "agents",
+      "project": "mgcrea/mcp-genealogy",
+      "url": "https://github.com/mgcrea/mcp-genealogy",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "mgcrea/mcp-genealogy",
+          "field": "description",
+          "excerpt": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "mgcrea/mcp-genealogy",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · API/MCP/agent layer · provenance/evidence",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "mgcrea/mcp-genealogy",
+          "field": "editorial_summary",
+          "excerpt": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "MCP"
+        }
+      },
+      "purpose": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+      "use_case": "Изучить модель данных и сохранение ссылок на источники.",
+      "license": "MIT",
+      "limitations": "Автор предупреждает о запрете автоматизированного доступа Geneanet; не рекомендовать подключение без разрешения.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "transcribe",
+      "project": "pdgoldsmith/genealogy_agent",
+      "url": "https://github.com/pdgoldsmith/genealogy_agent",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "description",
+          "excerpt": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "components",
+          "excerpt": "Research Workspace · OCR/HTR · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "editorial_summary",
+          "excerpt": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский агент"
+        }
+      },
+      "purpose": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+      "use_case": "Изучить журнал источников и жизненный цикл гипотез.",
+      "license": "Apache-2.0",
+      "limitations": "Независимый запуск, качество HTR и реальные архивные интеграции не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "pdgoldsmith/genealogy_agent",
+      "url": "https://github.com/pdgoldsmith/genealogy_agent",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "description",
+          "excerpt": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "use_case",
+          "excerpt": "Изучить журнал источников и жизненный цикл гипотез.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "components",
+          "excerpt": "Research Workspace · OCR/HTR · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "editorial_summary",
+          "excerpt": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "editorial_use_case",
+          "excerpt": "Изучить журнал источников и жизненный цикл гипотез.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский агент"
+        }
+      },
+      "purpose": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+      "use_case": "Изучить журнал источников и жизненный цикл гипотез.",
+      "license": "Apache-2.0",
+      "limitations": "Независимый запуск, качество HTR и реальные архивные интеграции не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "pdgoldsmith/genealogy_agent",
+      "url": "https://github.com/pdgoldsmith/genealogy_agent",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "description",
+          "excerpt": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "editorial_summary",
+          "excerpt": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский агент"
+        }
+      },
+      "purpose": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+      "use_case": "Изучить журнал источников и жизненный цикл гипотез.",
+      "license": "Apache-2.0",
+      "limitations": "Независимый запуск, качество HTR и реальные архивные интеграции не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "agents",
+      "project": "pdgoldsmith/genealogy_agent",
+      "url": "https://github.com/pdgoldsmith/genealogy_agent",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "pdgoldsmith/genealogy_agent",
+          "field": "components",
+          "excerpt": "Research Workspace · OCR/HTR · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательский агент"
+        }
+      },
+      "purpose": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+      "use_case": "Изучить журнал источников и жизненный цикл гипотез.",
+      "license": "Apache-2.0",
+      "limitations": "Независимый запуск, качество HTR и реальные архивные интеграции не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
     }
   ]
 }

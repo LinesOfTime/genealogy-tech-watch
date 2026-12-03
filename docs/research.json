@@ -21732,5 +21732,293 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "crlsrmrlsz/paleo-ocr": {
+    "watch_events": [
+      {
+        "discovery_id": "github:crlsrmrlsz/paleo-ocr:watch-2026-12-03-81a35a1",
+        "date": "2026-04-08",
+        "change": "Paleo-OCR — сравнение HTR и агентных VLM на 55 страницах испанской скорописи.",
+        "previous_state": "Редакционный обзор вне каталога",
+        "new_state": "Paleo-OCR — сравнение HTR и агентных VLM на 55 страницах испанской скорописи.",
+        "significance_reason": "Сравнить сегментацию и эффективное разрешение на русском корпусе.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/crlsrmrlsz/paleo-ocr/blob/81a35a19c4f26240b53e7b3fb3fb7ea06d4e7f06/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/crlsrmrlsz/paleo-ocr/blob/81a35a19c4f26240b53e7b3fb3fb7ea06d4e7f06/LICENSE"
+          }
+        ],
+        "url": "https://github.com/crlsrmrlsz/paleo-ocr/blob/81a35a19c4f26240b53e7b3fb3fb7ea06d4e7f06/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и LICENSE закреплённой ревизии.",
+          "author_claims": "Paleo-OCR — сравнение HTR и агентных VLM на 55 страницах испанской скорописи.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Результаты авторов, переносимость на кириллицу не установлена."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://github.com/crlsrmrlsz/paleo-ocr/blob/81a35a19c4f26240b53e7b3fb3fb7ea06d4e7f06/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-03T12:41:10.767795+00:00",
+        "reviewed_content_hash": "e0cbb5eeac8e276992fe0d653c4a554d598572c3fe7043a52b85258f6826429d"
+      }
+    ],
+    "editorial_summary": "Paleo-OCR — сравнение HTR и агентных VLM на 55 страницах испанской скорописи.",
+    "editorial_use_case": "Сравнить сегментацию и эффективное разрешение на русском корпусе.",
+    "editorial_limitations": "Результаты авторов, переносимость на кириллицу не установлена.",
+    "project_type": "Исследовательский код",
+    "license": "MIT",
+    "license_evidence": "https://github.com/crlsrmrlsz/paleo-ocr/blob/81a35a19c4f26240b53e7b3fb3fb7ea06d4e7f06/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-03",
+    "source_evidence": "https://github.com/crlsrmrlsz/paleo-ocr/blob/81a35a19c4f26240b53e7b3fb3fb7ea06d4e7f06/README.md",
+    "maturity": "Публичный исходный код; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:crlsrmrlsz/paleo-ocr:watch-2026-12-03-81a35a1",
+      "reviewed_content_hash": "e0cbb5eeac8e276992fe0d653c4a554d598572c3fe7043a52b85258f6826429d",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/crlsrmrlsz/paleo-ocr/blob/81a35a19c4f26240b53e7b3fb3fb7ea06d4e7f06/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/crlsrmrlsz/paleo-ocr/blob/81a35a19c4f26240b53e7b3fb3fb7ea06d4e7f06/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "torbensdjohansen/dare": {
+    "watch_events": [
+      {
+        "discovery_id": "github:TorbenSDJohansen/DARE:watch-2026-12-03-a9cb92d",
+        "date": "2026-07-26",
+        "change": "DARE — специализированное распознавание рукописных дат; семь наборов, модели и код.",
+        "previous_state": "Редакционный обзор вне каталога",
+        "new_state": "DARE — специализированное распознавание рукописных дат; семь наборов, модели и код.",
+        "significance_reason": "Проверять даты отдельным модулем; сравнить SeqAcc по типам документов.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/LICENSE"
+          }
+        ],
+        "url": "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и LICENSE закреплённой ревизии.",
+          "author_claims": "DARE — специализированное распознавание рукописных дат; семь наборов, модели и код.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Модели обучены на зарубежных данных; лицензии весов и данных отдельно не проверены."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-03T12:41:10.767795+00:00",
+        "reviewed_content_hash": "955a4bb6a87da8c5ed07f9de8edad4f9ada3b350ea82ff6b3428179122b5ecc0"
+      }
+    ],
+    "editorial_summary": "DARE — специализированное распознавание рукописных дат; семь наборов, модели и код.",
+    "editorial_use_case": "Проверять даты отдельным модулем; сравнить SeqAcc по типам документов.",
+    "editorial_limitations": "Модели обучены на зарубежных данных; лицензии весов и данных отдельно не проверены.",
+    "project_type": "Исследовательский код",
+    "license": "MIT",
+    "license_evidence": "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-03",
+    "source_evidence": "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/README.md",
+    "maturity": "Публичный исходный код; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:TorbenSDJohansen/DARE:watch-2026-12-03-a9cb92d",
+      "reviewed_content_hash": "955a4bb6a87da8c5ed07f9de8edad4f9ada3b350ea82ff6b3428179122b5ecc0",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/TorbenSDJohansen/DARE/blob/a9cb92dfd62567f8876c6c9c75779b2a11a821ff/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "mgcrea/mcp-genealogy": {
+    "watch_events": [
+      {
+        "discovery_id": "github:mgcrea/mcp-genealogy:watch-2026-12-03-e19730b",
+        "date": "2026-11-21",
+        "change": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+        "previous_state": "Редакционный обзор вне каталога",
+        "new_state": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+        "significance_reason": "Изучить модель данных и сохранение ссылок на источники.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/mgcrea/mcp-genealogy/blob/e19730b5980559596e1ae0b8a1d0952b47b41d05/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/mgcrea/mcp-genealogy/blob/e19730b5980559596e1ae0b8a1d0952b47b41d05/LICENSE"
+          }
+        ],
+        "url": "https://github.com/mgcrea/mcp-genealogy/blob/e19730b5980559596e1ae0b8a1d0952b47b41d05/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и LICENSE закреплённой ревизии.",
+          "author_claims": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Автор предупреждает о запрете автоматизированного доступа Geneanet; не рекомендовать подключение без разрешения."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://github.com/mgcrea/mcp-genealogy/blob/e19730b5980559596e1ae0b8a1d0952b47b41d05/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-03T12:41:10.767795+00:00",
+        "reviewed_content_hash": "a27204f7eab6901510d73525adf2949e0f1823771fc63d0a0de8c30ce5955c39"
+      }
+    ],
+    "editorial_summary": "MCP Genealogy — общая модель персон и экспорт GEDCOM 7.",
+    "editorial_use_case": "Изучить модель данных и сохранение ссылок на источники.",
+    "editorial_limitations": "Автор предупреждает о запрете автоматизированного доступа Geneanet; не рекомендовать подключение без разрешения.",
+    "project_type": "MCP",
+    "license": "MIT",
+    "license_evidence": "https://github.com/mgcrea/mcp-genealogy/blob/e19730b5980559596e1ae0b8a1d0952b47b41d05/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-03",
+    "source_evidence": "https://github.com/mgcrea/mcp-genealogy/blob/e19730b5980559596e1ae0b8a1d0952b47b41d05/README.md",
+    "maturity": "Публичный исходный код; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:mgcrea/mcp-genealogy:watch-2026-12-03-e19730b",
+      "reviewed_content_hash": "a27204f7eab6901510d73525adf2949e0f1823771fc63d0a0de8c30ce5955c39",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/mgcrea/mcp-genealogy/blob/e19730b5980559596e1ae0b8a1d0952b47b41d05/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/mgcrea/mcp-genealogy/blob/e19730b5980559596e1ae0b8a1d0952b47b41d05/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "pdgoldsmith/genealogy_agent": {
+    "watch_events": [
+      {
+        "discovery_id": "github:pdgoldsmith/genealogy_agent:watch-2026-12-03-366f29d",
+        "date": "2026-04-08",
+        "change": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+        "previous_state": "Редакционный обзор вне каталога",
+        "new_state": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+        "significance_reason": "Изучить журнал источников и жизненный цикл гипотез.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://github.com/pdgoldsmith/genealogy_agent/blob/366f29d7ce8b2be8c1299465173da07fbbaff907/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://github.com/pdgoldsmith/genealogy_agent/blob/366f29d7ce8b2be8c1299465173da07fbbaff907/LICENSE"
+          }
+        ],
+        "url": "https://github.com/pdgoldsmith/genealogy_agent/blob/366f29d7ce8b2be8c1299465173da07fbbaff907/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и LICENSE закреплённой ревизии.",
+          "author_claims": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Независимый запуск, качество HTR и реальные архивные интеграции не проверены."
+        ],
+        "license": "Apache-2.0",
+        "license_evidence": [
+          "https://github.com/pdgoldsmith/genealogy_agent/blob/366f29d7ce8b2be8c1299465173da07fbbaff907/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-03T12:41:10.767795+00:00",
+        "reviewed_content_hash": "418ed8d12379086dc628ef48046cf65126d73fe0fb37ecf3211fb28a13840b98"
+      }
+    ],
+    "editorial_summary": "Genealogy Agent — GEDCOM, Kraken HTR, сменные LLM, подтверждение гипотез человеком.",
+    "editorial_use_case": "Изучить журнал источников и жизненный цикл гипотез.",
+    "editorial_limitations": "Независимый запуск, качество HTR и реальные архивные интеграции не проверены.",
+    "project_type": "Исследовательский агент",
+    "license": "Apache-2.0",
+    "license_evidence": "https://github.com/pdgoldsmith/genealogy_agent/blob/366f29d7ce8b2be8c1299465173da07fbbaff907/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-03",
+    "source_evidence": "https://github.com/pdgoldsmith/genealogy_agent/blob/366f29d7ce8b2be8c1299465173da07fbbaff907/README.md",
+    "maturity": "Публичный исходный код; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:pdgoldsmith/genealogy_agent:watch-2026-12-03-366f29d",
+      "reviewed_content_hash": "418ed8d12379086dc628ef48046cf65126d73fe0fb37ecf3211fb28a13840b98",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://github.com/pdgoldsmith/genealogy_agent/blob/366f29d7ce8b2be8c1299465173da07fbbaff907/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://github.com/pdgoldsmith/genealogy_agent/blob/366f29d7ce8b2be8c1299465173da07fbbaff907/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }
