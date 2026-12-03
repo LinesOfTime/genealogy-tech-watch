@@ -40022,5 +40022,116 @@
       "evidence_level": null,
       "assessment_sources": []
     }
+  },
+  {
+    "name": "https://openheritage.online",
+    "url": "https://openheritage.online/",
+    "section": "Новые исследования / внешние проекты",
+    "description": "OpenHeritage Platform — исследовательская платформа с исторической географией, временными границами территорий и привязкой к картам-источникам. Отдельный продукт от openheritageonline/agent-tooling.",
+    "use_case": "Place Resolver/АТД: хранить альтернативные контуры, интервалы действия и источники; сверять поселения с территориальной принадлежностью. Функциональные аналоги в каталоге: allmaps/allmaps, LinkedPasts/linked-places-format, worldhistoricalgazetteer/website, uezdy/uezdy.github.io. Связанный набор интеграции: openheritageonline/agent-tooling; история версий отдельная.",
+    "limitations": "Проверена документация, не работа редактора, точность границ или полнота покрытия. Лицензия платформы не установлена. Функциональные аналоги не означают техническую интеграцию.",
+    "license": "Не установлена",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "Не оценён",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-11-29",
+    "test_status": "Не тестировалось",
+    "source": "https://openheritage.online/en/articles/territory-outlines-on-historical-maps",
+    "status": "Дополнение из мониторинга внешних проектов",
+    "history": [
+      {
+        "discovery_id": "external:openheritage-platform:2026-12-03",
+        "date": "2026-11-29",
+        "change": "Документация от 29.11.2026 описывает редактирование границ, интервалы действия, альтернативные контуры, GeoJSON, карты-источники, проверки поселений, историю изменений и модерацию.",
+        "previous_state": "Платформа описана в редакционном разделе; в каталоге есть отдельный Agent Tooling.",
+        "new_state": "OpenHeritage Platform — исследовательская платформа с исторической географией, временными границами территорий и привязкой к картам-источникам. Отдельный продукт от openheritageonline/agent-tooling.",
+        "significance_reason": "Place Resolver/АТД: хранить альтернативные контуры, интервалы действия и источники; сверять поселения с территориальной принадлежностью. Функциональные аналоги в каталоге: allmaps/allmaps, LinkedPasts/linked-places-format, worldhistoricalgazetteer/website, uezdy/uezdy.github.io. Связанный набор интеграции: openheritageonline/agent-tooling; история версий отдельная.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://openheritage.online/en/articles/territory-outlines-on-historical-maps"
+          }
+        ],
+        "url": "https://openheritage.online/en/articles/territory-outlines-on-historical-maps",
+        "claims_vs_verified": {
+          "verified": "Получен и прочитан текст документации от 29.11.2026.",
+          "author_claims": "Редактор границ с временными интервалами, альтернативами, картой-источником, проверками поселений и модерацией.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Проверена документация, не работа редактора, точность границ или полнота покрытия. Лицензия платформы не установлена. Функциональные аналоги не означают техническую интеграцию."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-03T16:54:41.114590+00:00",
+        "reviewed_content_hash": "2792b465587bc55a3663bfd10692e56d52329c1c64b6d0f4815803f2cedff016"
+      }
+    ],
+    "origin": "Внешний мониторинг",
+    "components": [
+      "Place Resolver/АТД",
+      "provenance/evidence",
+      "Research Workspace"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Документация от 29.11.2026 описывает редактирование границ, интервалы действия, альтернативные контуры, GeoJSON, карты-источники, проверки поселений, историю изменений и модерацию.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://openheritage.online/en/articles/territory-outlines-on-historical-maps"
+        }
+      ],
+      "discovery_id": "external:openheritage-platform:2026-12-03",
+      "reviewed_content_hash": "2792b465587bc55a3663bfd10692e56d52329c1c64b6d0f4815803f2cedff016",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Исследовательская платформа · историческая география",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "external",
+      "origin_label": "Внешний мониторинг",
+      "original_section": "Новые исследования / внешние проекты",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-03",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-03T16:54:41.114590+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://openheritage.online/en/articles/territory-outlines-on-historical-maps"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   }
 ]

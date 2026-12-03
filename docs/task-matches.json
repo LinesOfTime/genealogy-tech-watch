@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "c9a04f2ae954d26c6f12142144900fde5e25ef1eb9b8704feb36bf4559cc6e5e",
+  "source_hash": "3444415784ba8bfd80a0211666f770b868cd2c4863d13f6a9a7ccbbc7919b144",
   "tasks": [
     {
       "id": "transcribe",
@@ -20579,6 +20579,100 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "places",
+      "project": "https://openheritage.online",
+      "url": "https://openheritage.online/",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://openheritage.online",
+          "field": "description",
+          "excerpt": "OpenHeritage Platform — исследовательская платформа с исторической географией, временными границами территорий и привязкой к картам-источникам. Отдельный продукт от openheritageonline/agent-tooling.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://openheritage.online",
+          "field": "use_case",
+          "excerpt": "Place Resolver/АТД: хранить альтернативные контуры, интервалы действия и источники; сверять поселения с территориальной принадлежностью. Функциональные аналоги в каталоге: allmaps/allmaps, LinkedPasts/linked-places-format, worldhistoricalgazetteer/website, uezdy/uezdy.github.io. Связанный набор интеграции: openheritageonline/agent-tooling; история версий отдельная.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://openheritage.online",
+          "field": "components",
+          "excerpt": "Place Resolver/АТД · provenance/evidence · Research Workspace",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://openheritage.online",
+          "field": "editorial_summary",
+          "excerpt": "OpenHeritage Platform — исследовательская платформа с исторической географией, временными границами территорий и привязкой к картам-источникам. Отдельный продукт от openheritageonline/agent-tooling.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://openheritage.online",
+          "field": "editorial_use_case",
+          "excerpt": "Place Resolver/АТД: хранить альтернативные контуры, интервалы действия и источники; сверять поселения с территориальной принадлежностью. Функциональные аналоги в каталоге: allmaps/allmaps, LinkedPasts/linked-places-format, worldhistoricalgazetteer/website, uezdy/uezdy.github.io. Связанный набор интеграции: openheritageonline/agent-tooling; история версий отдельная.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательская платформа · историческая география"
+        }
+      },
+      "purpose": "OpenHeritage Platform — исследовательская платформа с исторической географией, временными границами территорий и привязкой к картам-источникам. Отдельный продукт от openheritageonline/agent-tooling.",
+      "use_case": "Place Resolver/АТД: хранить альтернативные контуры, интервалы действия и источники; сверять поселения с территориальной принадлежностью. Функциональные аналоги в каталоге: allmaps/allmaps, LinkedPasts/linked-places-format, worldhistoricalgazetteer/website, uezdy/uezdy.github.io. Связанный набор интеграции: openheritageonline/agent-tooling; история версий отдельная.",
+      "license": "Не установлена",
+      "limitations": "Проверена документация, не работа редактора, точность границ или полнота покрытия. Лицензия платформы не установлена. Функциональные аналоги не означают техническую интеграцию.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проверьте историческое название, нужный год и административную принадлежность по источнику. Совпадение современного названия не подтверждает место события."
+    },
+    {
+      "task": "research",
+      "project": "https://openheritage.online",
+      "url": "https://openheritage.online/",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://openheritage.online",
+          "field": "components",
+          "excerpt": "Place Resolver/АТД · provenance/evidence · Research Workspace",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательская платформа · историческая география"
+        }
+      },
+      "purpose": "OpenHeritage Platform — исследовательская платформа с исторической географией, временными границами территорий и привязкой к картам-источникам. Отдельный продукт от openheritageonline/agent-tooling.",
+      "use_case": "Place Resolver/АТД: хранить альтернативные контуры, интервалы действия и источники; сверять поселения с территориальной принадлежностью. Функциональные аналоги в каталоге: allmaps/allmaps, LinkedPasts/linked-places-format, worldhistoricalgazetteer/website, uezdy/uezdy.github.io. Связанный набор интеграции: openheritageonline/agent-tooling; история версий отдельная.",
+      "license": "Не установлена",
+      "limitations": "Проверена документация, не работа редактора, точность границ или полнота покрытия. Лицензия платформы не установлена. Функциональные аналоги не означают техническую интеграцию.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
     }
   ]
 }

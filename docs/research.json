@@ -22208,5 +22208,67 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "https://openheritage.online": {
+    "watch_events": [
+      {
+        "discovery_id": "external:openheritage-platform:2026-12-03",
+        "date": "2026-11-29",
+        "change": "Документация от 29.11.2026 описывает редактирование границ, интервалы действия, альтернативные контуры, GeoJSON, карты-источники, проверки поселений, историю изменений и модерацию.",
+        "previous_state": "Платформа описана в редакционном разделе; в каталоге есть отдельный Agent Tooling.",
+        "new_state": "OpenHeritage Platform — исследовательская платформа с исторической географией, временными границами территорий и привязкой к картам-источникам. Отдельный продукт от openheritageonline/agent-tooling.",
+        "significance_reason": "Place Resolver/АТД: хранить альтернативные контуры, интервалы действия и источники; сверять поселения с территориальной принадлежностью. Функциональные аналоги в каталоге: allmaps/allmaps, LinkedPasts/linked-places-format, worldhistoricalgazetteer/website, uezdy/uezdy.github.io. Связанный набор интеграции: openheritageonline/agent-tooling; история версий отдельная.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://openheritage.online/en/articles/territory-outlines-on-historical-maps"
+          }
+        ],
+        "url": "https://openheritage.online/en/articles/territory-outlines-on-historical-maps",
+        "claims_vs_verified": {
+          "verified": "Получен и прочитан текст документации от 29.11.2026.",
+          "author_claims": "Редактор границ с временными интервалами, альтернативами, картой-источником, проверками поселений и модерацией.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Проверена документация, не работа редактора, точность границ или полнота покрытия. Лицензия платформы не установлена. Функциональные аналоги не означают техническую интеграцию."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-03T16:54:41.114590+00:00",
+        "reviewed_content_hash": "2792b465587bc55a3663bfd10692e56d52329c1c64b6d0f4815803f2cedff016"
+      }
+    ],
+    "editorial_summary": "OpenHeritage Platform — исследовательская платформа с исторической географией, временными границами территорий и привязкой к картам-источникам. Отдельный продукт от openheritageonline/agent-tooling.",
+    "editorial_use_case": "Place Resolver/АТД: хранить альтернативные контуры, интервалы действия и источники; сверять поселения с территориальной принадлежностью. Функциональные аналоги в каталоге: allmaps/allmaps, LinkedPasts/linked-places-format, worldhistoricalgazetteer/website, uezdy/uezdy.github.io. Связанный набор интеграции: openheritageonline/agent-tooling; история версий отдельная.",
+    "editorial_limitations": "Проверена документация, не работа редактора, точность границ или полнота покрытия. Лицензия платформы не установлена. Функциональные аналоги не означают техническую интеграцию.",
+    "project_type": "Исследовательская платформа · историческая география",
+    "license": "Не установлена",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-03",
+    "source_evidence": "https://openheritage.online/en/articles/territory-outlines-on-historical-maps",
+    "maturity": "Публичная платформа с документацией; независимого тестирования нет.",
+    "profile_provenance": {
+      "discovery_id": "external:openheritage-platform:2026-12-03",
+      "reviewed_content_hash": "2792b465587bc55a3663bfd10692e56d52329c1c64b6d0f4815803f2cedff016",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://openheritage.online/en/articles/territory-outlines-on-historical-maps"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }
