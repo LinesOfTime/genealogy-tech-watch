@@ -6,12 +6,26 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlsplit
 from urllib.error import HTTPError
+from html.parser import HTMLParser
+
+class VisibleText(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+        self.hidden = 0
+    def handle_starttag(self, tag, attrs):
+        if tag in ('script', 'style'): self.hidden += 1
+    def handle_endtag(self, tag):
+        if tag in ('script', 'style') and self.hidden: self.hidden -= 1
+    def handle_data(self, data):
+        if not self.hidden and data.strip(): self.parts.append(data.strip())
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'external-capture'
 LIMIT = 2 * 1024 * 1024
 ALLOWED = {'nashipredki.com', 'glyphforge.com', 'www.geneagenie.be',
-           'askgenealogy.com', 'leaves.family', 'treeily.com'}
+           'askgenealogy.com', 'leaves.family', 'treeily.com',
+           'huggingface.co', 'pastpaths.se', 'www.pastpaths.se', 'link.springer.com', 'openheritage.online'}
 
 def main():
     OUT.mkdir(exist_ok=True)
@@ -38,6 +52,11 @@ def main():
                 path = OUT / f'source-{i}.html'
                 path.write_bytes(raw)
                 entry['file'] = path.name
+                parser = VisibleText()
+                parser.feed(raw.decode('utf-8', errors='replace'))
+                extracted = '\n'.join(parser.parts)
+                (OUT / f'source-{i}.txt').write_text(extracted, encoding='utf-8')
+                print(json.dumps({'url': url, 'visible_text_excerpt': extracted[:12000]}, ensure_ascii=False))
         except Exception as exc:
             entry['error'] = str(exc)
             if isinstance(exc, HTTPError):
