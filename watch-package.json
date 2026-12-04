@@ -59,7 +59,13 @@
       ],
       "decision": "publish",
       "decision_reason": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
-      "review_status": "pending"
+      "review_status": "pending",
+      "priority_review": {
+        "previous": "P1",
+        "proposed": "P1",
+        "reason": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+        "next_action": "На искусственном файле с тремя ошибками проверить срабатывания и ложные тревоги."
+      }
     },
     {
       "discovery_id": "research-coverage:2026-12-04:exscriptor",
@@ -105,7 +111,7 @@
         "provenance/evidence"
       ],
       "maturity": "Публичный исходный код и документация; независимое испытание не выполнено.",
-      "license": "Текст LICENSE сохранён; классификация лицензии требует отдельной проверки.",
+      "license": "Apache-2.0",
       "license_evidence": [
         "https://api.github.com/repos/julioalonzom/exscriptor/git/blobs/533cfe68ca1c00ff109eab8d59bed41e0c3127b7"
       ],
@@ -119,7 +125,13 @@
       ],
       "decision": "publish",
       "decision_reason": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
-      "review_status": "pending"
+      "review_status": "pending",
+      "priority_review": {
+        "previous": "P2",
+        "proposed": "P2",
+        "reason": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+        "next_action": "Сопоставить два чтения одной страницы с оригиналом и вручную разобрать расхождения имён."
+      }
     },
     {
       "discovery_id": "research-coverage:2026-12-04:scan2gedcom",
@@ -179,7 +191,13 @@
       ],
       "decision": "publish",
       "decision_reason": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
-      "review_status": "pending"
+      "review_status": "pending",
+      "priority_review": {
+        "previous": "P2",
+        "proposed": "P2",
+        "reason": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+        "next_action": "На двух страницах сверить выписки, отметки сомнений и ссылки перед созданием одной семьи."
+      }
     },
     {
       "discovery_id": "research-coverage:2026-12-04:bartelby",
@@ -239,7 +257,13 @@
       ],
       "decision": "publish",
       "decision_reason": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
-      "review_status": "pending"
+      "review_status": "pending",
+      "priority_review": {
+        "previous": "P2",
+        "proposed": "P2",
+        "reason": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+        "next_action": "На одной странице исправить ошибку модели и проследить утверждение до конкретного фрагмента оригинала."
+      }
     },
     {
       "discovery_id": "research-coverage:2026-12-04:research-workbench",
@@ -299,7 +323,13 @@
       ],
       "decision": "publish",
       "decision_reason": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
-      "review_status": "pending"
+      "review_status": "pending",
+      "priority_review": {
+        "previous": "P2",
+        "proposed": "P2",
+        "reason": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+        "next_action": "На обезличенном дереве сверить связь одной цитаты с источником и проверить публичную страницу."
+      }
     }
   ],
   "evidence": {
