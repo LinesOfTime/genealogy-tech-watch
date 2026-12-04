@@ -22893,5 +22893,365 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "gedaudit": {
+    "watch_events": [
+      {
+        "discovery_id": "research-coverage:2026-12-04:gedaudit",
+        "date": "2026-12-04",
+        "change": "77 правил проверки GEDCOM, сравнение версий, проверка хронологии, структуры, источников, мест и имён. Общее ядро с app4webtrees. Чтение без изменения файла. Практическое применение: Сравнить проверки с oxidged и python-gedcom7 на эталоне с противоречиями и русскими именами. Ограничения: 77 правил заявлены авторами; не доказывают истинность родства. Независимый запуск отсутствует. Тип проекта: Валидатор GEDCOM",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "77 правил проверки GEDCOM, сравнение версий, проверка хронологии, структуры, источников, мест и имён. Общее ядро с app4webtrees. Чтение без изменения файла. Практическое применение: Сравнить проверки с oxidged и python-gedcom7 на эталоне с противоречиями и русскими именами. Ограничения: 77 правил заявлены авторами; не доказывают истинность родства. Независимый запуск отсутствует. Тип проекта: Валидатор GEDCOM",
+        "significance_reason": "Сравнить проверки с oxidged и python-gedcom7 на эталоне с противоречиями и русскими именами.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/thobgg/gedaudit/git/blobs/5fafd6de4d82bc5a5e82a65afc5050cb76d8f474"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/thobgg/gedaudit/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+          }
+        ],
+        "url": "https://api.github.com/repos/thobgg/gedaudit/git/blobs/5fafd6de4d82bc5a5e82a65afc5050cb76d8f474",
+        "claims_vs_verified": {
+          "verified": "Прочитана документация разработчиков, зафиксированы Git blob и SHA256 снимков. Дата события — дата проверки, не релиза.",
+          "author_claims": "77 правил проверки GEDCOM, сравнение версий, проверка хронологии, структуры, источников, мест и имён. Общее ядро с app4webtrees. Чтение без изменения файла.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "77 правил заявлены авторами; не доказывают истинность родства. Независимый запуск отсутствует."
+        ],
+        "license": "GPL-3.0",
+        "license_evidence": [
+          "https://api.github.com/repos/thobgg/gedaudit/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "reviewed_content_hash": "ffe099fe5853bc6ce49a90bb2d6058daff0c853eaa9fa5854ee4944708eab0af"
+      }
+    ],
+    "practical_priority": {
+      "project": "gedaudit",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Прикладной инструмент, приложение или конвейер",
+      "task": "Копия GEDCOM → список противоречий gedaudit",
+      "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
+      "input_output": "Копия GEDCOM → список противоречий gedaudit",
+      "rationale": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+      "pilot": "На искусственном файле с тремя ошибками проверить срабатывания и ложные тревоги.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-gedaudit.json",
+      "evidence_sha256": "0d836b04d609075859ca7c7ecb133d4900f773fc56f52353acb8465ef46781a1",
+      "source_urls": [
+        "https://api.github.com/repos/thobgg/gedaudit/contents/README.md?ref=e09453138357e52a18e00c054a5181650601bc28",
+        "https://api.github.com/repos/thobgg/gedaudit/contents/LICENSE?ref=e09453138357e52a18e00c054a5181650601bc28"
+      ],
+      "priority": "P1",
+      "previous_priority": "P1",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T13:47:12.548292+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "exscriptor": {
+    "watch_events": [
+      {
+        "discovery_id": "research-coverage:2026-12-04:exscriptor",
+        "date": "2026-12-04",
+        "change": "Python CLI для транскрипции печатных исторических текстов: второй OCR, колляция, журнал дефектов JSONL, проверка пропусков, SHA256 preflight, разделение дипломатической и нормализованной версии. Практическое применение: Адаптировать журнал исправлений и контроль полноты для МК и ревизий; сохранять исходную транскрипцию. Ограничения: Ориентирован на латинские печатные тексты; Gemini Batch для основного VLM, нормализация может менять имена; применимость к русской рукописи не проверена. Тип проекта: Контроль качества транскрипций",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Python CLI для транскрипции печатных исторических текстов: второй OCR, колляция, журнал дефектов JSONL, проверка пропусков, SHA256 preflight, разделение дипломатической и нормализованной версии. Практическое применение: Адаптировать журнал исправлений и контроль полноты для МК и ревизий; сохранять исходную транскрипцию. Ограничения: Ориентирован на латинские печатные тексты; Gemini Batch для основного VLM, нормализация может менять имена; применимость к русской рукописи не проверена. Тип проекта: Контроль качества транскрипций",
+        "significance_reason": "Адаптировать журнал исправлений и контроль полноты для МК и ревизий; сохранять исходную транскрипцию.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/julioalonzom/exscriptor/git/blobs/49244524d1521fbfc3ad4fd271584ddd218fce63"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/julioalonzom/exscriptor/git/blobs/533cfe68ca1c00ff109eab8d59bed41e0c3127b7"
+          }
+        ],
+        "url": "https://api.github.com/repos/julioalonzom/exscriptor/git/blobs/49244524d1521fbfc3ad4fd271584ddd218fce63",
+        "claims_vs_verified": {
+          "verified": "Прочитана документация разработчиков, зафиксированы Git blob и SHA256 снимков. Дата события — дата проверки, не релиза.",
+          "author_claims": "Python CLI для транскрипции печатных исторических текстов: второй OCR, колляция, журнал дефектов JSONL, проверка пропусков, SHA256 preflight, разделение дипломатической и нормализованной версии.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Ориентирован на латинские печатные тексты; Gemini Batch для основного VLM, нормализация может менять имена; применимость к русской рукописи не проверена."
+        ],
+        "license": "Apache-2.0",
+        "license_evidence": [
+          "https://api.github.com/repos/julioalonzom/exscriptor/git/blobs/533cfe68ca1c00ff109eab8d59bed41e0c3127b7"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "reviewed_content_hash": "89379f2ad49b18f7671fa45d4e50f06e51f87a33f0bfa70b7d4d8303483d6202"
+      }
+    ],
+    "practical_priority": {
+      "project": "Exscriptor",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Прикладной инструмент, приложение или конвейер",
+      "task": "Скан научного издания → проверяемая транскрипция",
+      "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
+      "input_output": "Скан научного издания → проверяемая транскрипция",
+      "rationale": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+      "pilot": "Сопоставить два чтения одной страницы с оригиналом и вручную разобрать расхождения имён.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-Exscriptor.json",
+      "evidence_sha256": "339d7b22822ad30ba01f8b454e61dc8f28a825d64dc7782ecd1ca9ead44049f3",
+      "source_urls": [
+        "https://api.github.com/repos/julioalonzom/exscriptor/contents/README.md?ref=4a1c2a15cd2e8c9ae4b30b9f20c3e0d0f15b7a05",
+        "https://api.github.com/repos/julioalonzom/exscriptor/contents/LICENSE?ref=4a1c2a15cd2e8c9ae4b30b9f20c3e0d0f15b7a05"
+      ],
+      "priority": "P2",
+      "previous_priority": "P2",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T13:47:12.548292+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "scan2gedcom": {
+    "watch_events": [
+      {
+        "discovery_id": "research-coverage:2026-12-04:scan2gedcom",
+        "date": "2026-12-04",
+        "change": "Claude Code skill: постраничная транскрипция, семейные карточки, JSON, контроль полноты нумерованных линий, GEDCOM 5.5.1 с цитатами и конфликтами. Практическое применение: Испытать контроль покрытия страниц и сохранение противоречий на родословной книге. Ограничения: Демо вымышленное; нет независимой оценки точности; исходная методика для семейных книг, не МК. Тип проекта: Агентный конвейер индексации",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Claude Code skill: постраничная транскрипция, семейные карточки, JSON, контроль полноты нумерованных линий, GEDCOM 5.5.1 с цитатами и конфликтами. Практическое применение: Испытать контроль покрытия страниц и сохранение противоречий на родословной книге. Ограничения: Демо вымышленное; нет независимой оценки точности; исходная методика для семейных книг, не МК. Тип проекта: Агентный конвейер индексации",
+        "significance_reason": "Испытать контроль покрытия страниц и сохранение противоречий на родословной книге.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/briancase1776/scan2gedcom/git/blobs/c40704ba28499bcca53cbddf16c4d4efc644a449"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/briancase1776/scan2gedcom/git/blobs/4c4ec81f2c5b123e935e8a32eaefd8d961398452"
+          }
+        ],
+        "url": "https://api.github.com/repos/briancase1776/scan2gedcom/git/blobs/c40704ba28499bcca53cbddf16c4d4efc644a449",
+        "claims_vs_verified": {
+          "verified": "Прочитана документация разработчиков, зафиксированы Git blob и SHA256 снимков. Дата события — дата проверки, не релиза.",
+          "author_claims": "Claude Code skill: постраничная транскрипция, семейные карточки, JSON, контроль полноты нумерованных линий, GEDCOM 5.5.1 с цитатами и конфликтами.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Демо вымышленное; нет независимой оценки точности; исходная методика для семейных книг, не МК."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://api.github.com/repos/briancase1776/scan2gedcom/git/blobs/4c4ec81f2c5b123e935e8a32eaefd8d961398452"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "reviewed_content_hash": "e19663fe9ec6a060fdd4bdd372060df9a62ded5d246f8c46c8c8f6f4620ad61e"
+      }
+    ],
+    "practical_priority": {
+      "project": "scan2gedcom",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Спецификация, документация или исследовательская методика",
+      "task": "Скан семейной книги → поэтапный GEDCOM",
+      "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
+      "input_output": "Скан семейной книги → поэтапный GEDCOM",
+      "rationale": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+      "pilot": "На двух страницах сверить выписки, отметки сомнений и ссылки перед созданием одной семьи.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-scan2gedcom.json",
+      "evidence_sha256": "fe0556b6d780b8aa641e82ed1a2cdb22277e488844b7850d1ec81319bef6e01d",
+      "source_urls": [
+        "https://api.github.com/repos/briancase1776/scan2gedcom/contents/README.md?ref=f6ec59b249da4317a620f96b3a8092ea35feb70d",
+        "https://api.github.com/repos/briancase1776/scan2gedcom/contents/LICENSE?ref=f6ec59b249da4317a620f96b3a8092ea35feb70d"
+      ],
+      "priority": "P2",
+      "previous_priority": "P2",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T13:47:12.548292+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "bartelby": {
+    "watch_events": [
+      {
+        "discovery_id": "research-coverage:2026-12-04:bartelby",
+        "date": "2026-12-04",
+        "change": "Самостоятельно развёртываемая система транскрипции и графа знаний с ручным утверждением сущностей и связей, ссылками на фрагменты, фиксацией модели и промпта, Ollama/LM Studio, экспортом TEI. Практическое применение: Проверить граф доказательств на русских архивных документах и локальных VLM. Ограничения: Извлечение сущностей развивается, качество варьирует; облачные провайдеры получают документы; стандартный compose не для публичного доступа. Тип проекта: Исследовательская система с графом доказательств",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Самостоятельно развёртываемая система транскрипции и графа знаний с ручным утверждением сущностей и связей, ссылками на фрагменты, фиксацией модели и промпта, Ollama/LM Studio, экспортом TEI. Практическое применение: Проверить граф доказательств на русских архивных документах и локальных VLM. Ограничения: Извлечение сущностей развивается, качество варьирует; облачные провайдеры получают документы; стандартный compose не для публичного доступа. Тип проекта: Исследовательская система с графом доказательств",
+        "significance_reason": "Проверить граф доказательств на русских архивных документах и локальных VLM.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/absaltfox/bartelby/git/blobs/375b5ac2d3be15c602815b37a841ffce5ce2f3aa"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/absaltfox/bartelby/git/blobs/fe6b9036ba1818c79c15f802a586a9711ece2b97"
+          }
+        ],
+        "url": "https://api.github.com/repos/absaltfox/bartelby/git/blobs/375b5ac2d3be15c602815b37a841ffce5ce2f3aa",
+        "claims_vs_verified": {
+          "verified": "Прочитана документация разработчиков, зафиксированы Git blob и SHA256 снимков. Дата события — дата проверки, не релиза.",
+          "author_claims": "Самостоятельно развёртываемая система транскрипции и графа знаний с ручным утверждением сущностей и связей, ссылками на фрагменты, фиксацией модели и промпта, Ollama/LM Studio, экспортом TEI.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Извлечение сущностей развивается, качество варьирует; облачные провайдеры получают документы; стандартный compose не для публичного доступа."
+        ],
+        "license": "AGPL-3.0-only",
+        "license_evidence": [
+          "https://api.github.com/repos/absaltfox/bartelby/git/blobs/fe6b9036ba1818c79c15f802a586a9711ece2b97"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "reviewed_content_hash": "51d39c6b333e084cf7dfbc052598bd2051f6239241bb66b25ecc0949efe26f90"
+      }
+    ],
+    "practical_priority": {
+      "project": "Bartelby",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Прикладной инструмент, приложение или конвейер",
+      "task": "Сканы исторических документов → транскрипция и evidence graph",
+      "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
+      "input_output": "Сканы исторических документов → транскрипция и evidence graph",
+      "rationale": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+      "pilot": "На одной странице исправить ошибку модели и проследить утверждение до конкретного фрагмента оригинала.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-Bartelby.json",
+      "evidence_sha256": "76576f31aed10883a00bdd0c8112c58c0f55aa68d6313e17e3759df0b59410b1",
+      "source_urls": [
+        "https://api.github.com/repos/absaltfox/bartelby/contents/README.md?ref=a0b54c34fdd497a55a87fb2093016ac7b2ffde50",
+        "https://api.github.com/repos/absaltfox/bartelby/contents/LICENSE?ref=a0b54c34fdd497a55a87fb2093016ac7b2ffde50"
+      ],
+      "priority": "P2",
+      "previous_priority": "P2",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T13:47:12.548292+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "genealogy research workbench": {
+    "watch_events": [
+      {
+        "discovery_id": "research-coverage:2026-12-04:research-workbench",
+        "date": "2026-12-04",
+        "change": "Локальный SQLite и статический сайт: импорт GEDCOM/OneTree, конкурирующие гипотезы, отрицательные поиски, журнал изменений, обновление без удаления исследований, исходники по хешу и явный контроль публикации. Практическое применение: Сравнить модель утверждений и выводов, повторный импорт и конфиденциальность с генеалогическим кабинетом. Ограничения: Не синхронизирует WikiTree автоматически; медиа GEDZIP остаются приватными; независимое испытание отсутствует. Тип проекта: Генеалогическая исследовательская среда",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Локальный SQLite и статический сайт: импорт GEDCOM/OneTree, конкурирующие гипотезы, отрицательные поиски, журнал изменений, обновление без удаления исследований, исходники по хешу и явный контроль публикации. Практическое применение: Сравнить модель утверждений и выводов, повторный импорт и конфиденциальность с генеалогическим кабинетом. Ограничения: Не синхронизирует WikiTree автоматически; медиа GEDZIP остаются приватными; независимое испытание отсутствует. Тип проекта: Генеалогическая исследовательская среда",
+        "significance_reason": "Сравнить модель утверждений и выводов, повторный импорт и конфиденциальность с генеалогическим кабинетом.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/glasgowm148/genealogy-research-workbench/git/blobs/71c2491cfcbe6b0d076f25d86c95cf816e156a31"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/glasgowm148/genealogy-research-workbench/git/blobs/62df4ed68f0e7a3c78dfb0c34a5fc762ee9e90a9"
+          }
+        ],
+        "url": "https://api.github.com/repos/glasgowm148/genealogy-research-workbench/git/blobs/71c2491cfcbe6b0d076f25d86c95cf816e156a31",
+        "claims_vs_verified": {
+          "verified": "Прочитана документация разработчиков, зафиксированы Git blob и SHA256 снимков. Дата события — дата проверки, не релиза.",
+          "author_claims": "Локальный SQLite и статический сайт: импорт GEDCOM/OneTree, конкурирующие гипотезы, отрицательные поиски, журнал изменений, обновление без удаления исследований, исходники по хешу и явный контроль публикации.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Не синхронизирует WikiTree автоматически; медиа GEDZIP остаются приватными; независимое испытание отсутствует."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://api.github.com/repos/glasgowm148/genealogy-research-workbench/git/blobs/62df4ed68f0e7a3c78dfb0c34a5fc762ee9e90a9"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "reviewed_content_hash": "89df787762a83fc5ec815dd2167eab4908234fdff4125074f0863324bfcfa8be"
+      }
+    ],
+    "practical_priority": {
+      "project": "Genealogy Research Workbench",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Прикладной инструмент, приложение или конвейер",
+      "task": "GEDCOM/WikiTree → семейный сайт и исследовательское дело",
+      "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
+      "input_output": "GEDCOM/WikiTree → семейный сайт и исследовательское дело",
+      "rationale": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
+      "pilot": "На обезличенном дереве сверить связь одной цитаты с источником и проверить публичную страницу.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-Genealogy%20Research%20Workbench.json",
+      "evidence_sha256": "d52817cd0ad6f3993791eb5cec7d3dda27ca483c9539be9f63fc737472ac45f5",
+      "source_urls": [
+        "https://api.github.com/repos/glasgowm148/genealogy-research-workbench/contents/README.md?ref=a54fd4c320c76af266faaa1e8d932d393f06306d",
+        "https://api.github.com/repos/glasgowm148/genealogy-research-workbench/contents/LICENSE?ref=a54fd4c320c76af266faaa1e8d932d393f06306d"
+      ],
+      "priority": "P2",
+      "previous_priority": "P2",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T13:47:12.548292+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }

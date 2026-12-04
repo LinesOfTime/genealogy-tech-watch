@@ -242,6 +242,141 @@
         "research_link": "project.html?repo=DavidMStraub%2Fpython-gedcom7",
         "previous_state": "Библиотека уже зарегистрирована; добавлены конкретные ограничения валидации и сценарий сравнения.",
         "new_state": "README уточняет целевой GEDCOM 7.0.18, генерацию грамматики ABNF, GEDZIP, диагностику dangling pointers и границы validate: кардинальность и значения перечислений не проверяются. Строгий reader не предназначен для неконформных файлов."
+      },
+      {
+        "repo": "gedaudit",
+        "priority": "P1",
+        "change": "77 правил проверки GEDCOM, сравнение версий, проверка хронологии, структуры, источников, мест и имён. Общее ядро с app4webtrees. Чтение без изменения файла. Практическое применение: Сравнить проверки с oxidged и python-gedcom7 на эталоне с противоречиями и русскими именами. Ограничения: 77 правил заявлены авторами; не доказывают истинность родства. Независимый запуск отсутствует. Тип проекта: Валидатор GEDCOM",
+        "link": "https://api.github.com/repos/thobgg/gedaudit/git/blobs/5fafd6de4d82bc5a5e82a65afc5050cb76d8f474",
+        "components": "GEDCOM/data model · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "Сравнить проверки с oxidged и python-gedcom7 на эталоне с противоречиями и русскими именами.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "discovery_id": "research-coverage:2026-12-04:gedaudit",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/thobgg/gedaudit/git/blobs/5fafd6de4d82bc5a5e82a65afc5050cb76d8f474"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/thobgg/gedaudit/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+          }
+        ],
+        "research_link": "project.html?repo=gedaudit",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "77 правил проверки GEDCOM, сравнение версий, проверка хронологии, структуры, источников, мест и имён. Общее ядро с app4webtrees. Чтение без изменения файла. Практическое применение: Сравнить проверки с oxidged и python-gedcom7 на эталоне с противоречиями и русскими именами. Ограничения: 77 правил заявлены авторами; не доказывают истинность родства. Независимый запуск отсутствует. Тип проекта: Валидатор GEDCOM"
+      },
+      {
+        "repo": "Exscriptor",
+        "priority": "P1",
+        "change": "Python CLI для транскрипции печатных исторических текстов: второй OCR, колляция, журнал дефектов JSONL, проверка пропусков, SHA256 preflight, разделение дипломатической и нормализованной версии. Практическое применение: Адаптировать журнал исправлений и контроль полноты для МК и ревизий; сохранять исходную транскрипцию. Ограничения: Ориентирован на латинские печатные тексты; Gemini Batch для основного VLM, нормализация может менять имена; применимость к русской рукописи не проверена. Тип проекта: Контроль качества транскрипций",
+        "link": "https://api.github.com/repos/julioalonzom/exscriptor/git/blobs/49244524d1521fbfc3ad4fd271584ddd218fce63",
+        "components": "OCR/HTR · Indexer · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "Адаптировать журнал исправлений и контроль полноты для МК и ревизий; сохранять исходную транскрипцию.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "discovery_id": "research-coverage:2026-12-04:exscriptor",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/julioalonzom/exscriptor/git/blobs/49244524d1521fbfc3ad4fd271584ddd218fce63"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/julioalonzom/exscriptor/git/blobs/533cfe68ca1c00ff109eab8d59bed41e0c3127b7"
+          }
+        ],
+        "research_link": "project.html?repo=Exscriptor",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Python CLI для транскрипции печатных исторических текстов: второй OCR, колляция, журнал дефектов JSONL, проверка пропусков, SHA256 preflight, разделение дипломатической и нормализованной версии. Практическое применение: Адаптировать журнал исправлений и контроль полноты для МК и ревизий; сохранять исходную транскрипцию. Ограничения: Ориентирован на латинские печатные тексты; Gemini Batch для основного VLM, нормализация может менять имена; применимость к русской рукописи не проверена. Тип проекта: Контроль качества транскрипций"
+      },
+      {
+        "repo": "scan2gedcom",
+        "priority": "P1",
+        "change": "Claude Code skill: постраничная транскрипция, семейные карточки, JSON, контроль полноты нумерованных линий, GEDCOM 5.5.1 с цитатами и конфликтами. Практическое применение: Испытать контроль покрытия страниц и сохранение противоречий на родословной книге. Ограничения: Демо вымышленное; нет независимой оценки точности; исходная методика для семейных книг, не МК. Тип проекта: Агентный конвейер индексации",
+        "link": "https://api.github.com/repos/briancase1776/scan2gedcom/git/blobs/c40704ba28499bcca53cbddf16c4d4efc644a449",
+        "components": "Indexer · GEDCOM/data model · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "Испытать контроль покрытия страниц и сохранение противоречий на родословной книге.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "discovery_id": "research-coverage:2026-12-04:scan2gedcom",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/briancase1776/scan2gedcom/git/blobs/c40704ba28499bcca53cbddf16c4d4efc644a449"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/briancase1776/scan2gedcom/git/blobs/4c4ec81f2c5b123e935e8a32eaefd8d961398452"
+          }
+        ],
+        "research_link": "project.html?repo=scan2gedcom",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Claude Code skill: постраничная транскрипция, семейные карточки, JSON, контроль полноты нумерованных линий, GEDCOM 5.5.1 с цитатами и конфликтами. Практическое применение: Испытать контроль покрытия страниц и сохранение противоречий на родословной книге. Ограничения: Демо вымышленное; нет независимой оценки точности; исходная методика для семейных книг, не МК. Тип проекта: Агентный конвейер индексации"
+      },
+      {
+        "repo": "Bartelby",
+        "priority": "P1",
+        "change": "Самостоятельно развёртываемая система транскрипции и графа знаний с ручным утверждением сущностей и связей, ссылками на фрагменты, фиксацией модели и промпта, Ollama/LM Studio, экспортом TEI. Практическое применение: Проверить граф доказательств на русских архивных документах и локальных VLM. Ограничения: Извлечение сущностей развивается, качество варьирует; облачные провайдеры получают документы; стандартный compose не для публичного доступа. Тип проекта: Исследовательская система с графом доказательств",
+        "link": "https://api.github.com/repos/absaltfox/bartelby/git/blobs/375b5ac2d3be15c602815b37a841ffce5ce2f3aa",
+        "components": "OCR/HTR · Research Workspace · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "Проверить граф доказательств на русских архивных документах и локальных VLM.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "discovery_id": "research-coverage:2026-12-04:bartelby",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/absaltfox/bartelby/git/blobs/375b5ac2d3be15c602815b37a841ffce5ce2f3aa"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/absaltfox/bartelby/git/blobs/fe6b9036ba1818c79c15f802a586a9711ece2b97"
+          }
+        ],
+        "research_link": "project.html?repo=Bartelby",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Самостоятельно развёртываемая система транскрипции и графа знаний с ручным утверждением сущностей и связей, ссылками на фрагменты, фиксацией модели и промпта, Ollama/LM Studio, экспортом TEI. Практическое применение: Проверить граф доказательств на русских архивных документах и локальных VLM. Ограничения: Извлечение сущностей развивается, качество варьирует; облачные провайдеры получают документы; стандартный compose не для публичного доступа. Тип проекта: Исследовательская система с графом доказательств"
+      },
+      {
+        "repo": "Genealogy Research Workbench",
+        "priority": "P1",
+        "change": "Локальный SQLite и статический сайт: импорт GEDCOM/OneTree, конкурирующие гипотезы, отрицательные поиски, журнал изменений, обновление без удаления исследований, исходники по хешу и явный контроль публикации. Практическое применение: Сравнить модель утверждений и выводов, повторный импорт и конфиденциальность с генеалогическим кабинетом. Ограничения: Не синхронизирует WikiTree автоматически; медиа GEDZIP остаются приватными; независимое испытание отсутствует. Тип проекта: Генеалогическая исследовательская среда",
+        "link": "https://api.github.com/repos/glasgowm148/genealogy-research-workbench/git/blobs/71c2491cfcbe6b0d076f25d86c95cf816e156a31",
+        "components": "Research Workspace · GEDCOM/data model · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "Сравнить модель утверждений и выводов, повторный импорт и конфиденциальность с генеалогическим кабинетом.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T13:47:12.548292+00:00",
+        "discovery_id": "research-coverage:2026-12-04:research-workbench",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/glasgowm148/genealogy-research-workbench/git/blobs/71c2491cfcbe6b0d076f25d86c95cf816e156a31"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/glasgowm148/genealogy-research-workbench/git/blobs/62df4ed68f0e7a3c78dfb0c34a5fc762ee9e90a9"
+          }
+        ],
+        "research_link": "project.html?repo=Genealogy%20Research%20Workbench",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Локальный SQLite и статический сайт: импорт GEDCOM/OneTree, конкурирующие гипотезы, отрицательные поиски, журнал изменений, обновление без удаления исследований, исходники по хешу и явный контроль публикации. Практическое применение: Сравнить модель утверждений и выводов, повторный импорт и конфиденциальность с генеалогическим кабинетом. Ограничения: Не синхронизирует WikiTree автоматически; медиа GEDZIP остаются приватными; независимое испытание отсутствует. Тип проекта: Генеалогическая исследовательская среда"
       }
     ]
   },
