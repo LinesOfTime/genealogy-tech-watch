@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/4aa6eaad6b7e4bf3b75ce69ebe48e21f7912d96a",
+  "checked_at": "2026-12-04T14:00:00Z",
+  "http_status": 200,
+  "content": "# ZMO AI Pipelines (deprecated)\n\n> [!IMPORTANT]\n> This project is no longer maintained. Use **[Kalamu](https://github.com/fmadore/Kalamu)** instead.\n\nKalamu is a desktop app for researchers on Windows and macOS. It reads scanned and\nhandwritten documents, transcribes interviews and analyses texts with Gemini,\nOpenAI, Claude or Mistral, or offline with Whisper, and checks every result\nagainst its source. No Google Colab or Python needed.\n\n**→ [Get Kalamu](https://github.com/fmadore/Kalamu)**\n\nThe Colab notebooks that used to live here now only point to Kalamu. The code and\ndocumentation remain in the history for reference; the previous README is kept in\n[docs/legacy-README.md](docs/legacy-README.md).\n"
+}

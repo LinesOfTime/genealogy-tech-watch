@@ -95,5 +95,10 @@
   "research-coverage:2026-12-04:exscriptor": "89379f2ad49b18f7671fa45d4e50f06e51f87a33f0bfa70b7d4d8303483d6202",
   "research-coverage:2026-12-04:scan2gedcom": "e19663fe9ec6a060fdd4bdd372060df9a62ded5d246f8c46c8c8f6f4620ad61e",
   "research-coverage:2026-12-04:bartelby": "51d39c6b333e084cf7dfbc052598bd2051f6239241bb66b25ecc0949efe26f90",
-  "research-coverage:2026-12-04:research-workbench": "89df787762a83fc5ec815dd2167eab4908234fdff4125074f0863324bfcfa8be"
+  "research-coverage:2026-12-04:research-workbench": "89df787762a83fc5ec815dd2167eab4908234fdff4125074f0863324bfcfa8be",
+  "ocr-coverage:2026-12-04:historic-reader": "1c2fbc87b033a4846632ccdb8d774403afd95664a8eeedc73d14acf36f034642",
+  "ocr-coverage:2026-12-04:desembarque": "5145d5f4e7ac393c489f0fbb343218e4a57cd8b20239acad2a265502143e2c8f",
+  "ocr-coverage:2026-12-04:scribe": "5a35bf3421900916917c8d520f40b4df803aeaa7f5b925f7c38ba3794a62468f",
+  "ocr-coverage:2026-12-04:iiif-kasane": "ffa75245c08ef465baedbf33c1f9eaa5a831cf7ae0a1a1e41641d0a4953efb9a",
+  "ocr-coverage:2026-12-04:zmo": "b5faad696858e31ad81379f3e00b8c5b257306ab6465dce2e898b8982ef4dbe7"
 }

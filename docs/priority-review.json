@@ -4287,18 +4287,26 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Сохранены проверяемые источники исходной оценки. Полная сверка текущих условий доступа, лицензии, входа/результата и пилота не выполнена.",
-        "assessment_approved_at": "2026-11-04T18:26:40.963239+00:00",
-        "assessment_reviewed_on": "2026-11-04",
-        "last_substantive_source_check": "2026-11-04",
+        "reason": "После редакционной проверки изменилось основание оценки; нужна новая сверка.",
+        "assessment_approved_at": "2026-12-04T14:39:55.087119+00:00",
+        "assessment_reviewed_on": "2026-12-04",
+        "last_substantive_source_check": "2026-12-04",
         "reviewed_at": "2026-11-09",
         "sources": [
           {
-            "checked_at": "2026-11-04",
+            "checked_at": "2026-12-04",
             "kind": "assessment_basis",
             "urls": [
               "https://api.github.com/repos/allan-valin/ocr-gene-docs/contents/README.md?ref=ec6cc95eaad5c04e4437a9b1e81d5aca8a621957",
               "https://api.github.com/repos/allan-valin/ocr-gene-docs/contents/LICENSE?ref=ec6cc95eaad5c04e4437a9b1e81d5aca8a621957"
+            ]
+          },
+          {
+            "checked_at": "2026-12-04T14:39:55.087119+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/allan-valin/ocr-gene-docs/git/blobs/949aab6376558cff813890504b570a2d2f3f237e",
+              "https://api.github.com/repos/allan-valin/ocr-gene-docs/git/blobs/be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
             ]
           }
         ],
@@ -4314,7 +4322,7 @@
       },
       "priority_original": "P1",
       "state": "practical_approved",
-      "legacy_state": "triaged",
+      "legacy_state": "changed",
       "state_label": "Практический приоритет утверждён",
       "role": {
         "id": "unknown",
@@ -4326,7 +4334,7 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": "2026-10-28",
-      "latest_source_review": null,
+      "latest_source_review": "2026-12-04",
       "rationale": "Текущий приоритет сохранён до проверки первоисточников; нельзя обосновать изменение по одному каталогу.",
       "next_action": "На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом.",
       "source_urls": [
@@ -4340,7 +4348,7 @@
       "practical_proposal": {
         "project": "Desembarque",
         "review_status": "approved",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "previous": {
           "priority": "P1",
@@ -4371,7 +4379,7 @@
         "task": "Пассажирские списки → поисковые структурированные записи",
         "scope": "Бразилия; пассажирские списки Santos и Rio de Janeiro",
         "input_output": "Пассажирские списки → поисковые структурированные записи",
-        "rationale": "Бразилия, порты Santos/Rio и Arquivo Nacional; нужны модели и проверка чтений многоязычных списков. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -4383,8 +4391,8 @@
           "https://api.github.com/repos/allan-valin/ocr-gene-docs/contents/README.md?ref=ec6cc95eaad5c04e4437a9b1e81d5aca8a621957",
           "https://api.github.com/repos/allan-valin/ocr-gene-docs/contents/LICENSE?ref=ec6cc95eaad5c04e4437a9b1e81d5aca8a621957"
         ],
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00"
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00"
       }
     },
     {
@@ -9955,18 +9963,27 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Сохранены проверяемые источники исходной оценки. Полная сверка текущих условий доступа, лицензии, входа/результата и пилота не выполнена.",
-        "assessment_approved_at": "2026-11-04T18:26:40.963239+00:00",
-        "assessment_reviewed_on": "2026-11-04",
-        "last_substantive_source_check": "2026-11-04",
+        "reason": "После редакционной проверки изменилось основание оценки; нужна новая сверка.",
+        "assessment_approved_at": "2026-12-04T14:39:55.087119+00:00",
+        "assessment_reviewed_on": "2026-12-04",
+        "last_substantive_source_check": "2026-12-04",
         "reviewed_at": "2026-11-09",
         "sources": [
           {
-            "checked_at": "2026-11-04",
+            "checked_at": "2026-12-04",
             "kind": "assessment_basis",
             "urls": [
               "https://api.github.com/repos/usulkies/historic-records-ai-reader/contents/README.md?ref=6001d53ffcc0dfbfc5008e19bd6146cb4d48f3e6",
               "https://api.github.com/repos/usulkies/historic-records-ai-reader/contents/LICENSE?ref=6001d53ffcc0dfbfc5008e19bd6146cb4d48f3e6"
+            ]
+          },
+          {
+            "checked_at": "2026-12-04T14:39:55.087119+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/32f537192deda0bd6206c82e8640fa18062a6fd1",
+              "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/3c2471aa8d143d89014f0519ba87008f10fbd679",
+              "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/066217e7a73124c16085c157258c92b355c8e4ba"
             ]
           }
         ],
@@ -9982,7 +9999,7 @@
       },
       "priority_original": "P1",
       "state": "practical_approved",
-      "legacy_state": "triaged",
+      "legacy_state": "changed",
       "state_label": "Практический приоритет утверждён",
       "role": {
         "id": "unknown",
@@ -9994,7 +10011,7 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": "2026-10-28",
-      "latest_source_review": null,
+      "latest_source_review": "2026-12-04",
       "rationale": "Текущий приоритет сохранён до проверки первоисточников; нельзя обосновать изменение по одному каталогу.",
       "next_action": "На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений.",
       "source_urls": [
@@ -10008,7 +10025,7 @@
       "practical_proposal": {
         "project": "Historic Records AI Reader",
         "review_status": "approved",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "previous": {
           "priority": "P1",
@@ -10039,7 +10056,7 @@
         "task": "Скан метрической записи → слепая транскрипция JSON",
         "scope": "Польша, Галиция, Российская империя по README; качество на конкретном почерке не установлено",
         "input_output": "Скан метрической записи → слепая транскрипция JSON",
-        "rationale": "Польша/Галиция/Российская империя по README; нужны Claude Code и контроль моделей, не доказательство любой русской скорописи. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -10051,8 +10068,8 @@
           "https://api.github.com/repos/usulkies/historic-records-ai-reader/contents/README.md?ref=6001d53ffcc0dfbfc5008e19bd6146cb4d48f3e6",
           "https://api.github.com/repos/usulkies/historic-records-ai-reader/contents/LICENSE?ref=6001d53ffcc0dfbfc5008e19bd6146cb4d48f3e6"
         ],
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00"
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00"
       }
     },
     {
@@ -10312,18 +10329,26 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Сохранены проверяемые источники исходной оценки. Полная сверка текущих условий доступа, лицензии, входа/результата и пилота не выполнена.",
-        "assessment_approved_at": "2026-11-04T18:26:40.963239+00:00",
-        "assessment_reviewed_on": "2026-11-04",
-        "last_substantive_source_check": "2026-11-04",
+        "reason": "После редакционной проверки изменилось основание оценки; нужна новая сверка.",
+        "assessment_approved_at": "2026-12-04T14:39:55.087119+00:00",
+        "assessment_reviewed_on": "2026-12-04",
+        "last_substantive_source_check": "2026-12-04",
         "reviewed_at": "2026-11-09",
         "sources": [
           {
-            "checked_at": "2026-11-04",
+            "checked_at": "2026-12-04",
             "kind": "assessment_basis",
             "urls": [
               "https://api.github.com/repos/nakamura196/iiif-kasane/contents/README.md?ref=5bd2572d90cbf842ee03b779bf13ac88aa580ed1",
               "https://api.github.com/repos/nakamura196/iiif-kasane/contents/LICENSE?ref=5bd2572d90cbf842ee03b779bf13ac88aa580ed1"
+            ]
+          },
+          {
+            "checked_at": "2026-12-04T14:39:55.087119+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/nakamura196/iiif-kasane/git/blobs/04af24bff4fd57b9d4b2a74f35d4dc2627900c79",
+              "https://api.github.com/repos/nakamura196/iiif-kasane/git/blobs/5ca5c02d412fd104779138cc0d1a96a92fc18488"
             ]
           }
         ],
@@ -10339,7 +10364,7 @@
       },
       "priority_original": "P1",
       "state": "practical_approved",
-      "legacy_state": "triaged",
+      "legacy_state": "changed",
       "state_label": "Практический приоритет утверждён",
       "role": {
         "id": "unknown",
@@ -10351,7 +10376,7 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": "2026-10-28",
-      "latest_source_review": null,
+      "latest_source_review": "2026-12-04",
       "rationale": "Текущий приоритет сохранён до проверки первоисточников; нельзя обосновать изменение по одному каталогу.",
       "next_action": "Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки.",
       "source_urls": [
@@ -10365,7 +10390,7 @@
       "practical_proposal": {
         "project": "IIIF Kasane",
         "review_status": "approved",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "previous": {
           "priority": "P1",
@@ -10396,7 +10421,7 @@
         "task": "IIIF manifest → просмотр и аннотирование нескольких медиа",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "IIIF manifest → просмотр и аннотирование нескольких медиа",
-        "rationale": "Нужны установка веб-приложения и подходящие manifests; поддержка 3D не делает инструмент универсальным архивом. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -10408,8 +10433,8 @@
           "https://api.github.com/repos/nakamura196/iiif-kasane/contents/README.md?ref=5bd2572d90cbf842ee03b779bf13ac88aa580ed1",
           "https://api.github.com/repos/nakamura196/iiif-kasane/contents/LICENSE?ref=5bd2572d90cbf842ee03b779bf13ac88aa580ed1"
         ],
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00"
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00"
       }
     },
     {
@@ -19504,18 +19529,26 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Сохранены проверяемые источники исходной оценки. Полная сверка текущих условий доступа, лицензии, входа/результата и пилота не выполнена.",
-        "assessment_approved_at": "2026-11-04T18:26:40.963239+00:00",
-        "assessment_reviewed_on": "2026-11-04",
-        "last_substantive_source_check": "2026-11-04",
+        "reason": "После редакционной проверки изменилось основание оценки; нужна новая сверка.",
+        "assessment_approved_at": "2026-12-04T14:39:55.087119+00:00",
+        "assessment_reviewed_on": "2026-12-04",
+        "last_substantive_source_check": "2026-12-04",
         "reviewed_at": "2026-11-09",
         "sources": [
           {
-            "checked_at": "2026-11-04",
+            "checked_at": "2026-12-04",
             "kind": "assessment_basis",
             "urls": [
               "https://api.github.com/repos/lehigh-university-libraries/scribe/contents/README.md?ref=37c182b27ea9fd0844d881307e29307fcb4f51c5",
               "https://api.github.com/repos/lehigh-university-libraries/scribe/contents/LICENSE?ref=37c182b27ea9fd0844d881307e29307fcb4f51c5"
+            ]
+          },
+          {
+            "checked_at": "2026-12-04T14:39:55.087119+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/lehigh-university-libraries/scribe/git/blobs/0709b76a05eae6c8702f0f517dc160a5b7e96467",
+              "https://api.github.com/repos/lehigh-university-libraries/scribe/git/blobs/261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
             ]
           }
         ],
@@ -19531,7 +19564,7 @@
       },
       "priority_original": "P1",
       "state": "practical_approved",
-      "legacy_state": "triaged",
+      "legacy_state": "changed",
       "state_label": "Практический приоритет утверждён",
       "role": {
         "id": "unknown",
@@ -19543,7 +19576,7 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": "2026-10-28",
-      "latest_source_review": null,
+      "latest_source_review": "2026-12-04",
       "rationale": "Текущий приоритет сохранён до проверки первоисточников; нельзя обосновать изменение по одному каталогу.",
       "next_action": "На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие.",
       "source_urls": [
@@ -19557,7 +19590,7 @@
       "practical_proposal": {
         "project": "Scribe",
         "review_status": "approved",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "previous": {
           "priority": "P1",
@@ -19588,7 +19621,7 @@
         "task": "IIIF-страницы → контекстная транскрипция и правка Scribe",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "IIIF-страницы → контекстная транскрипция и правка Scribe",
-        "rationale": "Greenfield-приложение, нужны установка, модели и контроль scopes API-ключей. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -19600,8 +19633,8 @@
           "https://api.github.com/repos/lehigh-university-libraries/scribe/contents/README.md?ref=37c182b27ea9fd0844d881307e29307fcb4f51c5",
           "https://api.github.com/repos/lehigh-university-libraries/scribe/contents/LICENSE?ref=37c182b27ea9fd0844d881307e29307fcb4f51c5"
         ],
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00"
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00"
       }
     },
     {
@@ -22576,18 +22609,27 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Сохранены проверяемые источники исходной оценки. Полная сверка текущих условий доступа, лицензии, входа/результата и пилота не выполнена.",
-        "assessment_approved_at": "2026-11-04T18:26:40.963239+00:00",
-        "assessment_reviewed_on": "2026-11-04",
-        "last_substantive_source_check": "2026-11-04",
+        "reason": "После редакционной проверки изменилось основание оценки; нужна новая сверка.",
+        "assessment_approved_at": "2026-12-04T14:39:55.087119+00:00",
+        "assessment_reviewed_on": "2026-12-04",
+        "last_substantive_source_check": "2026-12-04",
         "reviewed_at": "2026-11-09",
         "sources": [
           {
-            "checked_at": "2026-11-04",
+            "checked_at": "2026-12-04",
             "kind": "assessment_basis",
             "urls": [
               "https://api.github.com/repos/fmadore/zmo-ai-pipelines/contents/README.md?ref=03c49e44e006ffea1c2f33c752f6cac5c27c7fc3",
               "https://api.github.com/repos/fmadore/zmo-ai-pipelines/contents/LICENSE?ref=03c49e44e006ffea1c2f33c752f6cac5c27c7fc3"
+            ]
+          },
+          {
+            "checked_at": "2026-12-04T14:39:55.087119+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/4aa6eaad6b7e4bf3b75ce69ebe48e21f7912d96a",
+              "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/588ffb6db17109e0fb00309dca80277ee94932d7",
+              "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/fbabbe57dcb5811f880154571ef1ccc3d197abe7"
             ]
           }
         ],
@@ -22603,7 +22645,7 @@
       },
       "priority_original": "P2",
       "state": "practical_approved",
-      "legacy_state": "triaged",
+      "legacy_state": "changed",
       "state_label": "Практический приоритет утверждён",
       "role": {
         "id": "tool",
@@ -22619,7 +22661,7 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": "2026-10-28",
-      "latest_source_review": null,
+      "latest_source_review": "2026-12-04",
       "rationale": "Текущий приоритет сохранён до проверки первоисточников; нельзя обосновать изменение по одному каталогу.",
       "next_action": "Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом.",
       "source_urls": [
@@ -22633,7 +22675,7 @@
       "practical_proposal": {
         "project": "ZMO AI Pipelines",
         "review_status": "approved",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "previous": {
           "priority": "P2",
@@ -22664,7 +22706,7 @@
         "task": "Исследовательские страницы → Colab OCR/HTR и сводки",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "Исследовательские страницы → Colab OCR/HTR и сводки",
-        "rationale": "Нужны Colab, Gemini API и проверка данных/стоимости; AI-вывод не эталон. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -22676,8 +22718,8 @@
           "https://api.github.com/repos/fmadore/zmo-ai-pipelines/contents/README.md?ref=03c49e44e006ffea1c2f33c752f6cac5c27c7fc3",
           "https://api.github.com/repos/fmadore/zmo-ai-pipelines/contents/LICENSE?ref=03c49e44e006ffea1c2f33c752f6cac5c27c7fc3"
         ],
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00"
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00"
       }
     },
     {

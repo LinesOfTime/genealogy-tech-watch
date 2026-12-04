@@ -23253,5 +23253,373 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "historic records ai reader": {
+    "watch_events": [
+      {
+        "discovery_id": "ocr-coverage:2026-12-04:historic-reader",
+        "date": "2026-12-04",
+        "change": "Слепое чтение, альтернативы имён, фонетический поиск. Авторский тест: 4 страницы, 2 повтора; находимость имён 100/84/69/90% для галицийских таблиц, польских актов, русских актов и указателей соответственно; не CER. Практическое применение: На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений. Ограничения: Малая выборка; подбор правил на тех же данных; независимого теста нет.",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Слепое чтение, альтернативы имён, фонетический поиск. Авторский тест: 4 страницы, 2 повтора; находимость имён 100/84/69/90% для галицийских таблиц, польских актов, русских актов и указателей соответственно; не CER. Практическое применение: На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений. Ограничения: Малая выборка; подбор правил на тех же данных; независимого теста нет.",
+        "significance_reason": "На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/32f537192deda0bd6206c82e8640fa18062a6fd1"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/3c2471aa8d143d89014f0519ba87008f10fbd679"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/066217e7a73124c16085c157258c92b355c8e4ba"
+          }
+        ],
+        "url": "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/32f537192deda0bd6206c82e8640fa18062a6fd1",
+        "claims_vs_verified": {
+          "verified": "Прочитаны первоисточники, сохранены Git blob и SHA256. Дата события — дата проверки.",
+          "author_claims": "Слепое чтение, альтернативы имён, фонетический поиск. Авторский тест: 4 страницы, 2 повтора; находимость имён 100/84/69/90% для галицийских таблиц, польских актов, русских актов и указателей соответственно; не CER.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Малая выборка; подбор правил на тех же данных; независимого теста нет."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/3c2471aa8d143d89014f0519ba87008f10fbd679"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "reviewed_content_hash": "1c2fbc87b033a4846632ccdb8d774403afd95664a8eeedc73d14acf36f034642"
+      }
+    ],
+    "practical_priority": {
+      "project": "Historic Records AI Reader",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Спецификация, документация или исследовательская методика",
+      "task": "Скан метрической записи → слепая транскрипция JSON",
+      "scope": "Польша, Галиция, Российская империя по README; качество на конкретном почерке не установлено",
+      "input_output": "Скан метрической записи → слепая транскрипция JSON",
+      "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
+      "pilot": "На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-Historic%20Records%20AI%20Reader.json",
+      "evidence_sha256": "b0d76dff104507336d1079ba36b59a71252ce8836ff3eb1102342badd2f4f1a6",
+      "source_urls": [
+        "https://api.github.com/repos/usulkies/historic-records-ai-reader/contents/README.md?ref=6001d53ffcc0dfbfc5008e19bd6146cb4d48f3e6",
+        "https://api.github.com/repos/usulkies/historic-records-ai-reader/contents/LICENSE?ref=6001d53ffcc0dfbfc5008e19bd6146cb4d48f3e6"
+      ],
+      "priority": "P2",
+      "previous_priority": "P2",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T14:39:55.087119+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "desembarque": {
+    "watch_events": [
+      {
+        "discovery_id": "ocr-coverage:2026-12-04:desembarque",
+        "date": "2026-12-04",
+        "change": "Геометрическая сегментация таблиц, знаки повторения с provenance, нечёткий поиск. Авторский held-out Top-5: печать 151/191, рукопись 56/212, с Kraken 68/212, с контекстом рейса 111/212. Практическое применение: На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом. Ограничения: Бразильские списки пассажиров; перенос на русские документы не проверен. Top-5 не CER.",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Геометрическая сегментация таблиц, знаки повторения с provenance, нечёткий поиск. Авторский held-out Top-5: печать 151/191, рукопись 56/212, с Kraken 68/212, с контекстом рейса 111/212. Практическое применение: На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом. Ограничения: Бразильские списки пассажиров; перенос на русские документы не проверен. Top-5 не CER.",
+        "significance_reason": "На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/allan-valin/ocr-gene-docs/git/blobs/949aab6376558cff813890504b570a2d2f3f237e"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/allan-valin/ocr-gene-docs/git/blobs/be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+          }
+        ],
+        "url": "https://api.github.com/repos/allan-valin/ocr-gene-docs/git/blobs/949aab6376558cff813890504b570a2d2f3f237e",
+        "claims_vs_verified": {
+          "verified": "Прочитаны первоисточники, сохранены Git blob и SHA256. Дата события — дата проверки.",
+          "author_claims": "Геометрическая сегментация таблиц, знаки повторения с provenance, нечёткий поиск. Авторский held-out Top-5: печать 151/191, рукопись 56/212, с Kraken 68/212, с контекстом рейса 111/212.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Бразильские списки пассажиров; перенос на русские документы не проверен. Top-5 не CER."
+        ],
+        "license": "AGPL-3.0",
+        "license_evidence": [
+          "https://api.github.com/repos/allan-valin/ocr-gene-docs/git/blobs/be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "reviewed_content_hash": "5145d5f4e7ac393c489f0fbb343218e4a57cd8b20239acad2a265502143e2c8f"
+      }
+    ],
+    "practical_priority": {
+      "project": "Desembarque",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Прикладной инструмент, приложение или конвейер",
+      "task": "Пассажирские списки → поисковые структурированные записи",
+      "scope": "Бразилия; пассажирские списки Santos и Rio de Janeiro",
+      "input_output": "Пассажирские списки → поисковые структурированные записи",
+      "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
+      "pilot": "На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-Desembarque.json",
+      "evidence_sha256": "db19121be53f3ebd9a4a9d6043d8c71472c04dd756c38a55308f5432d20849e5",
+      "source_urls": [
+        "https://api.github.com/repos/allan-valin/ocr-gene-docs/contents/README.md?ref=ec6cc95eaad5c04e4437a9b1e81d5aca8a621957",
+        "https://api.github.com/repos/allan-valin/ocr-gene-docs/contents/LICENSE?ref=ec6cc95eaad5c04e4437a9b1e81d5aca8a621957"
+      ],
+      "priority": "P2",
+      "previous_priority": "P2",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T14:39:55.087119+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "scribe": {
+    "watch_events": [
+      {
+        "discovery_id": "ocr-coverage:2026-12-04:scribe",
+        "date": "2026-12-04",
+        "change": "Сегментация и транскрипция, Mirador, IIIF Presentation 3 AnnotationPages и Text Granularity Extension; Connect API. Практическое применение: На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие. Ограничения: Main является веткой разработки; готовность к эксплуатации не подтверждена.",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Сегментация и транскрипция, Mirador, IIIF Presentation 3 AnnotationPages и Text Granularity Extension; Connect API. Практическое применение: На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие. Ограничения: Main является веткой разработки; готовность к эксплуатации не подтверждена.",
+        "significance_reason": "На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/lehigh-university-libraries/scribe/git/blobs/0709b76a05eae6c8702f0f517dc160a5b7e96467"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/lehigh-university-libraries/scribe/git/blobs/261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          }
+        ],
+        "url": "https://api.github.com/repos/lehigh-university-libraries/scribe/git/blobs/0709b76a05eae6c8702f0f517dc160a5b7e96467",
+        "claims_vs_verified": {
+          "verified": "Прочитаны первоисточники, сохранены Git blob и SHA256. Дата события — дата проверки.",
+          "author_claims": "Сегментация и транскрипция, Mirador, IIIF Presentation 3 AnnotationPages и Text Granularity Extension; Connect API.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Main является веткой разработки; готовность к эксплуатации не подтверждена."
+        ],
+        "license": "Apache-2.0",
+        "license_evidence": [
+          "https://api.github.com/repos/lehigh-university-libraries/scribe/git/blobs/261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "reviewed_content_hash": "5a35bf3421900916917c8d520f40b4df803aeaa7f5b925f7c38ba3794a62468f"
+      }
+    ],
+    "practical_priority": {
+      "project": "Scribe",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Прикладной инструмент, приложение или конвейер",
+      "task": "IIIF-страницы → контекстная транскрипция и правка Scribe",
+      "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
+      "input_output": "IIIF-страницы → контекстная транскрипция и правка Scribe",
+      "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
+      "pilot": "На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-Scribe.json",
+      "evidence_sha256": "d7f976e6dead8679326b3cbcf6e283ad33dcd87fc8527f51c87a171f3401292f",
+      "source_urls": [
+        "https://api.github.com/repos/lehigh-university-libraries/scribe/contents/README.md?ref=37c182b27ea9fd0844d881307e29307fcb4f51c5",
+        "https://api.github.com/repos/lehigh-university-libraries/scribe/contents/LICENSE?ref=37c182b27ea9fd0844d881307e29307fcb4f51c5"
+      ],
+      "priority": "P2",
+      "previous_priority": "P2",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T14:39:55.087119+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "iiif kasane": {
+    "watch_events": [
+      {
+        "discovery_id": "ocr-coverage:2026-12-04:iiif-kasane",
+        "date": "2026-12-04",
+        "change": "IIIF просмотр изображений, 3D, аудио и видео, аннотации, карты, сравнение, Curation API и статический экспорт. Практическое применение: Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки. Ограничения: Не OCR; независимая проверка аннотаций отсутствует.",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "IIIF просмотр изображений, 3D, аудио и видео, аннотации, карты, сравнение, Curation API и статический экспорт. Практическое применение: Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки. Ограничения: Не OCR; независимая проверка аннотаций отсутствует.",
+        "significance_reason": "Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/nakamura196/iiif-kasane/git/blobs/04af24bff4fd57b9d4b2a74f35d4dc2627900c79"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/nakamura196/iiif-kasane/git/blobs/5ca5c02d412fd104779138cc0d1a96a92fc18488"
+          }
+        ],
+        "url": "https://api.github.com/repos/nakamura196/iiif-kasane/git/blobs/04af24bff4fd57b9d4b2a74f35d4dc2627900c79",
+        "claims_vs_verified": {
+          "verified": "Прочитаны первоисточники, сохранены Git blob и SHA256. Дата события — дата проверки.",
+          "author_claims": "IIIF просмотр изображений, 3D, аудио и видео, аннотации, карты, сравнение, Curation API и статический экспорт.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Не OCR; независимая проверка аннотаций отсутствует."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://api.github.com/repos/nakamura196/iiif-kasane/git/blobs/5ca5c02d412fd104779138cc0d1a96a92fc18488"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "reviewed_content_hash": "ffa75245c08ef465baedbf33c1f9eaa5a831cf7ae0a1a1e41641d0a4953efb9a"
+      }
+    ],
+    "practical_priority": {
+      "project": "IIIF Kasane",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Прикладной инструмент, приложение или конвейер",
+      "task": "IIIF manifest → просмотр и аннотирование нескольких медиа",
+      "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
+      "input_output": "IIIF manifest → просмотр и аннотирование нескольких медиа",
+      "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
+      "pilot": "Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-IIIF%20Kasane.json",
+      "evidence_sha256": "117f6707d795b871101e878b50cd51fd698fdbf62aa042eec1768f477bda6d4f",
+      "source_urls": [
+        "https://api.github.com/repos/nakamura196/iiif-kasane/contents/README.md?ref=5bd2572d90cbf842ee03b779bf13ac88aa580ed1",
+        "https://api.github.com/repos/nakamura196/iiif-kasane/contents/LICENSE?ref=5bd2572d90cbf842ee03b779bf13ac88aa580ed1"
+      ],
+      "priority": "P2",
+      "previous_priority": "P2",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T14:39:55.087119+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "zmo ai pipelines": {
+    "watch_events": [
+      {
+        "discovery_id": "ocr-coverage:2026-12-04:zmo",
+        "date": "2026-12-04",
+        "change": "Проект deprecated; официальный README направляет к Kalamu (https://github.com/fmadore/Kalamu). Исторические Colab OCR/HTR, provenance, CER/WER сохраняют методическую ценность. Практическое применение: Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом. Ограничения: Новый пилот предпочтительно на Kalamu; изменение приоритета требует отдельной оценки.",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Проект deprecated; официальный README направляет к Kalamu (https://github.com/fmadore/Kalamu). Исторические Colab OCR/HTR, provenance, CER/WER сохраняют методическую ценность. Практическое применение: Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом. Ограничения: Новый пилот предпочтительно на Kalamu; изменение приоритета требует отдельной оценки.",
+        "significance_reason": "Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/4aa6eaad6b7e4bf3b75ce69ebe48e21f7912d96a"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/588ffb6db17109e0fb00309dca80277ee94932d7"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/fbabbe57dcb5811f880154571ef1ccc3d197abe7"
+          }
+        ],
+        "url": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/4aa6eaad6b7e4bf3b75ce69ebe48e21f7912d96a",
+        "claims_vs_verified": {
+          "verified": "Прочитаны первоисточники, сохранены Git blob и SHA256. Дата события — дата проверки.",
+          "author_claims": "Проект deprecated; официальный README направляет к Kalamu (https://github.com/fmadore/Kalamu). Исторические Colab OCR/HTR, provenance, CER/WER сохраняют методическую ценность.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Новый пилот предпочтительно на Kalamu; изменение приоритета требует отдельной оценки."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/588ffb6db17109e0fb00309dca80277ee94932d7"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "reviewed_content_hash": "b5faad696858e31ad81379f3e00b8c5b257306ab6465dce2e898b8982ef4dbe7"
+      }
+    ],
+    "practical_priority": {
+      "project": "ZMO AI Pipelines",
+      "reviewed_on": "2026-12-04",
+      "method_version": "2026-11-04",
+      "role": "Прикладной инструмент, приложение или конвейер",
+      "task": "Исследовательские страницы → Colab OCR/HTR и сводки",
+      "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
+      "input_output": "Исследовательские страницы → Colab OCR/HTR и сводки",
+      "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
+      "pilot": "Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-ZMO%20AI%20Pipelines.json",
+      "evidence_sha256": "3964df6031b2283969ec50553126e498dfb3557847e76e7684d4e83aaf3d3916",
+      "source_urls": [
+        "https://api.github.com/repos/fmadore/zmo-ai-pipelines/contents/README.md?ref=03c49e44e006ffea1c2f33c752f6cac5c27c7fc3",
+        "https://api.github.com/repos/fmadore/zmo-ai-pipelines/contents/LICENSE?ref=03c49e44e006ffea1c2f33c752f6cac5c27c7fc3"
+      ],
+      "priority": "P2",
+      "previous_priority": "P2",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-04T14:39:55.087119+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }

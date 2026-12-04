@@ -377,6 +377,149 @@
         "research_link": "project.html?repo=Genealogy%20Research%20Workbench",
         "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
         "new_state": "Локальный SQLite и статический сайт: импорт GEDCOM/OneTree, конкурирующие гипотезы, отрицательные поиски, журнал изменений, обновление без удаления исследований, исходники по хешу и явный контроль публикации. Практическое применение: Сравнить модель утверждений и выводов, повторный импорт и конфиденциальность с генеалогическим кабинетом. Ограничения: Не синхронизирует WikiTree автоматически; медиа GEDZIP остаются приватными; независимое испытание отсутствует. Тип проекта: Генеалогическая исследовательская среда"
+      },
+      {
+        "repo": "Historic Records AI Reader",
+        "priority": "P1",
+        "change": "Слепое чтение, альтернативы имён, фонетический поиск. Авторский тест: 4 страницы, 2 повтора; находимость имён 100/84/69/90% для галицийских таблиц, польских актов, русских актов и указателей соответственно; не CER. Практическое применение: На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений. Ограничения: Малая выборка; подбор правил на тех же данных; независимого теста нет.",
+        "link": "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/32f537192deda0bd6206c82e8640fa18062a6fd1",
+        "components": "OCR/HTR · Indexer · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "discovery_id": "ocr-coverage:2026-12-04:historic-reader",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/32f537192deda0bd6206c82e8640fa18062a6fd1"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/3c2471aa8d143d89014f0519ba87008f10fbd679"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/usulkies/historic-records-ai-reader/git/blobs/066217e7a73124c16085c157258c92b355c8e4ba"
+          }
+        ],
+        "research_link": "project.html?repo=Historic%20Records%20AI%20Reader",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Слепое чтение, альтернативы имён, фонетический поиск. Авторский тест: 4 страницы, 2 повтора; находимость имён 100/84/69/90% для галицийских таблиц, польских актов, русских актов и указателей соответственно; не CER. Практическое применение: На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений. Ограничения: Малая выборка; подбор правил на тех же данных; независимого теста нет."
+      },
+      {
+        "repo": "Desembarque",
+        "priority": "P1",
+        "change": "Геометрическая сегментация таблиц, знаки повторения с provenance, нечёткий поиск. Авторский held-out Top-5: печать 151/191, рукопись 56/212, с Kraken 68/212, с контекстом рейса 111/212. Практическое применение: На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом. Ограничения: Бразильские списки пассажиров; перенос на русские документы не проверен. Top-5 не CER.",
+        "link": "https://api.github.com/repos/allan-valin/ocr-gene-docs/git/blobs/949aab6376558cff813890504b570a2d2f3f237e",
+        "components": "OCR/HTR · Indexer · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "discovery_id": "ocr-coverage:2026-12-04:desembarque",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/allan-valin/ocr-gene-docs/git/blobs/949aab6376558cff813890504b570a2d2f3f237e"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/allan-valin/ocr-gene-docs/git/blobs/be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+          }
+        ],
+        "research_link": "project.html?repo=Desembarque",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Геометрическая сегментация таблиц, знаки повторения с provenance, нечёткий поиск. Авторский held-out Top-5: печать 151/191, рукопись 56/212, с Kraken 68/212, с контекстом рейса 111/212. Практическое применение: На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом. Ограничения: Бразильские списки пассажиров; перенос на русские документы не проверен. Top-5 не CER."
+      },
+      {
+        "repo": "Scribe",
+        "priority": "P1",
+        "change": "Сегментация и транскрипция, Mirador, IIIF Presentation 3 AnnotationPages и Text Granularity Extension; Connect API. Практическое применение: На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие. Ограничения: Main является веткой разработки; готовность к эксплуатации не подтверждена.",
+        "link": "https://api.github.com/repos/lehigh-university-libraries/scribe/git/blobs/0709b76a05eae6c8702f0f517dc160a5b7e96467",
+        "components": "OCR/HTR · Research Workspace · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "discovery_id": "ocr-coverage:2026-12-04:scribe",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/lehigh-university-libraries/scribe/git/blobs/0709b76a05eae6c8702f0f517dc160a5b7e96467"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/lehigh-university-libraries/scribe/git/blobs/261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          }
+        ],
+        "research_link": "project.html?repo=Scribe",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Сегментация и транскрипция, Mirador, IIIF Presentation 3 AnnotationPages и Text Granularity Extension; Connect API. Практическое применение: На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие. Ограничения: Main является веткой разработки; готовность к эксплуатации не подтверждена."
+      },
+      {
+        "repo": "IIIF Kasane",
+        "priority": "P1",
+        "change": "IIIF просмотр изображений, 3D, аудио и видео, аннотации, карты, сравнение, Curation API и статический экспорт. Практическое применение: Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки. Ограничения: Не OCR; независимая проверка аннотаций отсутствует.",
+        "link": "https://api.github.com/repos/nakamura196/iiif-kasane/git/blobs/04af24bff4fd57b9d4b2a74f35d4dc2627900c79",
+        "components": "Research Workspace · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "discovery_id": "ocr-coverage:2026-12-04:iiif-kasane",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/nakamura196/iiif-kasane/git/blobs/04af24bff4fd57b9d4b2a74f35d4dc2627900c79"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/nakamura196/iiif-kasane/git/blobs/5ca5c02d412fd104779138cc0d1a96a92fc18488"
+          }
+        ],
+        "research_link": "project.html?repo=IIIF%20Kasane",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "IIIF просмотр изображений, 3D, аудио и видео, аннотации, карты, сравнение, Curation API и статический экспорт. Практическое применение: Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки. Ограничения: Не OCR; независимая проверка аннотаций отсутствует."
+      },
+      {
+        "repo": "ZMO AI Pipelines",
+        "priority": "P2",
+        "change": "Проект deprecated; официальный README направляет к Kalamu (https://github.com/fmadore/Kalamu). Исторические Colab OCR/HTR, provenance, CER/WER сохраняют методическую ценность. Практическое применение: Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом. Ограничения: Новый пилот предпочтительно на Kalamu; изменение приоритета требует отдельной оценки.",
+        "link": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/4aa6eaad6b7e4bf3b75ce69ebe48e21f7912d96a",
+        "components": "OCR/HTR · provenance/evidence",
+        "action": "Создать исследовательский профиль существующего проекта без изменения практического приоритета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:39:55.087119+00:00",
+        "discovery_id": "ocr-coverage:2026-12-04:zmo",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/4aa6eaad6b7e4bf3b75ce69ebe48e21f7912d96a"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/588ffb6db17109e0fb00309dca80277ee94932d7"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/fbabbe57dcb5811f880154571ef1ccc3d197abe7"
+          }
+        ],
+        "research_link": "project.html?repo=ZMO%20AI%20Pipelines",
+        "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
+        "new_state": "Проект deprecated; официальный README направляет к Kalamu (https://github.com/fmadore/Kalamu). Исторические Colab OCR/HTR, provenance, CER/WER сохраняют методическую ценность. Практическое применение: Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом. Ограничения: Новый пилот предпочтительно на Kalamu; изменение приоритета требует отдельной оценки."
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "a97244e0b92f90595dba2db5afe7bb8eb9567643d858ef902da78e4134f0ba60",
+  "source_hash": "bf15b1a036864c84c8fd709f64485a71d028e5e9f328568419704a10f8724276",
   "tasks": [
     {
       "id": "transcribe",
@@ -3918,13 +3918,13 @@
       ],
       "practical_priority": {
         "project": "Desembarque",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "Пассажирские списки → поисковые структурированные записи",
         "scope": "Бразилия; пассажирские списки Santos и Rio de Janeiro",
         "input_output": "Пассажирские списки → поисковые структурированные записи",
-        "rationale": "Бразилия, порты Santos/Rio и Arquivo Nacional; нужны модели и проверка чтений многоязычных списков. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -3937,10 +3937,10 @@
           "https://api.github.com/repos/allan-valin/ocr-gene-docs/contents/LICENSE?ref=ec6cc95eaad5c04e4437a9b1e81d5aca8a621957"
         ],
         "priority": "P2",
-        "previous_priority": "P1",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -3973,13 +3973,13 @@
       ],
       "practical_priority": {
         "project": "Desembarque",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "Пассажирские списки → поисковые структурированные записи",
         "scope": "Бразилия; пассажирские списки Santos и Rio de Janeiro",
         "input_output": "Пассажирские списки → поисковые структурированные записи",
-        "rationale": "Бразилия, порты Santos/Rio и Arquivo Nacional; нужны модели и проверка чтений многоязычных списков. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "На одной странице проверить десять полей пассажира и сохранить неопределённые значения со сканом.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -3992,10 +3992,10 @@
           "https://api.github.com/repos/allan-valin/ocr-gene-docs/contents/LICENSE?ref=ec6cc95eaad5c04e4437a9b1e81d5aca8a621957"
         ],
         "priority": "P2",
-        "previous_priority": "P1",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -9404,13 +9404,13 @@
       ],
       "practical_priority": {
         "project": "Historic Records AI Reader",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Спецификация, документация или исследовательская методика",
         "task": "Скан метрической записи → слепая транскрипция JSON",
         "scope": "Польша, Галиция, Российская империя по README; качество на конкретном почерке не установлено",
         "input_output": "Скан метрической записи → слепая транскрипция JSON",
-        "rationale": "Польша/Галиция/Российская империя по README; нужны Claude Code и контроль моделей, не доказательство любой русской скорописи. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -9423,10 +9423,10 @@
           "https://api.github.com/repos/usulkies/historic-records-ai-reader/contents/LICENSE?ref=6001d53ffcc0dfbfc5008e19bd6146cb4d48f3e6"
         ],
         "priority": "P2",
-        "previous_priority": "P1",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -9459,13 +9459,13 @@
       ],
       "practical_priority": {
         "project": "Historic Records AI Reader",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Спецификация, документация или исследовательская методика",
         "task": "Скан метрической записи → слепая транскрипция JSON",
         "scope": "Польша, Галиция, Российская империя по README; качество на конкретном почерке не установлено",
         "input_output": "Скан метрической записи → слепая транскрипция JSON",
-        "rationale": "Польша/Галиция/Российская империя по README; нужны Claude Code и контроль моделей, не доказательство любой русской скорописи. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "На странице с ручным эталоном сравнить слепое чтение имён/дат и долю явно отмеченных сомнений.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -9478,10 +9478,10 @@
           "https://api.github.com/repos/usulkies/historic-records-ai-reader/contents/LICENSE?ref=6001d53ffcc0dfbfc5008e19bd6146cb4d48f3e6"
         ],
         "priority": "P2",
-        "previous_priority": "P1",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -9735,13 +9735,13 @@
       ],
       "practical_priority": {
         "project": "IIIF Kasane",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "IIIF manifest → просмотр и аннотирование нескольких медиа",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "IIIF manifest → просмотр и аннотирование нескольких медиа",
-        "rationale": "Нужны установка веб-приложения и подходящие manifests; поддержка 3D не делает инструмент универсальным архивом. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -9754,10 +9754,10 @@
           "https://api.github.com/repos/nakamura196/iiif-kasane/contents/LICENSE?ref=5bd2572d90cbf842ee03b779bf13ac88aa580ed1"
         ],
         "priority": "P2",
-        "previous_priority": "P1",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -9790,13 +9790,13 @@
       ],
       "practical_priority": {
         "project": "IIIF Kasane",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "IIIF manifest → просмотр и аннотирование нескольких медиа",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "IIIF manifest → просмотр и аннотирование нескольких медиа",
-        "rationale": "Нужны установка веб-приложения и подходящие manifests; поддержка 3D не делает инструмент универсальным архивом. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "Открыть одну страницу с аннотацией и проверить сохранение и повторное открытие привязки.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -9809,10 +9809,10 @@
           "https://api.github.com/repos/nakamura196/iiif-kasane/contents/LICENSE?ref=5bd2572d90cbf842ee03b779bf13ac88aa580ed1"
         ],
         "priority": "P2",
-        "previous_priority": "P1",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -16212,13 +16212,13 @@
       ],
       "practical_priority": {
         "project": "Scribe",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "IIIF-страницы → контекстная транскрипция и правка Scribe",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "IIIF-страницы → контекстная транскрипция и правка Scribe",
-        "rationale": "Greenfield-приложение, нужны установка, модели и контроль scopes API-ключей. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -16231,10 +16231,10 @@
           "https://api.github.com/repos/lehigh-university-libraries/scribe/contents/LICENSE?ref=37c182b27ea9fd0844d881307e29307fcb4f51c5"
         ],
         "priority": "P2",
-        "previous_priority": "P1",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -16267,13 +16267,13 @@
       ],
       "practical_priority": {
         "project": "Scribe",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "IIIF-страницы → контекстная транскрипция и правка Scribe",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "IIIF-страницы → контекстная транскрипция и правка Scribe",
-        "rationale": "Greenfield-приложение, нужны установка, модели и контроль scopes API-ключей. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "На тестовой странице исправить имя и проверить сохранение в AnnotationPage и повторное открытие.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -16286,10 +16286,10 @@
           "https://api.github.com/repos/lehigh-university-libraries/scribe/contents/LICENSE?ref=37c182b27ea9fd0844d881307e29307fcb4f51c5"
         ],
         "priority": "P2",
-        "previous_priority": "P1",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -18496,13 +18496,13 @@
       ],
       "practical_priority": {
         "project": "ZMO AI Pipelines",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "Исследовательские страницы → Colab OCR/HTR и сводки",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "Исследовательские страницы → Colab OCR/HTR и сводки",
-        "rationale": "Нужны Colab, Gemini API и проверка данных/стоимости; AI-вывод не эталон. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -18517,8 +18517,8 @@
         "priority": "P2",
         "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -18562,13 +18562,13 @@
       ],
       "practical_priority": {
         "project": "ZMO AI Pipelines",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "Исследовательские страницы → Colab OCR/HTR и сводки",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "Исследовательские страницы → Colab OCR/HTR и сводки",
-        "rationale": "Нужны Colab, Gemini API и проверка данных/стоимости; AI-вывод не эталон. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
+        "rationale": "Сохранить утверждённый приоритет до независимого пилота.",
         "pilot": "Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
@@ -18583,8 +18583,8 @@
         "priority": "P2",
         "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T14:39:55.087119+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
