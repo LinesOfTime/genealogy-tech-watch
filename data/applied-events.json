@@ -81,5 +81,9 @@
   "external:teklia:2026-12-03": "b384c623f5d11946bfc3ef6a0c790396c4f9dc1310b6b9e278feb636238c0778",
   "external:pastpaths:2026-12-03": "f3f26fee65d7481bee6a336addebb06083a8e02cae413dd8214f1b33cc1c1da2",
   "external:belpop:2026-12-03": "86da1e52ef94dc9a7306de68bff3a91a08bf4b7ffc0278e5ba07002d765b6e6f",
-  "external:openheritage-platform:2026-12-03": "2792b465587bc55a3663bfd10692e56d52329c1c64b6d0f4815803f2cedff016"
+  "external:openheritage-platform:2026-12-03": "2792b465587bc55a3663bfd10692e56d52329c1c64b6d0f4815803f2cedff016",
+  "external:2026-12-04:polyscriptor": "34b80bdc04ef90d4ebbec53c481818b35203372b299bb5cb4ff66748840f55f1",
+  "external:2026-12-04:gramps-gedcom7": "577c0d1d85c2a7764525adbba249c7a9aade0d213b072a0fa9661ef46fa6306b",
+  "external:2026-12-04:gedcom-writer": "e5b0d7766185bb9e36d57be7be6e3b1ce8cdf2c6d1277d7cfc7ee01f58b73823",
+  "external:2026-12-04:familysearch-addon": "90ba93a801f491f127bc2096a82fbefcc244e253d90d659c5423e8d20b135880"
 }

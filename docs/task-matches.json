@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "3444415784ba8bfd80a0211666f770b868cd2c4863d13f6a9a7ccbbc7919b144",
+  "source_hash": "7695e0cbd06cca0e4ce43be5fb82aef5f086a05ef113288700b2e481c95026db",
   "tasks": [
     {
       "id": "transcribe",
@@ -20673,6 +20673,368 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "transcribe",
+      "project": "achimrabus/polyscriptor",
+      "url": "https://github.com/achimrabus/polyscriptor",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "achimrabus/polyscriptor",
+          "field": "description",
+          "excerpt": "Многомодельная среда OCR/HTR: локальные и облачные движки, сегментация, исправление строк, пакетный CLI, обучение CRNN-CTC и TrOCR, PAGE XML/TXT/CSV.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "achimrabus/polyscriptor",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · Research Workspace",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "achimrabus/polyscriptor",
+          "field": "editorial_summary",
+          "excerpt": "Многомодельная среда OCR/HTR: локальные и облачные движки, сегментация, исправление строк, пакетный CLI, обучение CRNN-CTC и TrOCR, PAGE XML/TXT/CSV.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент OCR/HTR и обучения моделей"
+        }
+      },
+      "purpose": "Многомодельная среда OCR/HTR: локальные и облачные движки, сегментация, исправление строк, пакетный CLI, обучение CRNN-CTC и TrOCR, PAGE XML/TXT/CSV.",
+      "use_case": "Сравнить на эталоне российских МК и ревизских сказок с NAFRec, Kraken, eScriptorium: CER/WER, полнота строк, имена и отчества, время. Функциональное сравнение, не интеграция.",
+      "license": "Не установлена; в корне отдельный LICENSE не найден; лицензии весов отдельно.",
+      "limitations": "Авторские CER на разных корпусах: церковнославянский 2,89%, проста мова 3,77%, украинский 4,76%, глаголица 5,33% (латинская транслитерация), русский 6,92% (XVIII–XX вв., смешанные типы текста). Не общий тест и не метрика для российских МК; независимого запуска нет. Лицензия кода и весов требует проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "achimrabus/polyscriptor",
+      "url": "https://github.com/achimrabus/polyscriptor",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "achimrabus/polyscriptor",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · Research Workspace",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент OCR/HTR и обучения моделей"
+        }
+      },
+      "purpose": "Многомодельная среда OCR/HTR: локальные и облачные движки, сегментация, исправление строк, пакетный CLI, обучение CRNN-CTC и TrOCR, PAGE XML/TXT/CSV.",
+      "use_case": "Сравнить на эталоне российских МК и ревизских сказок с NAFRec, Kraken, eScriptorium: CER/WER, полнота строк, имена и отчества, время. Функциональное сравнение, не интеграция.",
+      "license": "Не установлена; в корне отдельный LICENSE не найден; лицензии весов отдельно.",
+      "limitations": "Авторские CER на разных корпусах: церковнославянский 2,89%, проста мова 3,77%, украинский 4,76%, глаголица 5,33% (латинская транслитерация), русский 6,92% (XVIII–XX вв., смешанные типы текста). Не общий тест и не метрика для российских МК; независимого запуска нет. Лицензия кода и весов требует проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "research",
+      "project": "davidmstraub/gramps-gedcom7",
+      "url": "https://github.com/DavidMStraub/gramps-gedcom7",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "davidmstraub/gramps-gedcom7",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека обмена GEDCOM"
+        }
+      },
+      "purpose": "Библиотека импорта и экспорта GEDCOM 7 и GEDZIP для Gramps 6+, преобразование в Gramps XML, отчёты о пропусках, проверка ссылок.",
+      "use_case": "Сопоставить с python-gedcom7 и Gramps Web API; круговой обмен на дереве с источниками, кириллицей, неопределёнными датами и медиа; анализировать отчёты о потерях.",
+      "license": "MIT",
+      "limitations": "Экспорт новее импорта; исследователь из базы пока не экспортируется; импорт GEDZIP не сохраняет сами медиафайлы. README не заявляет готовый плагин Gramps. Независимый тест не проводился.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "davidmstraub/gramps-gedcom7",
+      "url": "https://github.com/DavidMStraub/gramps-gedcom7",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "davidmstraub/gramps-gedcom7",
+          "field": "description",
+          "excerpt": "Библиотека импорта и экспорта GEDCOM 7 и GEDZIP для Gramps 6+, преобразование в Gramps XML, отчёты о пропусках, проверка ссылок.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "davidmstraub/gramps-gedcom7",
+          "field": "use_case",
+          "excerpt": "Сопоставить с python-gedcom7 и Gramps Web API; круговой обмен на дереве с источниками, кириллицей, неопределёнными датами и медиа; анализировать отчёты о потерях.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "davidmstraub/gramps-gedcom7",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · provenance/evidence",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "davidmstraub/gramps-gedcom7",
+          "field": "editorial_summary",
+          "excerpt": "Библиотека импорта и экспорта GEDCOM 7 и GEDZIP для Gramps 6+, преобразование в Gramps XML, отчёты о пропусках, проверка ссылок.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "davidmstraub/gramps-gedcom7",
+          "field": "editorial_use_case",
+          "excerpt": "Сопоставить с python-gedcom7 и Gramps Web API; круговой обмен на дереве с источниками, кириллицей, неопределёнными датами и медиа; анализировать отчёты о потерях.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека обмена GEDCOM"
+        }
+      },
+      "purpose": "Библиотека импорта и экспорта GEDCOM 7 и GEDZIP для Gramps 6+, преобразование в Gramps XML, отчёты о пропусках, проверка ссылок.",
+      "use_case": "Сопоставить с python-gedcom7 и Gramps Web API; круговой обмен на дереве с источниками, кириллицей, неопределёнными датами и медиа; анализировать отчёты о потерях.",
+      "license": "MIT",
+      "limitations": "Экспорт новее импорта; исследователь из базы пока не экспортируется; импорт GEDZIP не сохраняет сами медиафайлы. README не заявляет готовый плагин Gramps. Независимый тест не проводился.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "gedcom",
+      "project": "karbassi/gedcom",
+      "url": "https://github.com/karbassi/GEDCOM",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "karbassi/gedcom",
+          "field": "description",
+          "excerpt": "Python writer GEDCOM 7.0.18: модели данных, проверка кардинальности, GEDZIP, CLI из YAML/JSON, машиночитаемая схема для агента и чтение собственного вывода.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "karbassi/gedcom",
+          "field": "use_case",
+          "excerpt": "Проверить преобразование структурированных извлечений индексатора в GEDCOM 7; сравнить с python-gedcom7 и gramps-gedcom7. Отделить синтаксическую валидность от истинности родственных связей.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "karbassi/gedcom",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Indexer · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "karbassi/gedcom",
+          "field": "editorial_summary",
+          "excerpt": "Python writer GEDCOM 7.0.18: модели данных, проверка кардинальности, GEDZIP, CLI из YAML/JSON, машиночитаемая схема для агента и чтение собственного вывода.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "karbassi/gedcom",
+          "field": "editorial_use_case",
+          "excerpt": "Проверить преобразование структурированных извлечений индексатора в GEDCOM 7; сравнить с python-gedcom7 и gramps-gedcom7. Отделить синтаксическую валидность от истинности родственных связей.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека и CLI GEDCOM"
+        }
+      },
+      "purpose": "Python writer GEDCOM 7.0.18: модели данных, проверка кардинальности, GEDZIP, CLI из YAML/JSON, машиночитаемая схема для агента и чтение собственного вывода.",
+      "use_case": "Проверить преобразование структурированных извлечений индексатора в GEDCOM 7; сравнить с python-gedcom7 и gramps-gedcom7. Отделить синтаксическую валидность от истинности родственных связей.",
+      "license": "MIT",
+      "limitations": "Строгий reader рассчитан на собственный вывод; не универсальный импорт сторонних файлов, GEDCOM 5.5.1 или повреждённых выгрузок. Заявления о полноте стандарта и байтовом round trip независимо не воспроизведены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "agents",
+      "project": "karbassi/gedcom",
+      "url": "https://github.com/karbassi/GEDCOM",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "karbassi/gedcom",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Indexer · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека и CLI GEDCOM"
+        }
+      },
+      "purpose": "Python writer GEDCOM 7.0.18: модели данных, проверка кардинальности, GEDZIP, CLI из YAML/JSON, машиночитаемая схема для агента и чтение собственного вывода.",
+      "use_case": "Проверить преобразование структурированных извлечений индексатора в GEDCOM 7; сравнить с python-gedcom7 и gramps-gedcom7. Отделить синтаксическую валидность от истинности родственных связей.",
+      "license": "MIT",
+      "limitations": "Строгий reader рассчитан на собственный вывод; не универсальный импорт сторонних файлов, GEDCOM 5.5.1 или повреждённых выгрузок. Заявления о полноте стандарта и байтовом round trip независимо не воспроизведены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "transcribe",
+      "project": "tibo2403/familysearch_addon",
+      "url": "https://github.com/Tibo2403/familysearch_addon",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "tibo2403/familysearch_addon",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Экспериментальный OCR/LLM-конвейер"
+        }
+      },
+      "purpose": "Эксперимент FastAPI/Streamlit: скан записи о рождении → локальная LLaVA через Ollama → основные поля JSON → GEDCOM.",
+      "use_case": "Сравнить с scan2gedcom и индексаторами по схеме полей, полноте, источникам и преобразованию в GEDCOM; проверить на российских МК вручную.",
+      "license": "MIT",
+      "limitations": "Не официальный продукт FamilySearch; API-интеграция, браки и смерти в roadmap. Тесты мокируют Ollama и не доказывают качество извлечения. Источники и родственные связи требуют отдельной проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "gedcom",
+      "project": "tibo2403/familysearch_addon",
+      "url": "https://github.com/Tibo2403/familysearch_addon",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "tibo2403/familysearch_addon",
+          "field": "description",
+          "excerpt": "Эксперимент FastAPI/Streamlit: скан записи о рождении → локальная LLaVA через Ollama → основные поля JSON → GEDCOM.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "tibo2403/familysearch_addon",
+          "field": "use_case",
+          "excerpt": "Сравнить с scan2gedcom и индексаторами по схеме полей, полноте, источникам и преобразованию в GEDCOM; проверить на российских МК вручную.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "tibo2403/familysearch_addon",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "tibo2403/familysearch_addon",
+          "field": "editorial_summary",
+          "excerpt": "Эксперимент FastAPI/Streamlit: скан записи о рождении → локальная LLaVA через Ollama → основные поля JSON → GEDCOM.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "tibo2403/familysearch_addon",
+          "field": "editorial_use_case",
+          "excerpt": "Сравнить с scan2gedcom и индексаторами по схеме полей, полноте, источникам и преобразованию в GEDCOM; проверить на российских МК вручную.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Экспериментальный OCR/LLM-конвейер"
+        }
+      },
+      "purpose": "Эксперимент FastAPI/Streamlit: скан записи о рождении → локальная LLaVA через Ollama → основные поля JSON → GEDCOM.",
+      "use_case": "Сравнить с scan2gedcom и индексаторами по схеме полей, полноте, источникам и преобразованию в GEDCOM; проверить на российских МК вручную.",
+      "license": "MIT",
+      "limitations": "Не официальный продукт FamilySearch; API-интеграция, браки и смерти в roadmap. Тесты мокируют Ollama и не доказывают качество извлечения. Источники и родственные связи требуют отдельной проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
     }
   ]
 }

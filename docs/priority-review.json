@@ -2,18 +2,18 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 231,
+    "total": 235,
     "priorities": {
       "P3": 3,
-      "P2": 95,
-      "P1": 85,
+      "P2": 97,
+      "P1": 87,
       "Не оценён": 48
     },
     "states": {
       "reference_issue": 5,
       "missing": 33,
       "changed": 0,
-      "triaged": 13,
+      "triaged": 17,
       "proposed": 0,
       "approved": 0,
       "practical_approved": 180
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 56,
+    "missing_evaluations": 60,
     "independent_reports": 0
   },
   "states": {
@@ -23931,6 +23931,234 @@
       "latest_source_review": "2026-12-03",
       "rationale": "Обоснование оценки отсутствует.",
       "next_action": "Выбрать задачу и роль проекта; проверить первоисточники и условия небольшой пробы до назначения приоритета.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "achimrabus/polyscriptor",
+      "url": "https://github.com/achimrabus/polyscriptor",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-04",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-04T07:25:02.846681+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/achimrabus/polyscriptor/git/blobs/a10f7ddb908474ad023fefc83261bd9a8d0c78d6",
+              "https://api.github.com/repos/achimrabus/polyscriptor/contents"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент OCR/HTR и обучения моделей"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-04",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "davidmstraub/gramps-gedcom7",
+      "url": "https://github.com/DavidMStraub/gramps-gedcom7",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-04",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-04T07:25:02.846681+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/DavidMStraub/gramps-gedcom7/git/blobs/eb9008cf1ae7f9d8d953b0a8b0f3bf2a78d28803",
+              "https://api.github.com/repos/DavidMStraub/gramps-gedcom7/git/blobs/f298a2c9ceca4e422fa0c8e1a50354a1f289794c"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека обмена GEDCOM"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-04",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "karbassi/gedcom",
+      "url": "https://github.com/karbassi/GEDCOM",
+      "legacy_priority": "P2",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-04",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-04T07:25:02.846681+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/karbassi/GEDCOM/git/blobs/9adf8da0720c7b77148455345e24c77f37a5b002",
+              "https://api.github.com/repos/karbassi/GEDCOM/git/blobs/cf63019191b9aa3240a1086ff1dbca430ead5b4f"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека и CLI GEDCOM"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-04",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "tibo2403/familysearch_addon",
+      "url": "https://github.com/Tibo2403/familysearch_addon",
+      "legacy_priority": "P2",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-04",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-04T07:25:02.846681+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/Tibo2403/familysearch_addon/git/blobs/ed2e6ad64febe35573c861add778b35eab22fbcd",
+              "https://api.github.com/repos/Tibo2403/familysearch_addon/git/blobs/4db47c45c4f29b00f8bdf7227ef7f141b0064b75"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Экспериментальный OCR/LLM-конвейер"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-04",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
       "source_urls": [],
       "flags": [],
       "independent_report": null,
