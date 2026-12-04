@@ -520,6 +520,41 @@
         "research_link": "project.html?repo=ZMO%20AI%20Pipelines",
         "previous_state": "Проект уже в каталоге; отдельный исследовательский профиль отсутствует.",
         "new_state": "Проект deprecated; официальный README направляет к Kalamu (https://github.com/fmadore/Kalamu). Исторические Colab OCR/HTR, provenance, CER/WER сохраняют методическую ценность. Практическое применение: Обработать две разрешённые страницы, сверить имена и ссылки со сканом и ручным текстом. Ограничения: Новый пилот предпочтительно на Kalamu; изменение приоритета требует отдельной оценки."
+      },
+      {
+        "repo": "fmadore/kalamu",
+        "priority": "P1",
+        "change": "Kalamu — настольная среда OCR/HTR и анализа документов, преемник ZMO AI Pipelines. Windows 11/macOS 14; локальные Tesseract, LightOnOCR-3, GLM-OCR, облачные провайдеры, исходный AI-текст отдельно от исправлений, CER/WER, словари, экспорт ALTO/PAGE/JSON/Excel/PDF. Релиз v1.12.0 от 2026-12-01.",
+        "link": "https://api.github.com/repos/fmadore/Kalamu/git/blobs/070dab45f3cced6e753f6bb39329615f3c57344c",
+        "components": "OCR/HTR · Indexer · Research Workspace · provenance/evidence",
+        "action": "Новая карточка преемника, без удаления исторического проекта.",
+        "event_date": "2026-12-04",
+        "significance_reason": "Сравнить на разрешённых сканах российских МК и ревизий локальные движки, полноту строк, имена, CER/WER, сохранность исправлений и экспорт для UNO.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-04T14:44:14.425208+00:00",
+        "discovery_id": "external:2026-12-04:kalamu",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/fmadore/Kalamu/git/blobs/070dab45f3cced6e753f6bb39329615f3c57344c"
+          },
+          {
+            "type": "commit",
+            "url": "https://api.github.com/repos/fmadore/Kalamu/git/blobs/a482e20942a13ab5fe9c443f2f880ea048186778"
+          },
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/fmadore/Kalamu/releases/latest"
+          },
+          {
+            "type": "README",
+            "url": "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/4aa6eaad6b7e4bf3b75ce69ebe48e21f7912d96a"
+          }
+        ],
+        "research_link": "project.html?repo=fmadore%2Fkalamu",
+        "previous_state": "Отсутствует в каталоге a08b96a; ZMO сохранён отдельной карточкой.",
+        "new_state": "Kalamu — настольная среда OCR/HTR и анализа документов, преемник ZMO AI Pipelines. Windows 11/macOS 14; локальные Tesseract, LightOnOCR-3, GLM-OCR, облачные провайдеры, исходный AI-текст отдельно от исправлений, CER/WER, словари, экспорт ALTO/PAGE/JSON/Excel/PDF. Релиз v1.12.0 от 2026-12-01."
       }
     ]
   },

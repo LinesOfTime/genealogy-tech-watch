@@ -2,18 +2,18 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 237,
+    "total": 238,
     "priorities": {
       "P3": 5,
       "P2": 97,
-      "P1": 87,
+      "P1": 88,
       "Не оценён": 48
     },
     "states": {
       "reference_issue": 5,
       "missing": 33,
       "changed": 0,
-      "triaged": 19,
+      "triaged": 20,
       "proposed": 0,
       "approved": 0,
       "practical_approved": 180
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 62,
+    "missing_evaluations": 63,
     "independent_reports": 0
   },
   "states": {
@@ -24382,6 +24382,65 @@
           "file": "docs/research.json",
           "field": "project_type",
           "excerpt": "Исторический предшественник GEDCOM"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-04",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "fmadore/kalamu",
+      "url": "https://github.com/fmadore/Kalamu",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-04",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-04T14:44:14.425208+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/fmadore/Kalamu/git/blobs/070dab45f3cced6e753f6bb39329615f3c57344c",
+              "https://api.github.com/repos/fmadore/Kalamu/git/blobs/a482e20942a13ab5fe9c443f2f880ea048186778",
+              "https://api.github.com/repos/fmadore/Kalamu/releases/latest",
+              "https://api.github.com/repos/fmadore/zmo-ai-pipelines/git/blobs/4aa6eaad6b7e4bf3b75ce69ebe48e21f7912d96a"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Настольная среда OCR/HTR"
         }
       },
       "evidence_level": null,

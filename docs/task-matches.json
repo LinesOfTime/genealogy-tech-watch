@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "bf15b1a036864c84c8fd709f64485a71d028e5e9f328568419704a10f8724276",
+  "source_hash": "ac5321e1732b216581346433f9376f21b1950232e2f9b04f3102b9e13c57f36b",
   "tasks": [
     {
       "id": "transcribe",
@@ -21174,6 +21174,86 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "transcribe",
+      "project": "fmadore/kalamu",
+      "url": "https://github.com/fmadore/Kalamu",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "fmadore/kalamu",
+          "field": "description",
+          "excerpt": "Kalamu — настольная среда OCR/HTR и анализа документов, преемник ZMO AI Pipelines. Windows 11/macOS 14; локальные Tesseract, LightOnOCR-3, GLM-OCR, облачные провайдеры, исходный AI-текст отдельно от исправлений, CER/WER, словари, экспорт ALTO/PAGE/JSON/Excel/PDF. Релиз v1.12.0 от 2026-12-01.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "fmadore/kalamu",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · Research Workspace · provenance/evidence",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "fmadore/kalamu",
+          "field": "editorial_summary",
+          "excerpt": "Kalamu — настольная среда OCR/HTR и анализа документов, преемник ZMO AI Pipelines. Windows 11/macOS 14; локальные Tesseract, LightOnOCR-3, GLM-OCR, облачные провайдеры, исходный AI-текст отдельно от исправлений, CER/WER, словари, экспорт ALTO/PAGE/JSON/Excel/PDF. Релиз v1.12.0 от 2026-12-01.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Настольная среда OCR/HTR"
+        }
+      },
+      "purpose": "Kalamu — настольная среда OCR/HTR и анализа документов, преемник ZMO AI Pipelines. Windows 11/macOS 14; локальные Tesseract, LightOnOCR-3, GLM-OCR, облачные провайдеры, исходный AI-текст отдельно от исправлений, CER/WER, словари, экспорт ALTO/PAGE/JSON/Excel/PDF. Релиз v1.12.0 от 2026-12-01.",
+      "use_case": "Сравнить на разрешённых сканах российских МК и ревизий локальные движки, полноту строк, имена, CER/WER, сохранность исправлений и экспорт для UNO.",
+      "license": "MIT",
+      "limitations": "Русская скоропись независимо не проверена; облачные режимы требуют разрешения на передачу данных; собственный Ollama-сервер ещё не заявлен выпущенным. Лицензии моделей отдельно. README содержит устаревший номер версии.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "fmadore/kalamu",
+      "url": "https://github.com/fmadore/Kalamu",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "fmadore/kalamu",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · Research Workspace · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Настольная среда OCR/HTR"
+        }
+      },
+      "purpose": "Kalamu — настольная среда OCR/HTR и анализа документов, преемник ZMO AI Pipelines. Windows 11/macOS 14; локальные Tesseract, LightOnOCR-3, GLM-OCR, облачные провайдеры, исходный AI-текст отдельно от исправлений, CER/WER, словари, экспорт ALTO/PAGE/JSON/Excel/PDF. Релиз v1.12.0 от 2026-12-01.",
+      "use_case": "Сравнить на разрешённых сканах российских МК и ревизий локальные движки, полноту строк, имена, CER/WER, сохранность исправлений и экспорт для UNO.",
+      "license": "MIT",
+      "limitations": "Русская скоропись независимо не проверена; облачные режимы требуют разрешения на передачу данных; собственный Ollama-сервер ещё не заявлен выпущенным. Лицензии моделей отдельно. README содержит устаревший номер версии.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
     }
   ]
 }
