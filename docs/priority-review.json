@@ -2,9 +2,9 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 235,
+    "total": 237,
     "priorities": {
-      "P3": 3,
+      "P3": 5,
       "P2": 97,
       "P1": 87,
       "Не оценён": 48
@@ -13,7 +13,7 @@
       "reference_issue": 5,
       "missing": 33,
       "changed": 0,
-      "triaged": 17,
+      "triaged": 19,
       "proposed": 0,
       "approved": 0,
       "practical_approved": 180
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 60,
+    "missing_evaluations": 62,
     "independent_reports": 0
   },
   "states": {
@@ -3973,17 +3973,39 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Утверждённая практическая оценка отсутствует.",
-        "assessment_approved_at": null,
-        "assessment_reviewed_on": null,
-        "last_substantive_source_check": null,
+        "reason": "Текущие условия пилота и основания оценки полностью не сверены.",
+        "assessment_approved_at": "2026-12-04T08:53:30.470704+00:00",
+        "assessment_reviewed_on": "2026-12-04",
+        "last_substantive_source_check": "2026-12-04",
         "reviewed_at": null,
-        "sources": [],
+        "sources": [
+          {
+            "checked_at": "2026-12-04",
+            "kind": "assessment_basis",
+            "urls": [
+              "https://api.github.com/repos/DavidMStraub/python-gedcom7/git/blobs/544cd8653f96aa05d10402245f771b4324de4d45",
+              "https://api.github.com/repos/DavidMStraub/python-gedcom7/git/blobs/cc5474392814f5ef6ce880eba52fd454f971b6cb"
+            ]
+          },
+          {
+            "checked_at": "2026-12-04T08:53:30.470704+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/DavidMStraub/python-gedcom7/git/blobs/544cd8653f96aa05d10402245f771b4324de4d45",
+              "https://api.github.com/repos/DavidMStraub/python-gedcom7/git/blobs/cc5474392814f5ef6ce880eba52fd454f971b6cb"
+            ]
+          }
+        ],
         "pending_proposal": null,
-        "evidence_level": null,
-        "assessment_sources": []
+        "evidence_level": "E1",
+        "assessment_sources": [
+          "https://api.github.com/repos/DavidMStraub/python-gedcom7/git/blobs/544cd8653f96aa05d10402245f771b4324de4d45",
+          "https://api.github.com/repos/DavidMStraub/python-gedcom7/git/blobs/cc5474392814f5ef6ce880eba52fd454f971b6cb"
+        ]
       },
-      "practical_priority": null,
+      "practical_priority": {
+        "priority": "Не оценён"
+      },
       "priority_original": "Не оценён",
       "state": "missing",
       "legacy_state": "missing",
@@ -4002,7 +4024,7 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": null,
-      "latest_source_review": null,
+      "latest_source_review": "2026-12-04",
       "rationale": "Обоснование оценки отсутствует.",
       "next_action": "Выбрать задачу и роль проекта; проверить первоисточники и условия небольшой пробы до назначения приоритета.",
       "source_urls": [],
@@ -15032,18 +15054,26 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Сохранены проверяемые источники исходной оценки. Полная сверка текущих условий доступа, лицензии, входа/результата и пилота не выполнена.",
-        "assessment_approved_at": "2026-11-04T18:26:40.963239+00:00",
-        "assessment_reviewed_on": "2026-11-04",
-        "last_substantive_source_check": "2026-11-04",
+        "reason": "После редакционной проверки изменилось основание оценки; нужна новая сверка.",
+        "assessment_approved_at": "2026-12-04T08:53:30.470704+00:00",
+        "assessment_reviewed_on": "2026-12-04",
+        "last_substantive_source_check": "2026-12-04",
         "reviewed_at": "2026-11-09",
         "sources": [
           {
-            "checked_at": "2026-11-04",
+            "checked_at": "2026-12-04",
             "kind": "assessment_basis",
             "urls": [
               "https://api.github.com/repos/Kansallisarkisto-AI/nafrec/contents/README.md?ref=179b1986abb58ba90ccf5b1400fd5a5e78a4d975",
               "https://api.github.com/repos/Kansallisarkisto-AI/nafrec/contents/LICENSE?ref=179b1986abb58ba90ccf5b1400fd5a5e78a4d975"
+            ]
+          },
+          {
+            "checked_at": "2026-12-04T08:53:30.470704+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/Kansallisarkisto-AI/nafrec/git/blobs/429b2e005a7a0fa1d514c269848bcd39948dc0ed",
+              "https://api.github.com/repos/Kansallisarkisto-AI/rfdetr_trocr_pipeline/git/blobs/417a02ca7f67922d75ba1ccc439571dbac7331ce"
             ]
           }
         ],
@@ -15059,7 +15089,7 @@
       },
       "priority_original": "P1",
       "state": "practical_approved",
-      "legacy_state": "proposed",
+      "legacy_state": "changed",
       "state_label": "Практический приоритет утверждён",
       "role": {
         "id": "tool",
@@ -15075,9 +15105,9 @@
       "license_state": "L2",
       "integration_effort": 2,
       "reviewed_at": "2026-10-28",
-      "latest_source_review": null,
+      "latest_source_review": "2026-12-04",
       "rationale": "Построчная классификация кириллицы/латиницы и маршрутизация в TrOCR/PP-OCRv6, экспорт PAGE/ALTO. Наличие русской модели не означает доказанную точность на дореволюционной скорописи.",
-      "next_action": "На странице со смешанными строками проверить routing, CER и ошибки имён против эталона.",
+      "next_action": "Сравнить на смешанных русско-латинских МК с Polyscriptor; отдельно оценить классификацию строк, CER/WER и полноту геометрии.",
       "source_urls": [
         "https://github.com/Kansallisarkisto-AI/nafrec"
       ],
@@ -15087,7 +15117,7 @@
       "practical_proposal": {
         "project": "NAFRec",
         "review_status": "approved",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "previous": {
           "priority": "P1",
@@ -15117,8 +15147,8 @@
         "task": "Смешанная кириллица/латиница → NAFRec OCR/HTR",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "Смешанная кириллица/латиница → NAFRec OCR/HTR",
-        "rationale": "Нужны модели, Python-среда и проверка прав весов; распознавание типа письма не гарантирует качество почерка. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
-        "pilot": "На странице со смешанными строками проверить routing, CER и ошибки имён против эталона.",
+        "rationale": "Сохранить текущий практический приоритет до независимой проверки; добавлено подтверждённое документацией уточнение.",
+        "pilot": "Сравнить на смешанных русско-латинских МК с Polyscriptor; отдельно оценить классификацию строк, CER/WER и полноту геометрии.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -15129,8 +15159,8 @@
           "https://api.github.com/repos/Kansallisarkisto-AI/nafrec/contents/README.md?ref=179b1986abb58ba90ccf5b1400fd5a5e78a4d975",
           "https://api.github.com/repos/Kansallisarkisto-AI/nafrec/contents/LICENSE?ref=179b1986abb58ba90ccf5b1400fd5a5e78a4d975"
         ],
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00"
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T08:53:30.470704+00:00"
       }
     },
     {
@@ -17161,18 +17191,26 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Сохранены проверяемые источники исходной оценки. Полная сверка текущих условий доступа, лицензии, входа/результата и пилота не выполнена.",
-        "assessment_approved_at": "2026-11-04T18:26:40.963239+00:00",
-        "assessment_reviewed_on": "2026-11-04",
-        "last_substantive_source_check": "2026-11-04",
+        "reason": "После редакционной проверки изменилось основание оценки; нужна новая сверка.",
+        "assessment_approved_at": "2026-12-04T08:53:30.470704+00:00",
+        "assessment_reviewed_on": "2026-12-04",
+        "last_substantive_source_check": "2026-12-04",
         "reviewed_at": "2026-11-09",
         "sources": [
           {
-            "checked_at": "2026-11-04",
+            "checked_at": "2026-12-04",
             "kind": "assessment_basis",
             "urls": [
               "https://api.github.com/repos/trois-six/oxidged/contents/README.md?ref=d8c2caf3edb1b67bb8849c0fb844ef9a70c5d7cf",
               "https://api.github.com/repos/trois-six/oxidged/contents/license.md?ref=d8c2caf3edb1b67bb8849c0fb844ef9a70c5d7cf"
+            ]
+          },
+          {
+            "checked_at": "2026-12-04T08:53:30.470704+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/trois-six/oxidged/git/blobs/f3765b27209a8520e7ceb9e48085285cc4b8b3bb",
+              "https://api.github.com/repos/ge3224/ged_io/git/blobs/bbed688f6908bfe60e38ef55d1a9c85296e7b9f2"
             ]
           }
         ],
@@ -17188,7 +17226,7 @@
       },
       "priority_original": "P1",
       "state": "practical_approved",
-      "legacy_state": "triaged",
+      "legacy_state": "changed",
       "state_label": "Практический приоритет утверждён",
       "role": {
         "id": "reference",
@@ -17204,9 +17242,9 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": "2026-10-28",
-      "latest_source_review": null,
+      "latest_source_review": "2026-12-04",
       "rationale": "Текущий приоритет сохранён до проверки первоисточников; нельзя обосновать изменение по одному каталогу.",
-      "next_action": "На файле с ошибкой, кириллицей и нестандартным тегом сравнить исходное дерево и повторный экспорт.",
+      "next_action": "Проверить реальную миграцию GEDCOM на кириллице, расширениях, источниках, неоднозначных датах и медиа; контролировать отчёты о каждом исправлении и потерях.",
       "source_urls": [
         "https://github.com/trois-six/oxidged"
       ],
@@ -17218,7 +17256,7 @@
       "practical_proposal": {
         "project": "oxidged / OxidGene",
         "review_status": "approved",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-04",
         "method_version": "2026-11-04",
         "previous": {
           "priority": "P1",
@@ -17249,8 +17287,8 @@
         "task": "GEDCOM → разбор и конформный экспорт Rust",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "GEDCOM → разбор и конформный экспорт Rust",
-        "rationale": "Нужна интеграция; автоматический repair и сохранение всех полей — заявления автора, требующие проверки. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
-        "pilot": "На файле с ошибкой, кириллицей и нестандартным тегом сравнить исходное дерево и повторный экспорт.",
+        "rationale": "Сохранить текущий практический приоритет до независимой проверки; добавлено подтверждённое документацией уточнение.",
+        "pilot": "Проверить реальную миграцию GEDCOM на кириллице, расширениях, источниках, неоднозначных датах и медиа; контролировать отчёты о каждом исправлении и потерях.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -17261,8 +17299,8 @@
           "https://api.github.com/repos/trois-six/oxidged/contents/README.md?ref=d8c2caf3edb1b67bb8849c0fb844ef9a70c5d7cf",
           "https://api.github.com/repos/trois-six/oxidged/contents/license.md?ref=d8c2caf3edb1b67bb8849c0fb844ef9a70c5d7cf"
         ],
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00"
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-04T08:53:30.470704+00:00"
       }
     },
     {
@@ -24149,6 +24187,119 @@
           "file": "docs/research.json",
           "field": "project_type",
           "excerpt": "Экспериментальный OCR/LLM-конвейер"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-04",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "kansallisarkisto-ai/rfdetr_trocr_pipeline",
+      "url": "https://github.com/Kansallisarkisto-AI/rfdetr_trocr_pipeline",
+      "legacy_priority": "P3",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-04",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-04T08:53:30.470704+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/Kansallisarkisto-AI/rfdetr_trocr_pipeline/git/blobs/417a02ca7f67922d75ba1ccc439571dbac7331ce",
+              "https://api.github.com/repos/Kansallisarkisto-AI/rfdetr_trocr_pipeline/git/blobs/261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исторический предшественник HTR"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-04",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "ge3224/ged_io",
+      "url": "https://github.com/ge3224/ged_io",
+      "legacy_priority": "P3",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-04",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-04T08:53:30.470704+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://api.github.com/repos/ge3224/ged_io/git/blobs/bbed688f6908bfe60e38ef55d1a9c85296e7b9f2"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исторический предшественник GEDCOM"
         }
       },
       "evidence_level": null,

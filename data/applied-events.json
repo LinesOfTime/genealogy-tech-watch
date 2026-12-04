@@ -85,5 +85,10 @@
   "external:2026-12-04:polyscriptor": "34b80bdc04ef90d4ebbec53c481818b35203372b299bb5cb4ff66748840f55f1",
   "external:2026-12-04:gramps-gedcom7": "577c0d1d85c2a7764525adbba249c7a9aade0d213b072a0fa9661ef46fa6306b",
   "external:2026-12-04:gedcom-writer": "e5b0d7766185bb9e36d57be7be6e3b1ce8cdf2c6d1277d7cfc7ee01f58b73823",
-  "external:2026-12-04:familysearch-addon": "90ba93a801f491f127bc2096a82fbefcc244e253d90d659c5423e8d20b135880"
+  "external:2026-12-04:familysearch-addon": "90ba93a801f491f127bc2096a82fbefcc244e253d90d659c5423e8d20b135880",
+  "lineage:2026-12-04:rfdetr-trocr": "e993c0176d84ee7ada39a1d220070b47e46643a7da9ed9fa6cf7908f62fff279",
+  "lineage:2026-12-04:ged-io": "b6989e256affc8d08aab60c934a7845507651a9d3bf26bfbaceb3652aceabe8f",
+  "lineage:2026-12-04:nafrec": "c1379db75ca2db0188eddad37321fc3706a2dd35c0f45aac0dc011f7e8faa4dd",
+  "lineage:2026-12-04:oxidged": "fc82c24d4c3d2ff01d029ce20f2cdf87043398804d62e6da6f7013cd89816096",
+  "lineage:2026-12-04:python-gedcom7": "827c51e50a5a05a687861e84726c33f5b56ee9ab638508f37e51f78e877a9942"
 }
