@@ -101,5 +101,10 @@
   "ocr-coverage:2026-12-04:scribe": "5a35bf3421900916917c8d520f40b4df803aeaa7f5b925f7c38ba3794a62468f",
   "ocr-coverage:2026-12-04:iiif-kasane": "ffa75245c08ef465baedbf33c1f9eaa5a831cf7ae0a1a1e41641d0a4953efb9a",
   "ocr-coverage:2026-12-04:zmo": "b5faad696858e31ad81379f3e00b8c5b257306ab6465dce2e898b8982ef4dbe7",
-  "external:2026-12-04:kalamu": "314f8c3250eb41175b17158ea737337801a014fa089c4862acbc3c5a707235e4"
+  "external:2026-12-04:kalamu": "314f8c3250eb41175b17158ea737337801a014fa089c4862acbc3c5a707235e4",
+  "github:verso-genealogy/verso:ecaac3f564fcd4cb2e6cdbdca16372ec633697c8": "96d961cb71eedce431e9343775e36621c59bb1eaa29120fb407590099e971f26",
+  "github:dmalch/dmitrievy-gory-records:1d485a8643c72899a29626527fe62c8f19bea8d3": "e058ec2cb6bb1ea6c8be127a782ed4baf04803db1c14b7baf9e81640cfa48ed5",
+  "github:dmalch/marino-records:6bf3e912065ff3eae2cace315f5e841b9e6eb362": "0a56319ff84c1a4f71458ea1f53cfc526e6e2e9ea5b128332aed89efd4cfbc01",
+  "github:mistok-wiki/chytalnia:c2e1fed7d3f07827db79fc5efa9c453902147cf5": "c6abb3ebf8d6fc9e8d0cb9b875738fb7713e9d51d47edaf2dfb4380ccb6f2780",
+  "github:b-straub/historic-htr-ocr:9d020cae16610a13622e8aa7be7e91afda2650ef": "f3483f0ded7ddc92a542d7d78fc7337b17c0bec2390da7e56ae2fa8e772b7982"
 }
