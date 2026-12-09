@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "external_candidate_register_not_publishable_package",
-  "checked_at": "2026-12-09T12:21:23.308Z",
+  "checked_at": "2026-12-09T13:05:06.072Z",
   "candidates": [
     {
       "name": "Familio",
@@ -37,6 +37,34 @@
       "priority": "P1",
       "status": "recheck_required",
       "summary": "Структурирование судебных документов XVII века; повторное открытие не удалось."
+    },
+    {
+      "name": "Häme HTR corpus",
+      "url": "https://doi.org/10.5334/johd.674",
+      "sources": [
+        "https://researchportal.helsinki.fi/en/publications/handwritten-text-recognition-transcriptions-of-the-sixteenth-cent/",
+        "https://doi.org/10.5281/zenodo.20843095"
+      ],
+      "date": "2026-12-01",
+      "priority": "P1",
+      "status": "publication_verified",
+      "summary": "889 архивных единиц, около 54000 листов, 1539–1634, TXT и ALTO XML. Лицензия статьи CC BY; лицензия набора отдельно не проверена."
+    },
+    {
+      "name": "scalable-htr",
+      "url": "https://gitlab.bsc.es/cssh/releases/scalable-htr",
+      "sources": [
+        "https://doi.org/10.1145/3805696.3846511"
+      ],
+      "priority": "P1",
+      "status": "publication_verified",
+      "summary": "Научная публикация подтверждает конвейер Kraken, масштабируемую сегментацию и транскрипцию, метрики и визуальный контроль. Ревизия и лицензия кода не проверены."
+    },
+    {
+      "name": "GAKO Kaluga Archive",
+      "url": "https://github.com/wonderMoronWins/GAKO_Kaluga_Archive",
+      "status": "hold_unverified",
+      "summary": "Репозиторий не подтвержден; не публиковать."
     }
   ],
   "limitations": "Аналитические резюме, не полные HTTP-снимки. Не подавать в Watch Updater без подготовки доказательств. Лицензии кода и данных не установлены."
