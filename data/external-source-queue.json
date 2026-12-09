@@ -1,7 +1,4 @@
 {
-  "familio": "https://services.familio.org/indexing",
-  "hiski": "https://www.genealogia.fi/en/webservices/hiski/",
-  "sampo": "https://seco.cs.aalto.fi/applications/sampo/",
-  "geneteka": "https://geneteka.genealodzy.pl/",
-  "finna": "https://api.finna.fi/"
+  "geneteka": "https://geneteka.genealodzy.pl/manuals/data/jak-indeksowac-M.php",
+  "finna": "https://www.kiwi.fi/spaces/Finna/pages/53839221/Finna%2BAPI%2Bin%2BEnglish"
 }
