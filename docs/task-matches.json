@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "f7b4738a0e4cacae6b7e4a7d86bd7a1012e641fe14d1e1f9950ccbf3bf869f69",
+  "source_hash": "62282f32fee8ca05426cdc8eb12e7b6774e840d664a655c4d92eb72a07a9c68a",
   "tasks": [
     {
       "id": "transcribe",
@@ -22007,6 +22007,147 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "transcribe",
+      "project": "solvek/indexer",
+      "url": "https://github.com/solvek/Indexer",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "solvek/indexer",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Пакетная индексация сканов с облачными моделями, SQLite и CSV.",
+      "use_case": "Изучить возобновление обработки и конфигурацию промптов.",
+      "license": "Не установлено",
+      "limitations": "Лицензия кода не установлена; публичная доступность не означает разрешения на повторное использование. Независимые испытания не проводились.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "transcribe",
+      "project": "aylon1/comfyui-htr",
+      "url": "https://github.com/Aylon1/ComfyUI-HTR",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "aylon1/comfyui-htr",
+          "field": "description",
+          "excerpt": "Узлы ComfyUI для распознавания исторических документов с Kraken, Calamari и TrOCR.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "aylon1/comfyui-htr",
+          "field": "use_case",
+          "excerpt": "Изучить ансамбль распознавания и сравнение вариантов.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "aylon1/comfyui-htr",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "aylon1/comfyui-htr",
+          "field": "editorial_summary",
+          "excerpt": "Узлы ComfyUI для распознавания исторических документов с Kraken, Calamari и TrOCR.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "aylon1/comfyui-htr",
+          "field": "editorial_use_case",
+          "excerpt": "Изучить ансамбль распознавания и сравнение вариантов.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Узлы ComfyUI для распознавания исторических документов с Kraken, Calamari и TrOCR.",
+      "use_case": "Изучить ансамбль распознавания и сравнение вариантов.",
+      "license": "Не установлено",
+      "limitations": "Лицензия кода не установлена; публичная доступность не означает разрешения на повторное использование. Независимые испытания не проводились.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "transcribe",
+      "project": "luisdanieltj/genealogy-ocr-ner",
+      "url": "https://github.com/luisdanielTJ/genealogy-ocr-ner",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "luisdanieltj/genealogy-ocr-ner",
+          "field": "description",
+          "excerpt": "Демонстрационный конвейер OCR и извлечения генеалогических сущностей.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "luisdanieltj/genealogy-ocr-ner",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "luisdanieltj/genealogy-ocr-ner",
+          "field": "editorial_summary",
+          "excerpt": "Демонстрационный конвейер OCR и извлечения генеалогических сущностей.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Демонстрационный конвейер OCR и извлечения генеалогических сущностей.",
+      "use_case": "Изучить схемы NER и метрики качества.",
+      "license": "Не установлено",
+      "limitations": "Лицензия кода не установлена; публичная доступность не означает разрешения на повторное использование. Независимые испытания не проводились.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
     }
   ]
 }

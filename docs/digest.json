@@ -277,6 +277,75 @@
         "research_link": "project.html?repo=evz%2Fai-genealogy",
         "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
         "new_state": "Извлечение генеалогического графа из семейных книг и гибридный поиск."
+      },
+      {
+        "repo": "solvek/indexer",
+        "priority": "P2",
+        "change": "Пакетная индексация сканов с облачными моделями, SQLite и CSV.",
+        "link": "https://raw.githubusercontent.com/solvek/Indexer/16dd6cc86ce3c822d0c96ee714c50ae9ed4330bf/README.md",
+        "components": "OCR/HTR · Indexer",
+        "action": "Обзорная карточка без утверждения об открытой лицензии.",
+        "event_date": "2026-06-08",
+        "significance_reason": "Изучить возобновление обработки и конфигурацию промптов.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:07:47.281678+00:00",
+        "discovery_id": "github:solvek/Indexer:16dd6cc86ce3c822d0c96ee714c50ae9ed4330bf",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/solvek/Indexer/16dd6cc86ce3c822d0c96ee714c50ae9ed4330bf/README.md"
+          }
+        ],
+        "research_link": "project.html?repo=solvek%2Findexer",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Пакетная индексация сканов с облачными моделями, SQLite и CSV."
+      },
+      {
+        "repo": "aylon1/comfyui-htr",
+        "priority": "P1",
+        "change": "Узлы ComfyUI для распознавания исторических документов с Kraken, Calamari и TrOCR.",
+        "link": "https://raw.githubusercontent.com/Aylon1/ComfyUI-HTR/c85fd5a996dfd49627a8386172339c5dcf60b614/README.md",
+        "components": "OCR/HTR · Indexer",
+        "action": "Обзорная карточка без утверждения об открытой лицензии.",
+        "event_date": "2026-03-09",
+        "significance_reason": "Изучить ансамбль распознавания и сравнение вариантов.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:07:47.281678+00:00",
+        "discovery_id": "github:Aylon1/ComfyUI-HTR:c85fd5a996dfd49627a8386172339c5dcf60b614",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/Aylon1/ComfyUI-HTR/c85fd5a996dfd49627a8386172339c5dcf60b614/README.md"
+          }
+        ],
+        "research_link": "project.html?repo=aylon1%2Fcomfyui-htr",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Узлы ComfyUI для распознавания исторических документов с Kraken, Calamari и TrOCR."
+      },
+      {
+        "repo": "luisdanieltj/genealogy-ocr-ner",
+        "priority": "P2",
+        "change": "Демонстрационный конвейер OCR и извлечения генеалогических сущностей.",
+        "link": "https://raw.githubusercontent.com/luisdanielTJ/genealogy-ocr-ner/0c3808135408b5074fe9514a3f998ce93bfbf6b9/README.md",
+        "components": "OCR/HTR · Indexer",
+        "action": "Обзорная карточка без утверждения об открытой лицензии.",
+        "event_date": "2026-04-20",
+        "significance_reason": "Изучить схемы NER и метрики качества.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:07:47.281678+00:00",
+        "discovery_id": "github:luisdanielTJ/genealogy-ocr-ner:0c3808135408b5074fe9514a3f998ce93bfbf6b9",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/luisdanielTJ/genealogy-ocr-ner/0c3808135408b5074fe9514a3f998ce93bfbf6b9/README.md"
+          }
+        ],
+        "research_link": "project.html?repo=luisdanieltj%2Fgenealogy-ocr-ner",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Демонстрационный конвейер OCR и извлечения генеалогических сущностей."
       }
     ]
   },

@@ -24438,5 +24438,191 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "solvek/indexer": {
+    "watch_events": [
+      {
+        "discovery_id": "github:solvek/Indexer:16dd6cc86ce3c822d0c96ee714c50ae9ed4330bf",
+        "date": "2026-06-08",
+        "change": "Пакетная индексация сканов с облачными моделями, SQLite и CSV.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Пакетная индексация сканов с облачными моделями, SQLite и CSV.",
+        "significance_reason": "Изучить возобновление обработки и конфигурацию промптов.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/solvek/Indexer/16dd6cc86ce3c822d0c96ee714c50ae9ed4330bf/README.md"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/solvek/Indexer/16dd6cc86ce3c822d0c96ee714c50ae9ed4330bf/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитан README закреплённой ревизии.",
+          "author_claims": "Пакетная индексация сканов с облачными моделями, SQLite и CSV.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Лицензия кода не установлена; публичная доступность не означает разрешения на повторное использование. Независимые испытания не проводились."
+        ],
+        "license": "Не установлено",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:07:47.281678+00:00",
+        "reviewed_content_hash": "95fbfca50e5b088712485a83ef4e2b83a3e76a56fe22357578873758c0bf0334"
+      }
+    ],
+    "editorial_summary": "Пакетная индексация сканов с облачными моделями, SQLite и CSV.",
+    "editorial_use_case": "Изучить возобновление обработки и конфигурацию промптов.",
+    "editorial_limitations": "Лицензия кода не установлена; публичная доступность не означает разрешения на повторное использование. Независимые испытания не проводились.",
+    "project_type": "Архивный / исследовательский сервис",
+    "license": "Не установлено",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-09",
+    "source_evidence": "https://raw.githubusercontent.com/solvek/Indexer/16dd6cc86ce3c822d0c96ee714c50ae9ed4330bf/README.md",
+    "maturity": "Публичный репозиторий; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:solvek/Indexer:16dd6cc86ce3c822d0c96ee714c50ae9ed4330bf",
+      "reviewed_content_hash": "95fbfca50e5b088712485a83ef4e2b83a3e76a56fe22357578873758c0bf0334",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/solvek/Indexer/16dd6cc86ce3c822d0c96ee714c50ae9ed4330bf/README.md"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "aylon1/comfyui-htr": {
+    "watch_events": [
+      {
+        "discovery_id": "github:Aylon1/ComfyUI-HTR:c85fd5a996dfd49627a8386172339c5dcf60b614",
+        "date": "2026-03-09",
+        "change": "Узлы ComfyUI для распознавания исторических документов с Kraken, Calamari и TrOCR.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Узлы ComfyUI для распознавания исторических документов с Kraken, Calamari и TrOCR.",
+        "significance_reason": "Изучить ансамбль распознавания и сравнение вариантов.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/Aylon1/ComfyUI-HTR/c85fd5a996dfd49627a8386172339c5dcf60b614/README.md"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/Aylon1/ComfyUI-HTR/c85fd5a996dfd49627a8386172339c5dcf60b614/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитан README закреплённой ревизии.",
+          "author_claims": "Узлы ComfyUI для распознавания исторических документов с Kraken, Calamari и TrOCR.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Лицензия кода не установлена; публичная доступность не означает разрешения на повторное использование. Независимые испытания не проводились."
+        ],
+        "license": "Не установлено",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:07:47.281678+00:00",
+        "reviewed_content_hash": "c3273c2ab2a779ebf155fb881a114509d59313cfa1eb58dd930d6bf863067b63"
+      }
+    ],
+    "editorial_summary": "Узлы ComfyUI для распознавания исторических документов с Kraken, Calamari и TrOCR.",
+    "editorial_use_case": "Изучить ансамбль распознавания и сравнение вариантов.",
+    "editorial_limitations": "Лицензия кода не установлена; публичная доступность не означает разрешения на повторное использование. Независимые испытания не проводились.",
+    "project_type": "Архивный / исследовательский сервис",
+    "license": "Не установлено",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-09",
+    "source_evidence": "https://raw.githubusercontent.com/Aylon1/ComfyUI-HTR/c85fd5a996dfd49627a8386172339c5dcf60b614/README.md",
+    "maturity": "Публичный репозиторий; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:Aylon1/ComfyUI-HTR:c85fd5a996dfd49627a8386172339c5dcf60b614",
+      "reviewed_content_hash": "c3273c2ab2a779ebf155fb881a114509d59313cfa1eb58dd930d6bf863067b63",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/Aylon1/ComfyUI-HTR/c85fd5a996dfd49627a8386172339c5dcf60b614/README.md"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "luisdanieltj/genealogy-ocr-ner": {
+    "watch_events": [
+      {
+        "discovery_id": "github:luisdanielTJ/genealogy-ocr-ner:0c3808135408b5074fe9514a3f998ce93bfbf6b9",
+        "date": "2026-04-20",
+        "change": "Демонстрационный конвейер OCR и извлечения генеалогических сущностей.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Демонстрационный конвейер OCR и извлечения генеалогических сущностей.",
+        "significance_reason": "Изучить схемы NER и метрики качества.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/luisdanielTJ/genealogy-ocr-ner/0c3808135408b5074fe9514a3f998ce93bfbf6b9/README.md"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/luisdanielTJ/genealogy-ocr-ner/0c3808135408b5074fe9514a3f998ce93bfbf6b9/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитан README закреплённой ревизии.",
+          "author_claims": "Демонстрационный конвейер OCR и извлечения генеалогических сущностей.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Лицензия кода не установлена; публичная доступность не означает разрешения на повторное использование. Независимые испытания не проводились."
+        ],
+        "license": "Не установлено",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:07:47.281678+00:00",
+        "reviewed_content_hash": "67f62babd7f565a04cc2e9a1410dec4d8f53af6524c2040d187f8b716eded270"
+      }
+    ],
+    "editorial_summary": "Демонстрационный конвейер OCR и извлечения генеалогических сущностей.",
+    "editorial_use_case": "Изучить схемы NER и метрики качества.",
+    "editorial_limitations": "Лицензия кода не установлена; публичная доступность не означает разрешения на повторное использование. Независимые испытания не проводились.",
+    "project_type": "Архивный / исследовательский сервис",
+    "license": "Не установлено",
+    "license_evidence": "",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-09",
+    "source_evidence": "https://raw.githubusercontent.com/luisdanielTJ/genealogy-ocr-ner/0c3808135408b5074fe9514a3f998ce93bfbf6b9/README.md",
+    "maturity": "Публичный репозиторий; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:luisdanielTJ/genealogy-ocr-ner:0c3808135408b5074fe9514a3f998ce93bfbf6b9",
+      "reviewed_content_hash": "67f62babd7f565a04cc2e9a1410dec4d8f53af6524c2040d187f8b716eded270",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/luisdanielTJ/genealogy-ocr-ner/0c3808135408b5074fe9514a3f998ce93bfbf6b9/README.md"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }
