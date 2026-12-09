@@ -7,7 +7,7 @@ from urllib.request import Request, urlopen, HTTPRedirectHandler, build_opener
 from urllib.parse import urlsplit
 
 LIMIT = 2 * 1024 * 1024
-HOSTS = {"services.familio.org", "www.genealogia.fi", "seco.cs.aalto.fi", "geneteka.genealodzy.pl", "api.finna.fi"}
+HOSTS = {"services.familio.org", "www.genealogia.fi", "seco.cs.aalto.fi", "geneteka.genealodzy.pl", "api.finna.fi", "www.kiwi.fi"}
 
 def validate_url(url):
     p = urlsplit(url)
