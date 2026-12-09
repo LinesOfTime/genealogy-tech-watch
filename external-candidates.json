@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "kind": "external_candidate_register_not_publishable_package",
+  "checked_at": "2026-12-09T12:21:23.308Z",
+  "candidates": [
+    {
+      "name": "Familio",
+      "url": "https://familio.org",
+      "source": "https://familio.media/about-genealogy/shablon-dlya-indeksaczii-revizskih-skazok/",
+      "date": "2026-12-08",
+      "priority": "P1",
+      "summary": "Шаблон индексации ревизских сказок: архивные ссылки, семьи, родство, возраст, перемещения и привязка мест.",
+      "status": "source_checked"
+    },
+    {
+      "name": "Geneteka",
+      "url": "https://geneteka.genealodzy.pl",
+      "source": "https://geneteka.genealodzy.pl/clanek/news.php",
+      "date": "2026-12-09",
+      "priority": "P2",
+      "summary": "Журнал коллективной индексации содержит новые записи за 9 декабря.",
+      "status": "source_checked"
+    },
+    {
+      "name": "ВГД",
+      "url": "https://vgd.ru",
+      "source": "https://vgd.ru/tree/familybook.php",
+      "date": null,
+      "priority": "P2",
+      "summary": "Генерация семейной книги из древа в браузере, 15 стилей и PDF.",
+      "status": "source_checked"
+    },
+    {
+      "name": "TUOKKO 2",
+      "url": "https://researchportal.helsinki.fi/en/publications/tuokko-2-unlocking-the-stories-hidden-in-17th-century-court-recor/",
+      "date": "2026-12-04",
+      "priority": "P1",
+      "status": "recheck_required",
+      "summary": "Структурирование судебных документов XVII века; повторное открытие не удалось."
+    }
+  ],
+  "limitations": "Аналитические резюме, не полные HTTP-снимки. Не подавать в Watch Updater без подготовки доказательств. Лицензии кода и данных не установлены."
+}
