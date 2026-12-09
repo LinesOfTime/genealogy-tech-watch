@@ -9,7 +9,8 @@ from urllib.parse import urlsplit
 COMPONENTS = {'Research Workspace', 'Archive Adapter', 'OCR/HTR', 'Indexer',
               'Person Resolver', 'Place Resolver/АТД', 'provenance/evidence',
               'GEDCOM/data model', 'API/MCP/agent layer'}
-SOURCE_TYPES = {'release', 'commit', 'PR', 'README', 'ADR', 'paper', 'benchmark'}
+SOURCE_TYPES = {'release', 'commit', 'PR', 'README', 'ADR', 'paper', 'benchmark',
+                'dataset', 'documentation', 'changelog', 'archive', 'service'}
 MATERIAL_EVENTS = {'new_project', 'release', 'architecture', 'api', 'benchmark', 'license', 'capability'}
 DECISIONS = {'publish', 'research_only', 'watch', 'reject'}
 
