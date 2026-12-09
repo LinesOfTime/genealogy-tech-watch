@@ -52,6 +52,29 @@ class DiscoveryTests(unittest.TestCase):
                            reviewed_at='2026-10-22T11:00:00+03:00')
         self.record['reviewed_content_hash'] = discovery.content_hash(self.record)
 
+    def test_external_source_types_preserve_legacy_types(self):
+        legacy = {'release', 'commit', 'PR', 'README', 'ADR', 'paper', 'benchmark'}
+        external = {'dataset', 'documentation', 'changelog', 'archive', 'service'}
+        self.assertTrue(legacy <= discovery.SOURCE_TYPES)
+        self.assertTrue(external <= discovery.SOURCE_TYPES)
+
+    def test_external_source_types_accepted_by_comparison(self):
+        for kind in ('dataset', 'documentation', 'changelog', 'archive', 'service'):
+            with self.subTest(kind=kind):
+                record = copy.deepcopy(self.record)
+                record.update(repo_full_name='https://example.org/project',
+                              canonical_url='https://example.org/project',
+                              source_urls=[dict(type=kind, url='https://example.org/project/details')])
+                result = self.check([record])['results'][0]
+                self.assertNotIn('source_urls requires typed HTTPS evidence', result['errors'])
+                self.assertEqual(result['novelty_status'], 'new_project')
+
+    def test_unknown_external_source_type_rejected(self):
+        record = copy.deepcopy(self.record)
+        record['source_urls'] = [dict(type='unknown_type', url='https://example.org/details')]
+        result = self.check([record])['results'][0]
+        self.assertIn('source_urls requires typed HTTPS evidence', result['errors'])
+
     def test_priority_review_requires_matching_current_priority(self):
         self.write('catalog.json', [dict(name='Friendly name', url='https://github.com/a/repo',
                                          practical_priority='P2')])
