@@ -23709,5 +23709,365 @@
       "source": null,
       "basis": "Нет оценки в путеводителе"
     }
+  },
+  "verso-genealogy/verso": {
+    "watch_events": [
+      {
+        "discovery_id": "github:verso-genealogy/verso:ecaac3f564fcd4cb2e6cdbdca16372ec633697c8",
+        "date": "2026-12-08",
+        "change": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+        "significance_reason": "Изучить модель записи, происхождение фактов и валидацию.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и LICENSE закреплённой ревизии.",
+          "author_claims": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Требуется Python 3.14; качество на собственных данных не проверено."
+        ],
+        "license": "Apache-2.0",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "reviewed_content_hash": "96d961cb71eedce431e9343775e36621c59bb1eaa29120fb407590099e971f26"
+      }
+    ],
+    "editorial_summary": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+    "editorial_use_case": "Изучить модель записи, происхождение фактов и валидацию.",
+    "editorial_limitations": "Требуется Python 3.14; качество на собственных данных не проверено.",
+    "project_type": "Архивный / исследовательский сервис",
+    "license": "Apache-2.0",
+    "license_evidence": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-09",
+    "source_evidence": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/README.md",
+    "maturity": "Публичный репозиторий с документацией; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:verso-genealogy/verso:ecaac3f564fcd4cb2e6cdbdca16372ec633697c8",
+      "reviewed_content_hash": "96d961cb71eedce431e9343775e36621c59bb1eaa29120fb407590099e971f26",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "dmalch/dmitrievy-gory-records": {
+    "watch_events": [
+      {
+        "discovery_id": "github:dmalch/dmitrievy-gory-records:1d485a8643c72899a29626527fe62c8f19bea8d3",
+        "date": "2026-12-03",
+        "change": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками.",
+        "significance_reason": "Пилот региональной базы с архивными шифрами.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и LICENSE закреплённой ревизии.",
+          "author_claims": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Неполный охват; непроверенные записи требуют сверки."
+        ],
+        "license": "CC BY 4.0",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "reviewed_content_hash": "e058ec2cb6bb1ea6c8be127a782ed4baf04803db1c14b7baf9e81640cfa48ed5"
+      }
+    ],
+    "editorial_summary": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками.",
+    "editorial_use_case": "Пилот региональной базы с архивными шифрами.",
+    "editorial_limitations": "Неполный охват; непроверенные записи требуют сверки.",
+    "project_type": "Архивный / исследовательский сервис",
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-09",
+    "source_evidence": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/README.md",
+    "maturity": "Публичный репозиторий с документацией; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:dmalch/dmitrievy-gory-records:1d485a8643c72899a29626527fe62c8f19bea8d3",
+      "reviewed_content_hash": "e058ec2cb6bb1ea6c8be127a782ed4baf04803db1c14b7baf9e81640cfa48ed5",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "dmalch/marino-records": {
+    "watch_events": [
+      {
+        "discovery_id": "github:dmalch/marino-records:6bf3e912065ff3eae2cace315f5e841b9e6eb362",
+        "date": "2026-12-03",
+        "change": "Индекс источников Марьино Шацкого уезда, 1838–1917 с пропусками.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Индекс источников Марьино Шацкого уезда, 1838–1917 с пропусками.",
+        "significance_reason": "Изучить повторное применение Verso для региональных баз.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и LICENSE закреплённой ревизии.",
+          "author_claims": "Индекс источников Марьино Шацкого уезда, 1838–1917 с пропусками.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Неполный охват; необходима сверка со сканами."
+        ],
+        "license": "CC BY 4.0",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "reviewed_content_hash": "0a56319ff84c1a4f71458ea1f53cfc526e6e2e9ea5b128332aed89efd4cfbc01"
+      }
+    ],
+    "editorial_summary": "Индекс источников Марьино Шацкого уезда, 1838–1917 с пропусками.",
+    "editorial_use_case": "Изучить повторное применение Verso для региональных баз.",
+    "editorial_limitations": "Неполный охват; необходима сверка со сканами.",
+    "project_type": "Архивный / исследовательский сервис",
+    "license": "CC BY 4.0",
+    "license_evidence": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-09",
+    "source_evidence": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/README.md",
+    "maturity": "Публичный репозиторий с документацией; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:dmalch/marino-records:6bf3e912065ff3eae2cace315f5e841b9e6eb362",
+      "reviewed_content_hash": "0a56319ff84c1a4f71458ea1f53cfc526e6e2e9ea5b128332aed89efd4cfbc01",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "mistok-wiki/chytalnia": {
+    "watch_events": [
+      {
+        "discovery_id": "github:mistok-wiki/chytalnia:c2e1fed7d3f07827db79fc5efa9c453902147cf5",
+        "date": "2026-12-08",
+        "change": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов.",
+        "significance_reason": "Изучить методику поиска метрик, периодики и проверки источников.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и LICENSE закреплённой ревизии.",
+          "author_claims": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Часть материалов создана ИИ; возможны ошибки, права на сторонние материалы отдельны."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "reviewed_content_hash": "c6abb3ebf8d6fc9e8d0cb9b875738fb7713e9d51d47edaf2dfb4380ccb6f2780"
+      }
+    ],
+    "editorial_summary": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов.",
+    "editorial_use_case": "Изучить методику поиска метрик, периодики и проверки источников.",
+    "editorial_limitations": "Часть материалов создана ИИ; возможны ошибки, права на сторонние материалы отдельны.",
+    "project_type": "Архивный / исследовательский сервис",
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-09",
+    "source_evidence": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/README.md",
+    "maturity": "Публичный репозиторий с документацией; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:mistok-wiki/chytalnia:c2e1fed7d3f07827db79fc5efa9c453902147cf5",
+      "reviewed_content_hash": "c6abb3ebf8d6fc9e8d0cb9b875738fb7713e9d51d47edaf2dfb4380ccb6f2780",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "b-straub/historic-htr-ocr": {
+    "watch_events": [
+      {
+        "discovery_id": "github:b-straub/historic-htr-ocr:9d020cae16610a13622e8aa7be7e91afda2650ef",
+        "date": "2026-11-09",
+        "change": "Браузерное HTR немецких исторических рукописей с WebGPU и LightOnOCR.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Браузерное HTR немецких исторических рукописей с WebGPU и LightOnOCR.",
+        "significance_reason": "Проверить локальное распознавание и интерфейс коррекции.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и LICENSE закреплённой ревизии.",
+          "author_claims": "Браузерное HTR немецких исторических рукописей с WebGPU и LightOnOCR.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Веса по README CC BY-SA 4.0; русский язык не проверен."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "reviewed_content_hash": "f3483f0ded7ddc92a542d7d78fc7337b17c0bec2390da7e56ae2fa8e772b7982"
+      }
+    ],
+    "editorial_summary": "Браузерное HTR немецких исторических рукописей с WebGPU и LightOnOCR.",
+    "editorial_use_case": "Проверить локальное распознавание и интерфейс коррекции.",
+    "editorial_limitations": "Веса по README CC BY-SA 4.0; русский язык не проверен.",
+    "project_type": "Архивный / исследовательский сервис",
+    "license": "MIT",
+    "license_evidence": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-09",
+    "source_evidence": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/README.md",
+    "maturity": "Публичный репозиторий с документацией; независимый запуск не проводился.",
+    "profile_provenance": {
+      "discovery_id": "github:b-straub/historic-htr-ocr:9d020cae16610a13622e8aa7be7e91afda2650ef",
+      "reviewed_content_hash": "f3483f0ded7ddc92a542d7d78fc7337b17c0bec2390da7e56ae2fa8e772b7982",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
   }
 }

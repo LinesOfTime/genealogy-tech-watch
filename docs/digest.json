@@ -1,5 +1,147 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Значимые изменения проектов",
+    "summary": "Утверждённые события; источники и дельты указаны в записях.",
+    "items": [
+      {
+        "repo": "verso-genealogy/verso",
+        "priority": "P1",
+        "change": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+        "link": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/README.md",
+        "components": "Indexer · GEDCOM/data model · provenance/evidence",
+        "action": "Добавить документированного кандидата для дальнейшего исследования.",
+        "event_date": "2026-12-08",
+        "significance_reason": "Изучить модель записи, происхождение фактов и валидацию.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "discovery_id": "github:verso-genealogy/verso:ecaac3f564fcd4cb2e6cdbdca16372ec633697c8",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/verso-genealogy/verso/ecaac3f564fcd4cb2e6cdbdca16372ec633697c8/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=verso-genealogy%2Fverso",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV."
+      },
+      {
+        "repo": "dmalch/dmitrievy-gory-records",
+        "priority": "P2",
+        "change": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками.",
+        "link": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/README.md",
+        "components": "Indexer · provenance/evidence",
+        "action": "Добавить документированного кандидата для дальнейшего исследования.",
+        "event_date": "2026-12-03",
+        "significance_reason": "Пилот региональной базы с архивными шифрами.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "discovery_id": "github:dmalch/dmitrievy-gory-records:1d485a8643c72899a29626527fe62c8f19bea8d3",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dmalch/dmitrievy-gory-records/1d485a8643c72899a29626527fe62c8f19bea8d3/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=dmalch%2Fdmitrievy-gory-records",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками."
+      },
+      {
+        "repo": "dmalch/marino-records",
+        "priority": "P2",
+        "change": "Индекс источников Марьино Шацкого уезда, 1838–1917 с пропусками.",
+        "link": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/README.md",
+        "components": "Indexer · provenance/evidence",
+        "action": "Добавить документированного кандидата для дальнейшего исследования.",
+        "event_date": "2026-12-03",
+        "significance_reason": "Изучить повторное применение Verso для региональных баз.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "discovery_id": "github:dmalch/marino-records:6bf3e912065ff3eae2cace315f5e841b9e6eb362",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dmalch/marino-records/6bf3e912065ff3eae2cace315f5e841b9e6eb362/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=dmalch%2Fmarino-records",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Индекс источников Марьино Шацкого уезда, 1838–1917 с пропусками."
+      },
+      {
+        "repo": "mistok-wiki/chytalnia",
+        "priority": "P1",
+        "change": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов.",
+        "link": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/README.md",
+        "components": "Research Workspace · API/MCP/agent layer · provenance/evidence",
+        "action": "Добавить документированного кандидата для дальнейшего исследования.",
+        "event_date": "2026-12-08",
+        "significance_reason": "Изучить методику поиска метрик, периодики и проверки источников.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "discovery_id": "github:mistok-wiki/chytalnia:c2e1fed7d3f07827db79fc5efa9c453902147cf5",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/mistok-wiki/chytalnia/c2e1fed7d3f07827db79fc5efa9c453902147cf5/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=mistok-wiki%2Fchytalnia",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов."
+      },
+      {
+        "repo": "b-straub/historic-htr-ocr",
+        "priority": "P1",
+        "change": "Браузерное HTR немецких исторических рукописей с WebGPU и LightOnOCR.",
+        "link": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/README.md",
+        "components": "OCR/HTR",
+        "action": "Добавить документированного кандидата для дальнейшего исследования.",
+        "event_date": "2026-11-09",
+        "significance_reason": "Проверить локальное распознавание и интерфейс коррекции.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T18:58:12.302780+00:00",
+        "discovery_id": "github:b-straub/historic-htr-ocr:9d020cae16610a13622e8aa7be7e91afda2650ef",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=b-straub%2Fhistoric-htr-ocr",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Браузерное HTR немецких исторических рукописей с WebGPU и LightOnOCR."
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "title": "Значимые изменения проектов",
     "summary": "Утверждённые события; источники и дельты указаны в записях.",

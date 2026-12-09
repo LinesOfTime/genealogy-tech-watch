@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "ac5321e1732b216581346433f9376f21b1950232e2f9b04f3102b9e13c57f36b",
+  "source_hash": "2cb9da814326c0a901fd060fc328a92089a1ab7d62811048a2492de3ac0d702d",
   "tasks": [
     {
       "id": "transcribe",
@@ -21254,6 +21254,359 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "transcribe",
+      "project": "verso-genealogy/verso",
+      "url": "https://github.com/verso-genealogy/verso",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "verso-genealogy/verso",
+          "field": "description",
+          "excerpt": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "verso-genealogy/verso",
+          "field": "editorial_summary",
+          "excerpt": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+      "use_case": "Изучить модель записи, происхождение фактов и валидацию.",
+      "license": "Apache-2.0",
+      "limitations": "Требуется Python 3.14; качество на собственных данных не проверено.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "verso-genealogy/verso",
+      "url": "https://github.com/verso-genealogy/verso",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "verso-genealogy/verso",
+          "field": "components",
+          "excerpt": "Indexer · GEDCOM/data model · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+      "use_case": "Изучить модель записи, происхождение фактов и валидацию.",
+      "license": "Apache-2.0",
+      "limitations": "Требуется Python 3.14; качество на собственных данных не проверено.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "verso-genealogy/verso",
+      "url": "https://github.com/verso-genealogy/verso",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "verso-genealogy/verso",
+          "field": "components",
+          "excerpt": "Indexer · GEDCOM/data model · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "DSL для транскрипции метрических книг и ревизий с экспортом JSON и CSV.",
+      "use_case": "Изучить модель записи, происхождение фактов и валидацию.",
+      "license": "Apache-2.0",
+      "limitations": "Требуется Python 3.14; качество на собственных данных не проверено.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "places",
+      "project": "dmalch/dmitrievy-gory-records",
+      "url": "https://github.com/dmalch/dmitrievy-gory-records",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "dmalch/dmitrievy-gory-records",
+          "field": "description",
+          "excerpt": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "dmalch/dmitrievy-gory-records",
+          "field": "editorial_summary",
+          "excerpt": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками.",
+      "use_case": "Пилот региональной базы с архивными шифрами.",
+      "license": "CC BY 4.0",
+      "limitations": "Неполный охват; непроверенные записи требуют сверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проверьте историческое название, нужный год и административную принадлежность по источнику. Совпадение современного названия не подтверждает место события."
+    },
+    {
+      "task": "research",
+      "project": "dmalch/dmitrievy-gory-records",
+      "url": "https://github.com/dmalch/dmitrievy-gory-records",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "dmalch/dmitrievy-gory-records",
+          "field": "components",
+          "excerpt": "Indexer · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Индекс источников прихода Дмитриевы Горы, Владимирская губерния, 1780–1919 с пропусками.",
+      "use_case": "Пилот региональной базы с архивными шифрами.",
+      "license": "CC BY 4.0",
+      "limitations": "Неполный охват; непроверенные записи требуют сверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "research",
+      "project": "dmalch/marino-records",
+      "url": "https://github.com/dmalch/marino-records",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "dmalch/marino-records",
+          "field": "components",
+          "excerpt": "Indexer · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Индекс источников Марьино Шацкого уезда, 1838–1917 с пропусками.",
+      "use_case": "Изучить повторное применение Verso для региональных баз.",
+      "license": "CC BY 4.0",
+      "limitations": "Неполный охват; необходима сверка со сканами.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "research",
+      "project": "mistok-wiki/chytalnia",
+      "url": "https://github.com/mistok-wiki/chytalnia",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "mistok-wiki/chytalnia",
+          "field": "components",
+          "excerpt": "Research Workspace · API/MCP/agent layer · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов.",
+      "use_case": "Изучить методику поиска метрик, периодики и проверки источников.",
+      "license": "MIT",
+      "limitations": "Часть материалов создана ИИ; возможны ошибки, права на сторонние материалы отдельны.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "agents",
+      "project": "mistok-wiki/chytalnia",
+      "url": "https://github.com/mistok-wiki/chytalnia",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "mistok-wiki/chytalnia",
+          "field": "description",
+          "excerpt": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "mistok-wiki/chytalnia",
+          "field": "components",
+          "excerpt": "Research Workspace · API/MCP/agent layer · provenance/evidence",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "mistok-wiki/chytalnia",
+          "field": "editorial_summary",
+          "excerpt": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Украинские архивные справочники и инструкции для исследовательских ИИ-агентов.",
+      "use_case": "Изучить методику поиска метрик, периодики и проверки источников.",
+      "license": "MIT",
+      "limitations": "Часть материалов создана ИИ; возможны ошибки, права на сторонние материалы отдельны.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "transcribe",
+      "project": "b-straub/historic-htr-ocr",
+      "url": "https://github.com/b-straub/historic-htr-ocr",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "b-straub/historic-htr-ocr",
+          "field": "description",
+          "excerpt": "Браузерное HTR немецких исторических рукописей с WebGPU и LightOnOCR.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "b-straub/historic-htr-ocr",
+          "field": "use_case",
+          "excerpt": "Проверить локальное распознавание и интерфейс коррекции.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "b-straub/historic-htr-ocr",
+          "field": "components",
+          "excerpt": "OCR/HTR",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "b-straub/historic-htr-ocr",
+          "field": "editorial_summary",
+          "excerpt": "Браузерное HTR немецких исторических рукописей с WebGPU и LightOnOCR.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "b-straub/historic-htr-ocr",
+          "field": "editorial_use_case",
+          "excerpt": "Проверить локальное распознавание и интерфейс коррекции.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Браузерное HTR немецких исторических рукописей с WebGPU и LightOnOCR.",
+      "use_case": "Проверить локальное распознавание и интерфейс коррекции.",
+      "license": "MIT",
+      "limitations": "Веса по README CC BY-SA 4.0; русский язык не проверен.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
     }
   ]
 }
