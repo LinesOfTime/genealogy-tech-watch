@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "2cb9da814326c0a901fd060fc328a92089a1ab7d62811048a2492de3ac0d702d",
+  "source_hash": "f7b4738a0e4cacae6b7e4a7d86bd7a1012e641fe14d1e1f9950ccbf3bf869f69",
   "tasks": [
     {
       "id": "transcribe",
@@ -21607,6 +21607,406 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "ryanwisth/genealogy-evidence-pipeline",
+      "url": "https://github.com/ryanwisth/genealogy-evidence-pipeline",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "ryanwisth/genealogy-evidence-pipeline",
+          "field": "description",
+          "excerpt": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "ryanwisth/genealogy-evidence-pipeline",
+          "field": "use_case",
+          "excerpt": "Архитектура доказательного исследовательского кабинета.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "ryanwisth/genealogy-evidence-pipeline",
+          "field": "components",
+          "excerpt": "provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "ryanwisth/genealogy-evidence-pipeline",
+          "field": "editorial_summary",
+          "excerpt": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "ryanwisth/genealogy-evidence-pipeline",
+          "field": "editorial_use_case",
+          "excerpt": "Архитектура доказательного исследовательского кабинета.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+      "use_case": "Архитектура доказательного исследовательского кабинета.",
+      "license": "MIT",
+      "limitations": "Ранняя демонстрация; реальные архивы не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "ryanwisth/genealogy-evidence-pipeline",
+      "url": "https://github.com/ryanwisth/genealogy-evidence-pipeline",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "ryanwisth/genealogy-evidence-pipeline",
+          "field": "components",
+          "excerpt": "provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+      "use_case": "Архитектура доказательного исследовательского кабинета.",
+      "license": "MIT",
+      "limitations": "Ранняя демонстрация; реальные архивы не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "agents",
+      "project": "ryanwisth/genealogy-evidence-pipeline",
+      "url": "https://github.com/ryanwisth/genealogy-evidence-pipeline",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "ryanwisth/genealogy-evidence-pipeline",
+          "field": "components",
+          "excerpt": "provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+      "use_case": "Архитектура доказательного исследовательского кабинета.",
+      "license": "MIT",
+      "limitations": "Ранняя демонстрация; реальные архивы не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "transcribe",
+      "project": "jakegold1647/aktreader-research",
+      "url": "https://github.com/jakegold1647/aktreader-research",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "jakegold1647/aktreader-research",
+          "field": "description",
+          "excerpt": "Исследовательские инструменты оценки HTR исторических актов.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "jakegold1647/aktreader-research",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · provenance/evidence",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "jakegold1647/aktreader-research",
+          "field": "editorial_summary",
+          "excerpt": "Исследовательские инструменты оценки HTR исторических актов.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Исследовательские инструменты оценки HTR исторических актов.",
+      "use_case": "Эталонные данные и оценка качества ЧТЕЦ.",
+      "license": "MIT",
+      "limitations": "Код MIT; данные CC BY 4.0 согласно DATA-LICENSE.md; независимый тест отсутствует.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "jakegold1647/aktreader-research",
+      "url": "https://github.com/jakegold1647/aktreader-research",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "jakegold1647/aktreader-research",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer · provenance/evidence",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Исследовательские инструменты оценки HTR исторических актов.",
+      "use_case": "Эталонные данные и оценка качества ЧТЕЦ.",
+      "license": "MIT",
+      "limitations": "Код MIT; данные CC BY 4.0 согласно DATA-LICENSE.md; независимый тест отсутствует.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "transcribe",
+      "project": "narayananv10/historical-doc-extractor",
+      "url": "https://github.com/narayananv10/historical-doc-extractor",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "narayananv10/historical-doc-extractor",
+          "field": "description",
+          "excerpt": "TrOCR, коррекция Claude и классификатор остаточных ошибок.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "narayananv10/historical-doc-extractor",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "narayananv10/historical-doc-extractor",
+          "field": "editorial_summary",
+          "excerpt": "TrOCR, коррекция Claude и классификатор остаточных ошибок.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "TrOCR, коррекция Claude и классификатор остаточных ошибок.",
+      "use_case": "Очередь ручной проверки сомнительных строк.",
+      "license": "MIT",
+      "limitations": "Облачный API для полного конвейера; кириллица не проверена.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "transcribe",
+      "project": "ucl-arc/ner-ocr",
+      "url": "https://github.com/UCL-ARC/ner-ocr",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "ucl-arc/ner-ocr",
+          "field": "description",
+          "excerpt": "PaddleOCR, TrOCR и Qwen с настраиваемыми схемами сущностей.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "ucl-arc/ner-ocr",
+          "field": "components",
+          "excerpt": "OCR/HTR · Indexer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "ucl-arc/ner-ocr",
+          "field": "editorial_summary",
+          "excerpt": "PaddleOCR, TrOCR и Qwen с настраиваемыми схемами сущностей.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "PaddleOCR, TrOCR и Qwen с настраиваемыми схемами сущностей.",
+      "use_case": "Конфигурируемые схемы индексации UNO.",
+      "license": "MIT",
+      "limitations": "Русские рукописи и локальная производительность не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "resolve",
+      "project": "evz/ai-genealogy",
+      "url": "https://github.com/evz/ai-genealogy",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "evz/ai-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · Person Resolver · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Извлечение генеалогического графа из семейных книг и гибридный поиск.",
+      "use_case": "Архитектура локального генеалогического кабинета.",
+      "license": "MIT",
+      "limitations": "Ориентирован на голландские книги; часть разделов не реализована.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "На копии данных проверьте известный дубль и двух разных однофамильцев. Сравните источники и убедитесь, что ошибочное объединение можно отменить."
+    },
+    {
+      "task": "research",
+      "project": "evz/ai-genealogy",
+      "url": "https://github.com/evz/ai-genealogy",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "evz/ai-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · Person Resolver · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Извлечение генеалогического графа из семейных книг и гибридный поиск.",
+      "use_case": "Архитектура локального генеалогического кабинета.",
+      "license": "MIT",
+      "limitations": "Ориентирован на голландские книги; часть разделов не реализована.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "evz/ai-genealogy",
+      "url": "https://github.com/evz/ai-genealogy",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "evz/ai-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · Person Resolver · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "purpose": "Извлечение генеалогического графа из семейных книг и гибридный поиск.",
+      "use_case": "Архитектура локального генеалогического кабинета.",
+      "license": "MIT",
+      "limitations": "Ориентирован на голландские книги; часть разделов не реализована.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
     }
   ]
 }
