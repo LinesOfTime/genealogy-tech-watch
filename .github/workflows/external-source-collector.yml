@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - run: python -m unittest discover -s tests -p test_external_sources.py -v
       - run: python tools/collect_external_sources.py
       - uses: actions/upload-artifact@v4
         if: always()
