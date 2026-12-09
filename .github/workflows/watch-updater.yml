@@ -63,14 +63,15 @@ jobs:
             ${{ runner.temp }}/watch-preview.json
             ${{ runner.temp }}/watch-preview.diff
           retention-days: 7
-      - name: Request protected publish from main after successful preview
+      - name: Request protected staging from main after successful preview
         env:
           GITHUB_TOKEN: ${{ github.token }}
           PACKAGE_COMMIT: ${{ github.sha }}
+          REVIEWER: ${{ github.actor }}
         run: |
           APPROVAL_HASH=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["approval_hash"])' "$RUNNER_TEMP/watch-preview.json")
           gh workflow run watch-updater.yml --ref main \
-            -f package_commit="$PACKAGE_COMMIT" -f mode=publish -f approval_hash="$APPROVAL_HASH" -f reviewer="${{ github.actor }}"
+            -f package_commit="$PACKAGE_COMMIT" -f mode=publish -f approval_hash="$APPROVAL_HASH" -f reviewer="$REVIEWER"
 
   preview:
     if: github.ref == 'refs/heads/main' && inputs.mode == 'preview'
@@ -100,6 +101,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     environment: watch-publish
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
@@ -112,9 +115,9 @@ jobs:
         run: |
           python3 tools/watch_updater.py --package-commit "$PACKAGE_COMMIT" \
             --publish --expect "$APPROVAL_HASH" --actor "$REVIEWER"
-      - name: Publish checked data to main
+      - name: Stage checked data for pull request
         env:
-          PAGES_PUSH_TOKEN: ${{ secrets.WATCH_PUBLISH_TOKEN }}
+          PAGES_PUSH_TOKEN: ${{ github.token }}
           PACKAGE_COMMIT: ${{ inputs.package_commit }}
           APPROVAL_HASH: ${{ inputs.approval_hash }}
         run: |
@@ -124,7 +127,9 @@ jobs:
           git -c user.name="Watch Updater" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -m "Watch: apply approved package" \
             -m "Package: $PACKAGE_COMMIT" -m "Approval: $APPROVAL_HASH"
+          branch="watch-ready/${PACKAGE_COMMIT}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git -c credential.helper= \
             -c 'credential.helper=!f() { printf "username=x-access-token\npassword=%s\n" "$PAGES_PUSH_TOKEN"; }; f' \
-            push origin HEAD:refs/heads/main
+            push origin "HEAD:refs/heads/$branch"
           git rev-parse HEAD
+          echo "Validated branch: $branch" >> "$GITHUB_STEP_SUMMARY"
