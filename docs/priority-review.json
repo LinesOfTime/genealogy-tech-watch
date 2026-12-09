@@ -2,18 +2,18 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 243,
+    "total": 248,
     "priorities": {
       "P3": 5,
       "P2": 99,
-      "P1": 91,
+      "P1": 96,
       "Не оценён": 48
     },
     "states": {
       "reference_issue": 5,
       "missing": 33,
       "changed": 0,
-      "triaged": 25,
+      "triaged": 30,
       "proposed": 0,
       "approved": 0,
       "practical_approved": 180
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 68,
+    "missing_evaluations": 73,
     "independent_reports": 0
   },
   "states": {
@@ -24707,6 +24707,292 @@
             "urls": [
               "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/README.md",
               "https://raw.githubusercontent.com/b-straub/historic-htr-ocr/9d020cae16610a13622e8aa7be7e91afda2650ef/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-09",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "ryanwisth/genealogy-evidence-pipeline",
+      "url": "https://github.com/ryanwisth/genealogy-evidence-pipeline",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-09",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-09T19:03:38.469739+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/README.md",
+              "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-09",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "jakegold1647/aktreader-research",
+      "url": "https://github.com/jakegold1647/aktreader-research",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-09",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-09T19:03:38.469739+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/README.md",
+              "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/LICENSE",
+              "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/DATA-LICENSE.md"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-09",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "narayananv10/historical-doc-extractor",
+      "url": "https://github.com/narayananv10/historical-doc-extractor",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-09",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-09T19:03:38.469739+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/README.md",
+              "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-09",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "ucl-arc/ner-ocr",
+      "url": "https://github.com/UCL-ARC/ner-ocr",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-09",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-09T19:03:38.469739+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/README.md",
+              "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/LICENSE.md"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Архивный / исследовательский сервис"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-09",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "evz/ai-genealogy",
+      "url": "https://github.com/evz/ai-genealogy",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-09",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-09T19:03:38.469739+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/README.md",
+              "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/LICENSE"
             ]
           }
         ],

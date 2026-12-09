@@ -1,0 +1,6 @@
+{
+  "url": "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/DATA-LICENSE.md",
+  "checked_at": "2026-12-09T11:37:41.700Z",
+  "http_status": 200,
+  "content": "# Data license note\n\nThis note was previously appended to the MIT license text in `LICENSE`. It is not part of the MIT grant, which covers the code in this repository.\n\nThe `gold/`, `labels/`, and `resources/` directories contain transcriptions and\nderived structured records from 19th-century civil registers held by the Polish\nState Archives (Archiwum Państwowe w Warszawie, zespół 73/826/0, Serock), whose\nscans are in the public domain. Those transcriptions and derived records are\nreleased under Creative Commons Attribution 4.0 (CC BY 4.0).\n\nAll persons appearing in these records are deceased and the records are more\nthan a century old. No living person's data is included in this repository.\n\nScan images themselves are not redistributed here; the repository records their\nSHA-256 hashes and their public source locations so results can be reproduced.\n"
+}

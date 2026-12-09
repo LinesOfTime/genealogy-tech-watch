@@ -42656,5 +42656,628 @@
       "evidence_level": null,
       "assessment_sources": []
     }
+  },
+  {
+    "name": "ryanwisth/genealogy-evidence-pipeline",
+    "url": "https://github.com/ryanwisth/genealogy-evidence-pipeline",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+    "use_case": "Архитектура доказательного исследовательского кабинета.",
+    "limitations": "Ранняя демонстрация; реальные архивы не проверены.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-11-19",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:ryanwisth/genealogy-evidence-pipeline:d4c23909fd767f3645dee87c541655208d41e81a",
+        "date": "2026-11-19",
+        "change": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+        "significance_reason": "Архитектура доказательного исследовательского кабинета.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и лицензионные файлы закреплённой ревизии.",
+          "author_claims": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Ранняя демонстрация; реальные архивы не проверены."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:03:38.469739+00:00",
+        "reviewed_content_hash": "ee242defbdc97d10ba07c14e83ace9eba394c833ba2d461552a3c04b23f94993"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "provenance/evidence",
+      "GEDCOM/data model",
+      "API/MCP/agent layer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Проверка генеалогических гипотез агентами и журнал доказательств.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/LICENSE"
+        }
+      ],
+      "discovery_id": "github:ryanwisth/genealogy-evidence-pipeline:d4c23909fd767f3645dee87c541655208d41e81a",
+      "reviewed_content_hash": "ee242defbdc97d10ba07c14e83ace9eba394c833ba2d461552a3c04b23f94993",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Архивный / исследовательский сервис",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-09",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-09T19:03:38.469739+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/README.md",
+            "https://raw.githubusercontent.com/ryanwisth/genealogy-evidence-pipeline/d4c23909fd767f3645dee87c541655208d41e81a/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "jakegold1647/aktreader-research",
+    "url": "https://github.com/jakegold1647/aktreader-research",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Исследовательские инструменты оценки HTR исторических актов.",
+    "use_case": "Эталонные данные и оценка качества ЧТЕЦ.",
+    "limitations": "Код MIT; данные CC BY 4.0 согласно DATA-LICENSE.md; независимый тест отсутствует.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-09-06",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:jakegold1647/aktreader-research:a25621e46d8bd9216af4b6abc2057b85cbcec218",
+        "date": "2026-09-06",
+        "change": "Исследовательские инструменты оценки HTR исторических актов.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Исследовательские инструменты оценки HTR исторических актов.",
+        "significance_reason": "Эталонные данные и оценка качества ЧТЕЦ.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/LICENSE"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/DATA-LICENSE.md"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и лицензионные файлы закреплённой ревизии.",
+          "author_claims": "Исследовательские инструменты оценки HTR исторических актов.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Код MIT; данные CC BY 4.0 согласно DATA-LICENSE.md; независимый тест отсутствует."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/LICENSE",
+          "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/DATA-LICENSE.md"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:03:38.469739+00:00",
+        "reviewed_content_hash": "9cb64f1a33f064310b25a1745cb0e42bf2c9871d0cfa5f0c26af93bcc9cd39d0"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "OCR/HTR",
+      "Indexer",
+      "provenance/evidence"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Исследовательские инструменты оценки HTR исторических актов.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/LICENSE"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/DATA-LICENSE.md"
+        }
+      ],
+      "discovery_id": "github:jakegold1647/aktreader-research:a25621e46d8bd9216af4b6abc2057b85cbcec218",
+      "reviewed_content_hash": "9cb64f1a33f064310b25a1745cb0e42bf2c9871d0cfa5f0c26af93bcc9cd39d0",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Архивный / исследовательский сервис",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-09",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-09T19:03:38.469739+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/README.md",
+            "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/LICENSE",
+            "https://raw.githubusercontent.com/jakegold1647/aktreader-research/a25621e46d8bd9216af4b6abc2057b85cbcec218/DATA-LICENSE.md"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "narayananv10/historical-doc-extractor",
+    "url": "https://github.com/narayananv10/historical-doc-extractor",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "TrOCR, коррекция Claude и классификатор остаточных ошибок.",
+    "use_case": "Очередь ручной проверки сомнительных строк.",
+    "limitations": "Облачный API для полного конвейера; кириллица не проверена.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-05-05",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:narayananv10/historical-doc-extractor:72377fb287f3d45e22756e20f10609912ec65178",
+        "date": "2026-05-05",
+        "change": "TrOCR, коррекция Claude и классификатор остаточных ошибок.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "TrOCR, коррекция Claude и классификатор остаточных ошибок.",
+        "significance_reason": "Очередь ручной проверки сомнительных строк.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и лицензионные файлы закреплённой ревизии.",
+          "author_claims": "TrOCR, коррекция Claude и классификатор остаточных ошибок.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Облачный API для полного конвейера; кириллица не проверена."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:03:38.469739+00:00",
+        "reviewed_content_hash": "64db955c3d463918ed4f1317c67f2aa220f0a533a07bc0ff95ea17bd9992e4b8"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "OCR/HTR",
+      "Indexer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "TrOCR, коррекция Claude и классификатор остаточных ошибок.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/LICENSE"
+        }
+      ],
+      "discovery_id": "github:narayananv10/historical-doc-extractor:72377fb287f3d45e22756e20f10609912ec65178",
+      "reviewed_content_hash": "64db955c3d463918ed4f1317c67f2aa220f0a533a07bc0ff95ea17bd9992e4b8",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Архивный / исследовательский сервис",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-09",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-09T19:03:38.469739+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/README.md",
+            "https://raw.githubusercontent.com/narayananv10/historical-doc-extractor/72377fb287f3d45e22756e20f10609912ec65178/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "ucl-arc/ner-ocr",
+    "url": "https://github.com/UCL-ARC/ner-ocr",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "PaddleOCR, TrOCR и Qwen с настраиваемыми схемами сущностей.",
+    "use_case": "Конфигурируемые схемы индексации UNO.",
+    "limitations": "Русские рукописи и локальная производительность не проверены.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-01-20",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:UCL-ARC/ner-ocr:3351cb8afbf311f70966927a866e8c756f89aed5",
+        "date": "2026-01-20",
+        "change": "PaddleOCR, TrOCR и Qwen с настраиваемыми схемами сущностей.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "PaddleOCR, TrOCR и Qwen с настраиваемыми схемами сущностей.",
+        "significance_reason": "Конфигурируемые схемы индексации UNO.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/LICENSE.md"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и лицензионные файлы закреплённой ревизии.",
+          "author_claims": "PaddleOCR, TrOCR и Qwen с настраиваемыми схемами сущностей.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Русские рукописи и локальная производительность не проверены."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/LICENSE.md"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:03:38.469739+00:00",
+        "reviewed_content_hash": "6e9fff74a95243bac6cadd19332b495ad463220bc430219e58215aefcc195c96"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "OCR/HTR",
+      "Indexer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "PaddleOCR, TrOCR и Qwen с настраиваемыми схемами сущностей.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/LICENSE.md"
+        }
+      ],
+      "discovery_id": "github:UCL-ARC/ner-ocr:3351cb8afbf311f70966927a866e8c756f89aed5",
+      "reviewed_content_hash": "6e9fff74a95243bac6cadd19332b495ad463220bc430219e58215aefcc195c96",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Архивный / исследовательский сервис",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-09",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-09T19:03:38.469739+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/README.md",
+            "https://raw.githubusercontent.com/UCL-ARC/ner-ocr/3351cb8afbf311f70966927a866e8c756f89aed5/LICENSE.md"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "evz/ai-genealogy",
+    "url": "https://github.com/evz/ai-genealogy",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Извлечение генеалогического графа из семейных книг и гибридный поиск.",
+    "use_case": "Архитектура локального генеалогического кабинета.",
+    "limitations": "Ориентирован на голландские книги; часть разделов не реализована.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-07-05",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:evz/ai-genealogy:7b7dd3fe2f49729f43b19ff41492e653604e5ef8",
+        "date": "2026-07-05",
+        "change": "Извлечение генеалогического графа из семейных книг и гибридный поиск.",
+        "previous_state": "Отдельная карточка не обнаружена в каталоге при проверке.",
+        "new_state": "Извлечение генеалогического графа из семейных книг и гибридный поиск.",
+        "significance_reason": "Архитектура локального генеалогического кабинета.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/README.md"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/README.md",
+        "claims_vs_verified": {
+          "verified": "Прочитаны README и лицензионные файлы закреплённой ревизии.",
+          "author_claims": "Извлечение генеалогического графа из семейных книг и гибридный поиск.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Ориентирован на голландские книги; часть разделов не реализована."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-09T19:03:38.469739+00:00",
+        "reviewed_content_hash": "43831f29f846c1dd23c93bd74ae116c26fbf0e5944035513b994fb1ca774cee5"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Research Workspace",
+      "Person Resolver",
+      "GEDCOM/data model"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Извлечение генеалогического графа из семейных книг и гибридный поиск.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/README.md"
+        },
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/LICENSE"
+        }
+      ],
+      "discovery_id": "github:evz/ai-genealogy:7b7dd3fe2f49729f43b19ff41492e653604e5ef8",
+      "reviewed_content_hash": "43831f29f846c1dd23c93bd74ae116c26fbf0e5944035513b994fb1ca774cee5",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Архивный / исследовательский сервис",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-09",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-09T19:03:38.469739+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/README.md",
+            "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   }
 ]
