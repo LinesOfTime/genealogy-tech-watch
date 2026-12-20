@@ -234,6 +234,60 @@
         "research_link": "project.html?repo=qurator-spk%2Feynollah",
         "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
         "new_state": "Инструмент анализа макета исторических документов с выходом PAGE XML."
+      },
+      {
+        "repo": "cacack/gedcom-go",
+        "priority": "P2",
+        "change": "gedcom-go 3.27.0: сохранение расширений рядом с источниками",
+        "link": "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
+        "components": "GEDCOM/data model",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-06",
+        "significance_reason": "Подготовить обезличенный тест round-trip GEDCOM с расширениями цитаты и фиксировать потери.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:09:27.034684+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:4bc4ba2e9431ff3073bb46",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/cacack/gedcom-go/214f53141b8d81ce8f00270cc800b7eeb9cebd96/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=cacack%2Fgedcom-go",
+        "previous_state": "Каталог описывает библиотеку без изменений 3.27.0.",
+        "new_state": "Декодер сохраняет расширенные подтеги под EVEN, TEXT и ADDR в цитате и в других поддержанных подструктурах."
+      },
+      {
+        "repo": "mittagessen/kraken",
+        "priority": "P2",
+        "change": "Kraken 7.3: расширено подключение плагинов",
+        "link": "https://github.com/mittagessen/kraken/releases/tag/7.3",
+        "components": "OCR/HTR",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-04",
+        "significance_reason": "Сверить воспроизводимость настроек инференса и обучения на открытых страницах отдельно от измерения точности.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:09:27.034684+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:38c4dcf165085194e4a072",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://github.com/mittagessen/kraken/releases/tag/7.3"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/mittagessen/kraken/fafc2c5a9af7dc5b3911fc2af62df475cc29969a/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=mittagessen%2Fkraken",
+        "previous_state": "Каталог описывает Kraken без изменений релиза 7.3.",
+        "new_state": "Стандартные команды CLI принимают дополнительные настройки плагинов; интерфейсы обучения получили метаданные для расширения."
       }
     ]
   },

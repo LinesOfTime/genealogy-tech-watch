@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "75c23a97bdd47f2fceb296743dc7829d29d28f3f802b30ce43acd9bfe25edaba",
+  "source_hash": "615accacc5f384e8a9a5b2aef622e3df07a734c418f96aa91e44a6c1d076eda3",
   "tasks": [
     {
       "id": "transcribe",
@@ -3093,7 +3093,24 @@
           "basis": "Редакционное описание/сценарий"
         }
       ],
-      "practical_priority": null,
+      "practical_priority": {
+        "priority": "P2",
+        "previous_priority": "P2",
+        "project": "cacack/gedcom-go",
+        "reviewed_on": "2026-12-20",
+        "rationale": "Улучшение сохранности конкретных полей не доказывает полноту двустороннего обмена с другими программами.",
+        "pilot": "Подготовить обезличенный тест round-trip GEDCOM с расширениями цитаты и фиксировать потери.",
+        "review_status": "approved",
+        "approved_at": "2026-12-20T17:09:27.034684+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "source_urls": [
+          "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
+          "https://raw.githubusercontent.com/cacack/gedcom-go/214f53141b8d81ce8f00270cc800b7eeb9cebd96/LICENSE"
+        ],
+        "independent_test": false,
+        "evidence_level": "E1",
+        "origin_discovery_id": "gtw-audit:2026-12-20:4bc4ba2e9431ff3073bb46"
+      },
       "role": {
         "id": "tool",
         "label": "Инструменты и библиотеки",
@@ -12830,14 +12847,14 @@
       ],
       "practical_priority": {
         "project": "mittagessen/kraken",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-20",
         "method_version": "2026-11-04",
         "role": "Программная библиотека / исследовательский алгоритм",
         "task": "Исторические сканы → сегментация и OCR/HTR",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "Исторические сканы → сегментация и OCR/HTR",
-        "rationale": "Нужны модель, среда и контроль письменности; поддержка нелатинских текстов не гарантирует русскую скоропись. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
-        "pilot": "На размеченной странице сверить порядок строк, CER и ошибки имён с текущим OCR.",
+        "rationale": "Интеграционный релиз не подтверждает улучшение точности на русских метрических книгах.",
+        "pilot": "Сверить воспроизводимость настроек инференса и обучения на открытых страницах отдельно от измерения точности.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -12851,8 +12868,8 @@
         "priority": "P2",
         "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-20T17:09:27.034684+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {

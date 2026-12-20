@@ -5616,6 +5616,41 @@
         "reviewer": "GitHub @LinesOfTime",
         "reviewed_at": "2026-11-13T17:16:25.797732+00:00",
         "reviewed_content_hash": "0f82d98950074c32dd79091611cc5b65ff0881939ef2e73c0af4a5c81d4886a6"
+      },
+      {
+        "discovery_id": "gtw-audit:2026-12-20:4bc4ba2e9431ff3073bb46",
+        "date": "2026-12-06",
+        "change": "gedcom-go 3.27.0: сохранение расширений рядом с источниками",
+        "previous_state": "Каталог описывает библиотеку без изменений 3.27.0.",
+        "new_state": "Декодер сохраняет расширенные подтеги под EVEN, TEXT и ADDR в цитате и в других поддержанных подструктурах.",
+        "significance_reason": "Подготовить обезличенный тест round-trip GEDCOM с расширениями цитаты и фиксировать потери.",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/cacack/gedcom-go/214f53141b8d81ce8f00270cc800b7eeb9cebd96/LICENSE"
+          }
+        ],
+        "url": "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
+        "claims_vs_verified": {
+          "verified": "Сверены конкретные README, LICENSE или релизная заметка и совпадение с существующим ключом.",
+          "author_claims": "Функции перечислены авторами в первоисточнике, эффекты на сторонних данных не подтверждены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились; сценарии пилотов предложены отдельно."
+        },
+        "risks": [
+          "Лицензия приведена из карточки без повышения уровня подтверждения. Сопоставить новый тег с history."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/cacack/gedcom-go/214f53141b8d81ce8f00270cc800b7eeb9cebd96/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:09:27.034684+00:00",
+        "reviewed_content_hash": "843af5d17e75925d16350cc29a347fd0066e7dd8a6bdd7246d16110423c3eb76"
       }
     ],
     "origin": "GitHub Watch",
@@ -5666,12 +5701,20 @@
     "assessment_currency": {
       "status": "insufficient",
       "label": "Недостаточно данных",
-      "reason": "Утверждённая практическая оценка отсутствует.",
-      "assessment_approved_at": null,
-      "assessment_reviewed_on": null,
-      "last_substantive_source_check": "2026-11-13",
+      "reason": "Текущие условия пилота и основания оценки полностью не сверены.",
+      "assessment_approved_at": "2026-12-20T17:09:27.034684+00:00",
+      "assessment_reviewed_on": "2026-12-20",
+      "last_substantive_source_check": "2026-12-20",
       "reviewed_at": null,
       "sources": [
+        {
+          "checked_at": "2026-12-20",
+          "kind": "assessment_basis",
+          "urls": [
+            "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
+            "https://raw.githubusercontent.com/cacack/gedcom-go/214f53141b8d81ce8f00270cc800b7eeb9cebd96/LICENSE"
+          ]
+        },
         {
           "checked_at": "2026-11-13T17:16:25.797732+00:00",
           "kind": "watch_source_review",
@@ -5679,12 +5722,63 @@
             "https://raw.githubusercontent.com/cacack/gedcom-go/5794f4b2db74d40b79be59e4e1fa9b1071933376/README.md",
             "https://raw.githubusercontent.com/cacack/gedcom-go/5794f4b2db74d40b79be59e4e1fa9b1071933376/LICENSE"
           ]
+        },
+        {
+          "checked_at": "2026-12-20T17:09:27.034684+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
+            "https://raw.githubusercontent.com/cacack/gedcom-go/214f53141b8d81ce8f00270cc800b7eeb9cebd96/LICENSE"
+          ]
         }
       ],
       "pending_proposal": null,
-      "evidence_level": null,
-      "assessment_sources": []
-    }
+      "evidence_level": "E1",
+      "assessment_sources": [
+        "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
+        "https://raw.githubusercontent.com/cacack/gedcom-go/214f53141b8d81ce8f00270cc800b7eeb9cebd96/LICENSE"
+      ]
+    },
+    "practical_priority_history": [
+      {
+        "previous": "P2",
+        "proposed": "P2",
+        "reason": "Улучшение сохранности конкретных полей не доказывает полноту двустороннего обмена с другими программами.",
+        "next_action": "Подготовить обезличенный тест round-trip GEDCOM с расширениями цитаты и фиксировать потери.",
+        "discovery_id": "gtw-audit:2026-12-20:4bc4ba2e9431ff3073bb46",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/cacack/gedcom-go/214f53141b8d81ce8f00270cc800b7eeb9cebd96/LICENSE"
+          }
+        ],
+        "reviewed_at": "2026-12-20T17:09:27.034684+00:00"
+      }
+    ],
+    "practical_priority": {
+      "priority": "P2",
+      "previous_priority": "P2",
+      "project": "cacack/gedcom-go",
+      "reviewed_on": "2026-12-20",
+      "rationale": "Улучшение сохранности конкретных полей не доказывает полноту двустороннего обмена с другими программами.",
+      "pilot": "Подготовить обезличенный тест round-trip GEDCOM с расширениями цитаты и фиксировать потери.",
+      "review_status": "approved",
+      "approved_at": "2026-12-20T17:09:27.034684+00:00",
+      "approved_by": "GitHub @LinesOfTime",
+      "source_urls": [
+        "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
+        "https://raw.githubusercontent.com/cacack/gedcom-go/214f53141b8d81ce8f00270cc800b7eeb9cebd96/LICENSE"
+      ],
+      "independent_test": false,
+      "evidence_level": "E1",
+      "origin_discovery_id": "gtw-audit:2026-12-20:4bc4ba2e9431ff3073bb46"
+    },
+    "practical_priority_reason": "Улучшение сохранности конкретных полей не доказывает полноту двустороннего обмена с другими программами.",
+    "practical_priority_next_action": "Подготовить обезличенный тест round-trip GEDCOM с расширениями цитаты и фиксировать потери."
   },
   {
     "name": "cacack/my-family",
@@ -25035,7 +25129,43 @@
     "test_status": "Не тестировалось",
     "source": "",
     "status": "Исходное исследование, 8–10 октября",
-    "history": [],
+    "history": [
+      {
+        "discovery_id": "gtw-audit:2026-12-20:38c4dcf165085194e4a072",
+        "date": "2026-12-04",
+        "change": "Kraken 7.3: расширено подключение плагинов",
+        "previous_state": "Каталог описывает Kraken без изменений релиза 7.3.",
+        "new_state": "Стандартные команды CLI принимают дополнительные настройки плагинов; интерфейсы обучения получили метаданные для расширения.",
+        "significance_reason": "Сверить воспроизводимость настроек инференса и обучения на открытых страницах отдельно от измерения точности.",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://github.com/mittagessen/kraken/releases/tag/7.3"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/mittagessen/kraken/fafc2c5a9af7dc5b3911fc2af62df475cc29969a/LICENSE"
+          }
+        ],
+        "url": "https://github.com/mittagessen/kraken/releases/tag/7.3",
+        "claims_vs_verified": {
+          "verified": "Сверены конкретные README, LICENSE или релизная заметка и совпадение с существующим ключом.",
+          "author_claims": "Функции перечислены авторами в первоисточнике, эффекты на сторонних данных не подтверждены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились; сценарии пилотов предложены отдельно."
+        },
+        "risks": [
+          "Лицензия приведена из карточки без повышения уровня подтверждения. Сопоставить новый тег с history."
+        ],
+        "license": "Apache-2.0",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/mittagessen/kraken/fafc2c5a9af7dc5b3911fc2af62df475cc29969a/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:09:27.034684+00:00",
+        "reviewed_content_hash": "d78d0235ff4cc7a99c32281bd340cdb13d11f45beaa6d913957614a3e4074efe"
+      }
+    ],
     "origin": "Реестр 8–10 октября 2026",
     "priority_original": "B",
     "priority_basis": "Редакционная значимость для дальнейшего исследования (не оценка зрелости или качества)",
@@ -25110,14 +25240,14 @@
     },
     "practical_priority": {
       "project": "mittagessen/kraken",
-      "reviewed_on": "2026-11-04",
+      "reviewed_on": "2026-12-20",
       "method_version": "2026-11-04",
       "role": "Программная библиотека / исследовательский алгоритм",
       "task": "Исторические сканы → сегментация и OCR/HTR",
       "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
       "input_output": "Исторические сканы → сегментация и OCR/HTR",
-      "rationale": "Нужны модель, среда и контроль письменности; поддержка нелатинских текстов не гарантирует русскую скоропись. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
-      "pilot": "На размеченной странице сверить порядок строк, CER и ошибки имён с текущим OCR.",
+      "rationale": "Интеграционный релиз не подтверждает улучшение точности на русских метрических книгах.",
+      "pilot": "Сверить воспроизводимость настроек инференса и обучения на открытых страницах отдельно от измерения точности.",
       "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
       "evidence_level": "E1",
       "independent_test": false,
@@ -25131,8 +25261,8 @@
       "priority": "P2",
       "previous_priority": "P2",
       "review_status": "approved",
-      "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-      "approved_at": "2026-11-04T18:26:40.963239+00:00",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-20T17:09:27.034684+00:00",
       "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
     },
     "classification": {
@@ -25180,18 +25310,26 @@
     "assessment_currency": {
       "status": "insufficient",
       "label": "Недостаточно данных",
-      "reason": "Содержательная проверка относится к уже зафиксированному коммиту оценки. Изменение после неё не установлено; полная актуальность условий пилота требует отдельной сверки.",
-      "assessment_approved_at": "2026-11-04T18:26:40.963239+00:00",
-      "assessment_reviewed_on": "2026-11-04",
-      "last_substantive_source_check": "2026-11-09",
+      "reason": "После редакционной проверки изменилось основание оценки; нужна новая сверка.",
+      "assessment_approved_at": "2026-12-20T17:09:27.034684+00:00",
+      "assessment_reviewed_on": "2026-12-20",
+      "last_substantive_source_check": "2026-12-20",
       "reviewed_at": "2026-11-09",
       "sources": [
         {
-          "checked_at": "2026-11-04",
+          "checked_at": "2026-12-20",
           "kind": "assessment_basis",
           "urls": [
             "https://api.github.com/repos/mittagessen/kraken/contents/README.rst?ref=7186ce2a7142b0433e0938a139e6e687a9bb0188",
             "https://api.github.com/repos/mittagessen/kraken/contents/LICENSE?ref=7186ce2a7142b0433e0938a139e6e687a9bb0188"
+          ]
+        },
+        {
+          "checked_at": "2026-12-20T17:09:27.034684+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://github.com/mittagessen/kraken/releases/tag/7.3",
+            "https://raw.githubusercontent.com/mittagessen/kraken/fafc2c5a9af7dc5b3911fc2af62df475cc29969a/LICENSE"
           ]
         },
         {
@@ -25219,7 +25357,29 @@
         "https://api.github.com/repos/mittagessen/kraken/contents/README.rst?ref=7186ce2a7142b0433e0938a139e6e687a9bb0188",
         "https://api.github.com/repos/mittagessen/kraken/contents/LICENSE?ref=7186ce2a7142b0433e0938a139e6e687a9bb0188"
       ]
-    }
+    },
+    "practical_priority_history": [
+      {
+        "previous": "P2",
+        "proposed": "P2",
+        "reason": "Интеграционный релиз не подтверждает улучшение точности на русских метрических книгах.",
+        "next_action": "Сверить воспроизводимость настроек инференса и обучения на открытых страницах отдельно от измерения точности.",
+        "discovery_id": "gtw-audit:2026-12-20:38c4dcf165085194e4a072",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://github.com/mittagessen/kraken/releases/tag/7.3"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/mittagessen/kraken/fafc2c5a9af7dc5b3911fc2af62df475cc29969a/LICENSE"
+          }
+        ],
+        "reviewed_at": "2026-12-20T17:09:27.034684+00:00"
+      }
+    ],
+    "practical_priority_reason": "Интеграционный релиз не подтверждает улучшение точности на русских метрических книгах.",
+    "practical_priority_next_action": "Сверить воспроизводимость настроек инференса и обучения на открытых страницах отдельно от измерения точности."
   },
   {
     "name": "moj-analytical-services/splink",
