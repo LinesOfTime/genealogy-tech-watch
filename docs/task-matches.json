@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "dbf409bea04ab3d561e1b7a0c23ae3ac34ca9c92947229e9cd393c7e9fd909fc",
+  "source_hash": "75c23a97bdd47f2fceb296743dc7829d29d28f3f802b30ce43acd9bfe25edaba",
   "tasks": [
     {
       "id": "transcribe",
@@ -4174,14 +4174,14 @@
       ],
       "practical_priority": {
         "project": "digirati-co-uk/madoc-platform",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-20",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "IIIF-коллекция → совместная разметка",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "IIIF-коллекция → совместная разметка",
-        "rationale": "Для Madoc 2.x нужны Docker и конфигурация из отдельного репозитория. Совместимость лицензии кода с правами на данные, модели и зависимости отдельно не подтверждена.",
-        "pilot": "Поднять тестовую коллекцию, проверить одну правку и возврат к исходному изображению.",
+        "rationale": "Полезно для постраничной корректуры, но сначала нужен небольшой тест обратимого экспорта.",
+        "pilot": "Проверить на одном открытом IIIF-развороте, совпадают ли области аннотаций после экспорта и повторного импорта.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -4195,8 +4195,8 @@
         "priority": "P2",
         "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-20T16:56:27.652241+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -5832,14 +5832,14 @@
       ],
       "practical_priority": {
         "project": "gedaudit",
-        "reviewed_on": "2026-12-04",
+        "reviewed_on": "2026-12-20",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "Копия GEDCOM → список противоречий gedaudit",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "Копия GEDCOM → список противоречий gedaudit",
-        "rationale": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
-        "pilot": "На искусственном файле с тремя ошибками проверить срабатывания и ложные тревоги.",
+        "rationale": "Новый набор правил полезен, но не доказывает пригодность для всех видов русских источников и не заменяет проверку схемы.",
+        "pilot": "Сравнить число ложных предупреждений на небольшом обезличенном наборе МК и применить GED-inline отдельно для проверки формата.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -5854,7 +5854,7 @@
         "previous_priority": "P1",
         "review_status": "approved",
         "approved_by": "GitHub @LinesOfTime",
-        "approved_at": "2026-12-04T13:47:12.548292+00:00",
+        "approved_at": "2026-12-20T16:56:27.652241+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -5894,14 +5894,14 @@
       ],
       "practical_priority": {
         "project": "gedaudit",
-        "reviewed_on": "2026-12-04",
+        "reviewed_on": "2026-12-20",
         "method_version": "2026-11-04",
         "role": "Прикладной инструмент, приложение или конвейер",
         "task": "Копия GEDCOM → список противоречий gedaudit",
         "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
         "input_output": "Копия GEDCOM → список противоречий gedaudit",
-        "rationale": "Сохранить утверждённый практический приоритет; документация уточнена, независимый пилот не проведён.",
-        "pilot": "На искусственном файле с тремя ошибками проверить срабатывания и ложные тревоги.",
+        "rationale": "Новый набор правил полезен, но не доказывает пригодность для всех видов русских источников и не заменяет проверку схемы.",
+        "pilot": "Сравнить число ложных предупреждений на небольшом обезличенном наборе МК и применить GED-inline отдельно для проверки формата.",
         "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -5916,7 +5916,7 @@
         "previous_priority": "P1",
         "review_status": "approved",
         "approved_by": "GitHub @LinesOfTime",
-        "approved_at": "2026-12-04T13:47:12.548292+00:00",
+        "approved_at": "2026-12-20T16:56:27.652241+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -16095,14 +16095,14 @@
       ],
       "practical_priority": {
         "project": "scormave/gramps-web-mcp",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-20",
         "method_version": "2026-11-04",
         "role": "MCP-адаптер",
         "task": "Читать дерево и проверять дубли с ИИ",
         "scope": "Экземпляр Gramps Web; национальной привязки нет",
         "input_output": "Запрос к тестовому дереву → найденные записи/кандидаты дублей",
-        "rationale": "Нужны сервер и MCP-клиент; автор предупреждает о потере данных в версиях до 2.3.1. Подтверждение зависит от клиента.",
-        "pilot": "Начать read-only с известной пары дублей; сравнить с ручным поиском, изменения пробовать только на копии.",
+        "rationale": "Пригодность для локального пилота зависит от совместимости API/MCP, прав и режима записи; прежний приоритет сохранён.",
+        "pilot": "Проверить синтетическую запись о крещении с отдельными источниками для ребёнка и восприемника, включая сохранение после повторного чтения.",
         "recheck_trigger": "После проверки установленной версии, прав, подтверждения и отката.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -16113,10 +16113,10 @@
           "https://api.github.com/repos/scormave/gramps-web-mcp/contents/LICENSE?ref=ff2c5db571b903ee922b1dfecd898e51ed947f2b"
         ],
         "priority": "P2",
-        "previous_priority": "P1",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-20T16:56:27.652241+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -22194,6 +22194,100 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Проверьте историческое название, нужный год и административную принадлежность по источнику. Совпадение современного названия не подтверждает место события."
+    },
+    {
+      "task": "gedcom",
+      "project": "nigel-parker/gedinline",
+      "url": "https://github.com/nigel-parker/gedinline",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "nigel-parker/gedinline",
+          "field": "description",
+          "excerpt": "Парсер и валидатор GEDCOM 5.5, 5.5.1 и 7.0.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "nigel-parker/gedinline",
+          "field": "components",
+          "excerpt": "GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "nigel-parker/gedinline",
+          "field": "editorial_summary",
+          "excerpt": "Парсер и валидатор GEDCOM 5.5, 5.5.1 и 7.0.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека / инструмент GEDCOM"
+        }
+      },
+      "purpose": "Парсер и валидатор GEDCOM 5.5, 5.5.1 и 7.0.",
+      "use_case": "Проверять соответствие формату отдельно от логики родословной; сравнить отчёт с gedaudit.",
+      "license": "MIT",
+      "limitations": "По документации разработчика; не доказана полнота ошибок на выгрузках конкретных программ.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "transcribe",
+      "project": "qurator-spk/eynollah",
+      "url": "https://github.com/qurator-spk/eynollah",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "qurator-spk/eynollah",
+          "field": "use_case",
+          "excerpt": "Сопоставить строки, области и порядок чтения на открытых разворотах перед OCR/HTR в UNO.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "qurator-spk/eynollah",
+          "field": "components",
+          "excerpt": "OCR/HTR",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "qurator-spk/eynollah",
+          "field": "editorial_use_case",
+          "excerpt": "Сопоставить строки, области и порядок чтения на открытых разворотах перед OCR/HTR в UNO.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент сегментации страниц"
+        }
+      },
+      "purpose": "Инструмент анализа макета исторических документов с выходом PAGE XML.",
+      "use_case": "Сопоставить строки, области и порядок чтения на открытых разворотах перед OCR/HTR в UNO.",
+      "license": "Apache-2.0",
+      "limitations": "Лицензия корневого кода не заменяет условия моделей/весов. Переносимость на русские МК не испытана.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
     }
   ]
 }

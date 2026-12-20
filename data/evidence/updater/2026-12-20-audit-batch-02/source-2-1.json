@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/thobgg/gedaudit/releases/tag/v0.8",
+  "checked_at": "2026-12-20T16:52:33.181884+00:00",
+  "http_status": 200,
+  "content": "Three new checks: a parent who is godparent of their own child, a marriage witness younger than 16 (age adjustable), and two",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "da947bb178cc3070594783e58b4f574633e3a079c2af734d7ef7725435bc03ae",
+  "final_url": "https://github.com/thobgg/gedaudit/releases/tag/v0.8"
+}
