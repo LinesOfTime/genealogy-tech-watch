@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/mittagessen/kraken/releases/tag/7.3",
+  "checked_at": "2026-12-20T17:08:33.669303+00:00",
+  "http_status": 200,
+  "content": "kraken 7.3 This release primarily adds better integration of plugins both with inference by allowing custom configuration options to be exposed through",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "c06480e7a6e1c4d045744d8783efc04785607b83ff4c4e7b07a10c87e0bd2283",
+  "final_url": "https://github.com/mittagessen/kraken/releases/tag/7.3"
+}

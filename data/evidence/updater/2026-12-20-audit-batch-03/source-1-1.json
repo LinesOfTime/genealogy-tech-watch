@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
+  "checked_at": "2026-12-20T17:08:33.666965+00:00",
+  "http_status": 200,
+  "content": "keep extension subtags under a citation's EVEN, TEXT and ADDR",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "38bf78e74c6e296bd5bcaf715c11712f591ba1376646b0afcdb7d580109df9ab",
+  "final_url": "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0"
+}

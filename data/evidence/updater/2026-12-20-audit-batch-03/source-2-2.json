@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/mittagessen/kraken/fafc2c5a9af7dc5b3911fc2af62df475cc29969a/LICENSE",
+  "checked_at": "2026-12-20T17:08:33.669767+00:00",
+  "http_status": 200,
+  "content": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae",
+  "final_url": "https://raw.githubusercontent.com/mittagessen/kraken/fafc2c5a9af7dc5b3911fc2af62df475cc29969a/LICENSE"
+}
