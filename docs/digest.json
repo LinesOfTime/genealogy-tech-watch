@@ -107,6 +107,133 @@
         "research_link": "project.html?repo=harvardmapcollection%2Fgeocards-placeholder",
         "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
         "new_state": "Обнаружен и изучен публичный первоисточник."
+      },
+      {
+        "repo": "scormave/gramps-web-mcp",
+        "priority": "P1",
+        "change": "Отдельные цитаты и заметки на связи участника с событием",
+        "link": "https://github.com/Scormave/gramps-web-mcp/releases/tag/v2.12.0",
+        "components": "provenance/evidence",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-05",
+        "significance_reason": "Проверить синтетическую запись о крещении с отдельными источниками для ребёнка и восприемника, включая сохранение после повторного чтения.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:56:27.652241+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:6fcccdd65350671de5b8c0",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://github.com/Scormave/gramps-web-mcp/releases/tag/v2.12.0"
+          },
+          {
+            "type": "release",
+            "url": "https://github.com/Scormave/gramps-web-mcp/releases/tag/v2.12.1"
+          }
+        ],
+        "research_link": "project.html?repo=scormave%2Fgramps-web-mcp",
+        "previous_state": "До 2.12.0 отдельные цитаты и заметки на связи участника с событием в этом MCP не были заявлены.",
+        "new_state": "Версия 2.12.0 добавила цитаты и заметки на связях человека или семьи с событием. В 2.12.1 исправлено обновление объектов за прокси с Gramps Web API 3.26."
+      },
+      {
+        "repo": "gedaudit",
+        "priority": "P1",
+        "change": "Новые предметные проверки ошибок и противоречий в GEDCOM",
+        "link": "https://github.com/thobgg/gedaudit/releases/tag/v0.8",
+        "components": "GEDCOM/data model",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-17",
+        "significance_reason": "Сравнить число ложных предупреждений на небольшом обезличенном наборе МК и применить GED-inline отдельно для проверки формата.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:56:27.652241+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:713d935a85e3410f08f188",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://github.com/thobgg/gedaudit/releases/tag/v0.8"
+          }
+        ],
+        "research_link": "project.html?repo=gedaudit",
+        "previous_state": "В каталоге описан аудит GEDCOM без дельты 0.8.",
+        "new_state": "В 0.8 добавлены предупреждения о младшем возрасте брачного свидетеля, участии родителя как восприемника своего ребёнка и повторяющихся жизненных событиях."
+      },
+      {
+        "repo": "digirati-co-uk/madoc-platform",
+        "priority": "P2",
+        "change": "Madoc 2.5 расширяет экспорт вкладов и аннотаций по IIIF",
+        "link": "https://github.com/digirati-co-uk/madoc-platform/releases/tag/v2.5.0",
+        "components": "Indexer",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-08",
+        "significance_reason": "Проверить на одном открытом IIIF-развороте, совпадают ли области аннотаций после экспорта и повторного импорта.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:56:27.652241+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:0b165550651bf60a712f0c",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://github.com/digirati-co-uk/madoc-platform/releases/tag/v2.5.0"
+          }
+        ],
+        "research_link": "project.html?repo=digirati-co-uk%2Fmadoc-platform",
+        "previous_state": "В каталоге есть платформа аннотирования, без дельты версии 2.5.",
+        "new_state": "Релиз добавил предпросмотр экспорта, больше свойств манифеста/кадра и работу со встроенными и удалёнными страницами аннотаций."
+      },
+      {
+        "repo": "nigel-parker/gedinline",
+        "priority": "P2",
+        "change": "Парсер и валидатор GEDCOM 5.5, 5.5.1 и 7.0.",
+        "link": "https://raw.githubusercontent.com/nigel-parker/gedinline/9d426d48beb4cf2ae87f7ec68620b87ee52859cf/README.md",
+        "components": "GEDCOM/data model",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-20",
+        "significance_reason": "Проверять соответствие формату отдельно от логики родословной; сравнить отчёт с gedaudit.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:56:27.652241+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:48bcaefa28d2f4e3a8f544",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/nigel-parker/gedinline/9d426d48beb4cf2ae87f7ec68620b87ee52859cf/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/nigel-parker/gedinline/9d426d48beb4cf2ae87f7ec68620b87ee52859cf/LICENSE.txt"
+          }
+        ],
+        "research_link": "project.html?repo=nigel-parker%2Fgedinline",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Парсер и валидатор GEDCOM 5.5, 5.5.1 и 7.0."
+      },
+      {
+        "repo": "qurator-spk/eynollah",
+        "priority": "P1",
+        "change": "Инструмент анализа макета исторических документов с выходом PAGE XML.",
+        "link": "https://raw.githubusercontent.com/qurator-spk/eynollah/541c7486a314b0a0ad973f66072abb812cf3b291/README.md",
+        "components": "OCR/HTR",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-20",
+        "significance_reason": "Сопоставить строки, области и порядок чтения на открытых разворотах перед OCR/HTR в UNO.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:56:27.652241+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:a4637e38ca514b14cac117",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/qurator-spk/eynollah/541c7486a314b0a0ad973f66072abb812cf3b291/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/qurator-spk/eynollah/541c7486a314b0a0ad973f66072abb812cf3b291/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=qurator-spk%2Feynollah",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Инструмент анализа макета исторических документов с выходом PAGE XML."
       }
     ]
   },

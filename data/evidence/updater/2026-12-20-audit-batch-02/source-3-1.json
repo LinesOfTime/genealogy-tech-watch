@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/digirati-co-uk/madoc-platform/releases/tag/v2.5.0",
+  "checked_at": "2026-12-20T16:52:33.182548+00:00",
+  "http_status": 200,
+  "content": "Added Added a Standard export preview index with manifest links, approved contribution counts and short samples.",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "a830966207ace759f955ed5cac977629a53e4be1c6e3ed436f5696c8967c8411",
+  "final_url": "https://github.com/digirati-co-uk/madoc-platform/releases/tag/v2.5.0"
+}

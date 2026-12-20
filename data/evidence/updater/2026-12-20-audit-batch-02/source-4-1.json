@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/nigel-parker/gedinline/9d426d48beb4cf2ae87f7ec68620b87ee52859cf/README.md",
+  "checked_at": "2026-12-20T16:52:33.183144+00:00",
+  "http_status": 200,
+  "content": "where `my-family-tree.ged` is the GEDCOM file you want to validate. To save the result, redirect the output to a",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "941a778b5b8dcbe29511d11601d988205b28185e74dc41b2570ed5b78ff33e30",
+  "final_url": "https://raw.githubusercontent.com/nigel-parker/gedinline/9d426d48beb4cf2ae87f7ec68620b87ee52859cf/README.md"
+}

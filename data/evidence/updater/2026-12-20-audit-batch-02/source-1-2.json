@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/Scormave/gramps-web-mcp/releases/tag/v2.12.1",
+  "checked_at": "2026-12-20T16:52:33.180859+00:00",
+  "http_status": 200,
+  "content": "Gramps Web MCP 2.12.1 A bug-fix release. On Gramps Web API 3.26, people and families can be updated again when a proxy",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "d62ecdc39f720383c83072147af01e23ecdcf9befc35418387f52aed8f43210a",
+  "final_url": "https://github.com/Scormave/gramps-web-mcp/releases/tag/v2.12.1"
+}

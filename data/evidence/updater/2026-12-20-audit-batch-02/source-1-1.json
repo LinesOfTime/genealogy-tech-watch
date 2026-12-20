@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/Scormave/gramps-web-mcp/releases/tag/v2.12.0",
+  "checked_at": "2026-12-20T16:52:33.179530+00:00",
+  "http_status": 200,
+  "content": "Gramps Web MCP 2.12.0 A feature and bug-fix release. A person's or family's link to an event now carries citations and notes",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "c600dc9ec86c46c2d94f22c949db1b9c2abb982161b8f423faf71d61ac497523",
+  "final_url": "https://github.com/Scormave/gramps-web-mcp/releases/tag/v2.12.0"
+}
