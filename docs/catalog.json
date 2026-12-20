@@ -38883,6 +38883,35 @@
         "reviewer": "GitHub @LinesOfTime",
         "reviewed_at": "2026-12-01T09:50:10.321334+00:00",
         "reviewed_content_hash": "e33c7aafea3a13cebbc49544803d958ab6234e43ea58b5acaba01b1b88b4356d"
+      },
+      {
+        "discovery_id": "gtw-audit:2026-12-20:janka-official-site",
+        "date": "2026-12-20",
+        "change": "У «Янки» подтверждён действующий официальный веб-адрес jankaby.com. Старый репозиторий вернул HTTP 404; исследования и идентификатор карточки сохраняются.",
+        "previous_state": "В карточке URL ведёт в репозиторий GitHub.",
+        "new_state": "У проекта есть доступный сайт jankaby.com; это не подтверждает доступ к исходному коду.",
+        "significance_reason": "Возвращает пользователю рабочую точку входа к белорусскому историко-генеалогическому ресурсу.",
+        "source_urls": [
+          {
+            "type": "service",
+            "url": "https://jankaby.com/"
+          }
+        ],
+        "url": "https://jankaby.com/",
+        "claims_vs_verified": {
+          "verified": "Официальный домен открылся, прежний GitHub URL повторно вернул 404.",
+          "author_claims": "Проверена принадлежность сайта «Янке», без вывода о состоянии репозитория и правах.",
+          "independent_testing": "Проверка доступности и заголовка; функционального испытания не проводилось."
+        },
+        "risks": [
+          "Не отождествлять доступ к сайту с доступом к программному коду и данным."
+        ],
+        "license": "Условия повторного использования сайта и данных не подтверждены.",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00",
+        "reviewed_content_hash": "5e6f00ef4340ae1685ae0825ad9088315917ea7f836547a3280a64a38b62aea2"
       }
     ],
     "origin": "GitHub Watch",
@@ -38944,12 +38973,19 @@
     "assessment_currency": {
       "status": "insufficient",
       "label": "Недостаточно данных",
-      "reason": "Утверждённая практическая оценка отсутствует.",
-      "assessment_approved_at": null,
-      "assessment_reviewed_on": null,
-      "last_substantive_source_check": "2026-12-01",
+      "reason": "Текущие условия пилота и основания оценки полностью не сверены.",
+      "assessment_approved_at": "2026-12-20T16:46:07.277076+00:00",
+      "assessment_reviewed_on": "2026-12-20",
+      "last_substantive_source_check": "2026-12-20",
       "reviewed_at": null,
       "sources": [
+        {
+          "checked_at": "2026-12-20",
+          "kind": "assessment_basis",
+          "urls": [
+            "https://jankaby.com/"
+          ]
+        },
         {
           "checked_at": "2026-12-01T09:50:10.321334+00:00",
           "kind": "watch_source_review",
@@ -38959,12 +38995,56 @@
             "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/data/places.json",
             "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/assets/js/poisk.js"
           ]
+        },
+        {
+          "checked_at": "2026-12-20T16:46:07.277076+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://jankaby.com/"
+          ]
         }
       ],
       "pending_proposal": null,
-      "evidence_level": null,
-      "assessment_sources": []
-    }
+      "evidence_level": "E1",
+      "assessment_sources": [
+        "https://jankaby.com/"
+      ]
+    },
+    "practical_priority_history": [
+      {
+        "previous": "P1",
+        "proposed": "P1",
+        "reason": "Новый адрес восстанавливает доступ к ресурсу, но не даёт оснований присваивать иную оценку.",
+        "next_action": "Проверить фильтры, состав материалов, условия и устойчивость ссылки.",
+        "discovery_id": "gtw-audit:2026-12-20:janka-official-site",
+        "source_urls": [
+          {
+            "type": "service",
+            "url": "https://jankaby.com/"
+          }
+        ],
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00"
+      }
+    ],
+    "practical_priority": {
+      "priority": "P1",
+      "previous_priority": "P1",
+      "project": "artemray/janka",
+      "reviewed_on": "2026-12-20",
+      "rationale": "Новый адрес восстанавливает доступ к ресурсу, но не даёт оснований присваивать иную оценку.",
+      "pilot": "Проверить фильтры, состав материалов, условия и устойчивость ссылки.",
+      "review_status": "approved",
+      "approved_at": "2026-12-20T16:46:07.277076+00:00",
+      "approved_by": "GitHub @LinesOfTime",
+      "source_urls": [
+        "https://jankaby.com/"
+      ],
+      "independent_test": false,
+      "evidence_level": "E1",
+      "origin_discovery_id": "gtw-audit:2026-12-20:janka-official-site"
+    },
+    "practical_priority_reason": "Новый адрес восстанавливает доступ к ресурсу, но не даёт оснований присваивать иную оценку.",
+    "practical_priority_next_action": "Проверить фильтры, состав материалов, условия и устойчивость ссылки."
   },
   {
     "name": "13fragments/kurrent-pages",
@@ -43272,6 +43352,480 @@
           "urls": [
             "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/README.md",
             "https://raw.githubusercontent.com/evz/ai-genealogy/7b7dd3fe2f49729f43b19ff41492e653604e5ef8/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "dtretyakov/perepisi-catalog",
+    "url": "https://github.com/dtretyakov/perepisi-catalog",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Справочник переписных и ревизских книг XVII–XVIII вв.: показывает наличие образов и статус индексирования. В репозитории CC BY 4.0 и отдельный MIT; распределение прав фиксировать по файлам, не переносить на материалы архивов.",
+    "use_case": "Проверить для компонента Archive Adapter на ограниченной воспроизводимой выборке.",
+    "limitations": "Права на исходные данные, охват и эксплуатационная пригодность не подтверждены независимо. Справочник переписных и ревизских книг XVII–XVIII вв.: показывает наличие образов и статус индексирования. В репозитории CC BY 4.0 и отдельный MIT; распределение прав фиксировать по файлам, не переносить на материалы архивов.",
+    "license": "CC BY 4.0 и MIT; сверить распределение объектов.",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-20",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "gtw-audit:2026-12-20:be4ee0fbcbd3bb9dab4764",
+        "date": "2026-12-20",
+        "change": "Справочник переписных и ревизских книг XVII–XVIII вв.: показывает наличие образов и статус индексирования. В репозитории CC BY 4.0 и отдельный MIT; распределение прав фиксировать по файлам, не переносить на материалы архивов.",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Обнаружен и изучен публичный первоисточник.",
+        "significance_reason": "Справочник переписных и ревизских книг XVII–XVIII вв.: показывает наличие образов и статус индексирования. В репозитории CC BY 4.0 и отдельный MIT; распределение прав фиксировать по файлам, не переносить на материалы архивов.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE-MIT"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/README.md",
+        "claims_vs_verified": {
+          "verified": "Получены датированные первоисточники и сверена идентичность с каталогом main.",
+          "author_claims": "Назначение и характеристики приведены по материалам проекта; переносимость и качество на российских метрических книгах не проверены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились."
+        },
+        "risks": [
+          "Не публиковать до проверки связей, классификации и предметных прав. Дата события = дата обнаружения для этого прохода, не дата создания."
+        ],
+        "license": "CC BY 4.0 и MIT; сверить распределение объектов.",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE",
+          "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE-MIT"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00",
+        "reviewed_content_hash": "b4a25cdce52ef7bcb3ac62e76fd4cdc11ae49b9d24333f1c8cf133bf9fb1d33f"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Archive Adapter"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Справочник переписных и ревизских книг XVII–XVIII вв.: показывает наличие образов и статус индексирования. В репозитории CC BY 4.0 и отдельный MIT; распределение прав фиксировать по файлам, не переносить на материалы архивов.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE-MIT"
+        }
+      ],
+      "discovery_id": "gtw-audit:2026-12-20:be4ee0fbcbd3bb9dab4764",
+      "reviewed_content_hash": "b4a25cdce52ef7bcb3ac62e76fd4cdc11ae49b9d24333f1c8cf133bf9fb1d33f",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Инструмент / библиотека",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-20",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-20T16:46:07.277076+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/README.md",
+            "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE",
+            "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE-MIT"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten",
+    "url": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten",
+    "section": "Новые исследования / внешние проекты",
+    "description": "Модель исторической кириллицы Национального архива Финляндии; Apache-2.0 по model card. Нужен пилот по строкам и полям русских МК.",
+    "use_case": "Проверить для компонента OCR/HTR на ограниченной воспроизводимой выборке.",
+    "limitations": "Права на исходные данные, охват и эксплуатационная пригодность не подтверждены независимо. Модель исторической кириллицы Национального архива Финляндии; Apache-2.0 по model card. Нужен пилот по строкам и полям русских МК.",
+    "license": "apache-2.0",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-20",
+    "test_status": "Не тестировалось",
+    "source": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md",
+    "status": "Дополнение из мониторинга внешних проектов",
+    "history": [
+      {
+        "discovery_id": "gtw-audit:2026-12-20:ac75b791a66bdc8de17804",
+        "date": "2026-12-20",
+        "change": "Модель исторической кириллицы Национального архива Финляндии; Apache-2.0 по model card. Нужен пилот по строкам и полям русских МК.",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Обнаружен и изучен публичный первоисточник.",
+        "significance_reason": "Модель исторической кириллицы Национального архива Финляндии; Apache-2.0 по model card. Нужен пилот по строкам и полям русских МК.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md"
+          }
+        ],
+        "url": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md",
+        "claims_vs_verified": {
+          "verified": "Получены датированные первоисточники и сверена идентичность с каталогом main.",
+          "author_claims": "Назначение и характеристики приведены по материалам проекта; переносимость и качество на российских метрических книгах не проверены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились."
+        },
+        "risks": [
+          "Не публиковать до проверки связей, классификации и предметных прав. Дата события = дата обнаружения для этого прохода, не дата создания."
+        ],
+        "license": "apache-2.0",
+        "license_evidence": [
+          "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00",
+        "reviewed_content_hash": "dcbc921d14f6f9f2971eba7bbfc135bf455981a7076bc79eb5ab3e701e22ae78"
+      }
+    ],
+    "origin": "Внешний мониторинг",
+    "components": [
+      "OCR/HTR"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Модель исторической кириллицы Национального архива Финляндии; Apache-2.0 по model card. Нужен пилот по строкам и полям русских МК.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md"
+        }
+      ],
+      "discovery_id": "gtw-audit:2026-12-20:ac75b791a66bdc8de17804",
+      "reviewed_content_hash": "dcbc921d14f6f9f2971eba7bbfc135bf455981a7076bc79eb5ab3e701e22ae78",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Модель",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "external",
+      "origin_label": "Внешний мониторинг",
+      "original_section": "Новые исследования / внешние проекты",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-20",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-20T16:46:07.277076+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "konstantinkozhin/manuscript-ocr",
+    "url": "https://github.com/konstantinkozhin/manuscript-ocr",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+    "use_case": "Проверить для компонента OCR/HTR на ограниченной воспроизводимой выборке.",
+    "limitations": "Права на исходные данные, охват и эксплуатационная пригодность не подтверждены независимо. Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-20",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "gtw-audit:2026-12-20:32e1719777b7f866afcbf2",
+        "date": "2026-12-20",
+        "change": "Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Обнаружен и изучен публичный первоисточник.",
+        "significance_reason": "Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/README.md",
+        "claims_vs_verified": {
+          "verified": "Получены датированные первоисточники и сверена идентичность с каталогом main.",
+          "author_claims": "Назначение и характеристики приведены по материалам проекта; переносимость и качество на российских метрических книгах не проверены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились."
+        },
+        "risks": [
+          "Не публиковать до проверки связей, классификации и предметных прав. Дата события = дата обнаружения для этого прохода, не дата создания."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00",
+        "reviewed_content_hash": "0c8ad8eddd25c407db38f48a110bae71de3c5ae675a4c3a7600fe44de40114ed"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "OCR/HTR"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/LICENSE"
+        }
+      ],
+      "discovery_id": "gtw-audit:2026-12-20:32e1719777b7f866afcbf2",
+      "reviewed_content_hash": "0c8ad8eddd25c407db38f48a110bae71de3c5ae675a4c3a7600fe44de40114ed",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Инструмент / библиотека",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-20",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-20T16:46:07.277076+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/README.md",
+            "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "harvardmapcollection/geocards-placeholder",
+    "url": "https://github.com/HarvardMapCollection/geocards-placeholder",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Исторические границы/поселения; зафиксировать временной срез, CRS, правила использования данных и точность геопривязки.",
+    "use_case": "Проверить для компонента Place Resolver/АТД на ограниченной воспроизводимой выборке.",
+    "limitations": "Права на исходные данные, охват и эксплуатационная пригодность не подтверждены независимо. Исторические границы/поселения; зафиксировать временной срез, CRS, правила использования данных и точность геопривязки.",
+    "license": "Не установлена",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P2",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-20",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "gtw-audit:2026-12-20:3f618df27c786c39b591f8",
+        "date": "2026-12-20",
+        "change": "Исторические границы/поселения; зафиксировать временной срез, CRS, правила использования данных и точность геопривязки.",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Обнаружен и изучен публичный первоисточник.",
+        "significance_reason": "Исторические границы/поселения; зафиксировать временной срез, CRS, правила использования данных и точность геопривязки.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md",
+        "claims_vs_verified": {
+          "verified": "Получены датированные первоисточники и сверена идентичность с каталогом main.",
+          "author_claims": "Назначение и характеристики приведены по материалам проекта; переносимость и качество на российских метрических книгах не проверены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились."
+        },
+        "risks": [
+          "Не публиковать до проверки связей, классификации и предметных прав. Дата события = дата обнаружения для этого прохода, не дата создания."
+        ],
+        "license": "Не установлена",
+        "license_evidence": [],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00",
+        "reviewed_content_hash": "0259ab6385d76b9268bf4e25c551d9c0975a9a7fbfe8f32f70bb651538b084ca"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Place Resolver/АТД"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Исторические границы/поселения; зафиксировать временной срез, CRS, правила использования данных и точность геопривязки.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md"
+        }
+      ],
+      "discovery_id": "gtw-audit:2026-12-20:3f618df27c786c39b591f8",
+      "reviewed_content_hash": "0259ab6385d76b9268bf4e25c551d9c0975a9a7fbfe8f32f70bb651538b084ca",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Инструмент / библиотека",
+    "preliminary_priority": "P2",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-20",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-20T16:46:07.277076+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md"
           ]
         }
       ],

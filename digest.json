@@ -1,5 +1,116 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Значимые изменения проектов",
+    "summary": "Утверждённые события; источники и дельты указаны в записях.",
+    "items": [
+      {
+        "repo": "dtretyakov/perepisi-catalog",
+        "priority": "P1",
+        "change": "Справочник переписных и ревизских книг XVII–XVIII вв.: показывает наличие образов и статус индексирования. В репозитории CC BY 4.0 и отдельный MIT; распределение прав фиксировать по файлам, не переносить на материалы архивов.",
+        "link": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/README.md",
+        "components": "Archive Adapter",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-20",
+        "significance_reason": "Справочник переписных и ревизских книг XVII–XVIII вв.: показывает наличие образов и статус индексирования. В репозитории CC BY 4.0 и отдельный MIT; распределение прав фиксировать по файлам, не переносить на материалы архивов.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:be4ee0fbcbd3bb9dab4764",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE-MIT"
+          }
+        ],
+        "research_link": "project.html?repo=dtretyakov%2Fperepisi-catalog",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Обнаружен и изучен публичный первоисточник."
+      },
+      {
+        "repo": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten",
+        "priority": "P1",
+        "change": "Модель исторической кириллицы Национального архива Финляндии; Apache-2.0 по model card. Нужен пилот по строкам и полям русских МК.",
+        "link": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md",
+        "components": "OCR/HTR",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-20",
+        "significance_reason": "Модель исторической кириллицы Национального архива Финляндии; Apache-2.0 по model card. Нужен пилот по строкам и полям русских МК.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:ac75b791a66bdc8de17804",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md"
+          }
+        ],
+        "research_link": "project.html?repo=https%3A%2F%2Fhuggingface.co%2FKansallisarkisto%2Fcyrillic-large-handwritten",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Обнаружен и изучен публичный первоисточник."
+      },
+      {
+        "repo": "konstantinkozhin/manuscript-ocr",
+        "priority": "P1",
+        "change": "Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+        "link": "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/README.md",
+        "components": "OCR/HTR",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-20",
+        "significance_reason": "Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:32e1719777b7f866afcbf2",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=konstantinkozhin%2Fmanuscript-ocr",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Обнаружен и изучен публичный первоисточник."
+      },
+      {
+        "repo": "harvardmapcollection/geocards-placeholder",
+        "priority": "P2",
+        "change": "Исторические границы/поселения; зафиксировать временной срез, CRS, правила использования данных и точность геопривязки.",
+        "link": "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md",
+        "components": "Place Resolver/АТД",
+        "action": "Предложение на редакционную проверку; требуется утверждение конкретного пакета.",
+        "event_date": "2026-12-20",
+        "significance_reason": "Исторические границы/поселения; зафиксировать временной срез, CRS, правила использования данных и точность геопривязки.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T16:46:07.277076+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:3f618df27c786c39b591f8",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md"
+          }
+        ],
+        "research_link": "project.html?repo=harvardmapcollection%2Fgeocards-placeholder",
+        "previous_state": "Точного совпадения в каталогe на 20.12.2026 нет.",
+        "new_state": "Обнаружен и изучен публичный первоисточник."
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "Значимые изменения проектов",
     "summary": "Утверждённые события; источники и дельты указаны в записях.",

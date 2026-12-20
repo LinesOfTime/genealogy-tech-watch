@@ -2,18 +2,18 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 248,
+    "total": 252,
     "priorities": {
       "P3": 5,
-      "P2": 99,
-      "P1": 96,
+      "P2": 100,
+      "P1": 99,
       "Не оценён": 48
     },
     "states": {
       "reference_issue": 5,
       "missing": 33,
       "changed": 0,
-      "triaged": 30,
+      "triaged": 34,
       "proposed": 0,
       "approved": 0,
       "practical_approved": 180
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 73,
+    "missing_evaluations": 77,
     "independent_reports": 0
   },
   "states": {
@@ -22934,12 +22934,19 @@
       "assessment_currency": {
         "status": "insufficient",
         "label": "Недостаточно данных",
-        "reason": "Утверждённая практическая оценка отсутствует.",
-        "assessment_approved_at": null,
-        "assessment_reviewed_on": null,
-        "last_substantive_source_check": "2026-12-01",
+        "reason": "Текущие условия пилота и основания оценки полностью не сверены.",
+        "assessment_approved_at": "2026-12-20T16:46:07.277076+00:00",
+        "assessment_reviewed_on": "2026-12-20",
+        "last_substantive_source_check": "2026-12-20",
         "reviewed_at": null,
         "sources": [
+          {
+            "checked_at": "2026-12-20",
+            "kind": "assessment_basis",
+            "urls": [
+              "https://jankaby.com/"
+            ]
+          },
           {
             "checked_at": "2026-12-01T09:50:10.321334+00:00",
             "kind": "watch_source_review",
@@ -22949,13 +22956,24 @@
               "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/data/places.json",
               "https://github.com/artemray/Janka/blob/e5ad7971052220f51423b21234d12fcce93790d3/assets/js/poisk.js"
             ]
+          },
+          {
+            "checked_at": "2026-12-20T16:46:07.277076+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://jankaby.com/"
+            ]
           }
         ],
         "pending_proposal": null,
-        "evidence_level": null,
-        "assessment_sources": []
+        "evidence_level": "E1",
+        "assessment_sources": [
+          "https://jankaby.com/"
+        ]
       },
-      "practical_priority": null,
+      "practical_priority": {
+        "priority": "P1"
+      },
       "priority_original": "Не оценён",
       "state": "triaged",
       "legacy_state": "triaged",
@@ -22974,7 +22992,7 @@
       "license_state": null,
       "integration_effort": null,
       "reviewed_at": null,
-      "latest_source_review": "2026-12-01",
+      "latest_source_review": "2026-12-20",
       "rationale": "Обоснование оценки отсутствует.",
       "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
       "source_urls": [],
@@ -25020,6 +25038,233 @@
       "integration_effort": null,
       "reviewed_at": null,
       "latest_source_review": "2026-12-09",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "dtretyakov/perepisi-catalog",
+      "url": "https://github.com/dtretyakov/perepisi-catalog",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-20",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-20T16:46:07.277076+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/README.md",
+              "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE",
+              "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE-MIT"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент / библиотека"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-20",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten",
+      "url": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-20",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-20T16:46:07.277076+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Модель"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-20",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "konstantinkozhin/manuscript-ocr",
+      "url": "https://github.com/konstantinkozhin/manuscript-ocr",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-20",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-20T16:46:07.277076+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/README.md",
+              "https://raw.githubusercontent.com/konstantinkozhin/manuscript-ocr/1325a4d91295a31d24991f20495c2a759957fd91/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент / библиотека"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-20",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "harvardmapcollection/geocards-placeholder",
+      "url": "https://github.com/HarvardMapCollection/geocards-placeholder",
+      "legacy_priority": "P2",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-20",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-20T16:46:07.277076+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент / библиотека"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-20",
       "rationale": "Обоснование оценки отсутствует.",
       "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
       "source_urls": [],
