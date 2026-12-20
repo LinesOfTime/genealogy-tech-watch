@@ -44403,5 +44403,489 @@
       "evidence_level": null,
       "assessment_sources": []
     }
+  },
+  {
+    "name": "funkytrain/regesta",
+    "url": "https://github.com/funkytrain/Regesta",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Самостоятельный архивный каталог для генеалогических сканов с описанием ISAD(G) и поиском по людям, местам и датам.",
+    "use_case": "Для кабинета: связать документ, его архивное описание и персону; сравнить чтение копии Gramps без изменения исходного древа.",
+    "limitations": "Релиз 0.1.0; поведение и полнота экспорта независимо не проверены. Права на сканы не определяются лицензией кода.",
+    "license": "MIT (код)",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-14",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "gtw-audit:2026-12-20:funkytrain-regesta",
+        "date": "2026-12-14",
+        "change": "Самостоятельный архивный каталог для генеалогических сканов с описанием ISAD(G) и поиском по людям, местам и датам.",
+        "previous_state": "Объект не найден в актуальном каталоге.",
+        "new_state": "Подтверждён опубликованный первоисточник. Самостоятельный архивный каталог для генеалогических сканов с описанием ISAD(G) и поиском по людям, местам и датам.",
+        "significance_reason": "Для кабинета: связать документ, его архивное описание и персону; сравнить чтение копии Gramps без изменения исходного древа.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/README.md",
+        "claims_vs_verified": {
+          "verified": "Сверены конкретные README, LICENSE или релизная заметка и совпадение с существующим ключом.",
+          "author_claims": "Функции перечислены авторами в первоисточнике, эффекты на сторонних данных не подтверждены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились; сценарии пилотов предложены отдельно."
+        },
+        "risks": [
+          "Релиз 0.1.0; поведение и полнота экспорта независимо не проверены. Права на сканы не определяются лицензией кода."
+        ],
+        "license": "MIT (код)",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:20:43.907603+00:00",
+        "reviewed_content_hash": "d42ad12dd06d92e9e70d8e8d6bd6048d216d1d94096a3b27cbebc9faea9c5961"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Research Workspace"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Самостоятельный архивный каталог для генеалогических сканов с описанием ISAD(G) и поиском по людям, местам и датам.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/LICENSE"
+        }
+      ],
+      "discovery_id": "gtw-audit:2026-12-20:funkytrain-regesta",
+      "reviewed_content_hash": "d42ad12dd06d92e9e70d8e8d6bd6048d216d1d94096a3b27cbebc9faea9c5961",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Приложение / архивный каталог",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-20",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-20T17:20:43.907603+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/README.md",
+            "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "iggavrilov/archive-document-research-toolkit",
+    "url": "https://github.com/iggavrilov/Archive-Document-Research-Toolkit",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+    "use_case": "Для UNO: исходный файл → рабочая копия → OCR → ручная проверка с сохранённой ссылкой на источник.",
+    "limitations": "Релиз 0.1.0; точность на русских метрических книгах не проверена. Лицензия MIT относится к коду проекта, не к архивным данным и моделям.",
+    "license": "MIT (код)",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-17",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "gtw-audit:2026-12-20:iggavrilov-archive-document-research-toolkit",
+        "date": "2026-12-17",
+        "change": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+        "previous_state": "Объект не найден в актуальном каталоге.",
+        "new_state": "Подтверждён опубликованный первоисточник. Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+        "significance_reason": "Для UNO: исходный файл → рабочая копия → OCR → ручная проверка с сохранённой ссылкой на источник.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/README.md",
+        "claims_vs_verified": {
+          "verified": "Сверены конкретные README, LICENSE или релизная заметка и совпадение с существующим ключом.",
+          "author_claims": "Функции перечислены авторами в первоисточнике, эффекты на сторонних данных не подтверждены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились; сценарии пилотов предложены отдельно."
+        },
+        "risks": [
+          "Релиз 0.1.0; точность на русских метрических книгах не проверена. Лицензия MIT относится к коду проекта, не к архивным данным и моделям."
+        ],
+        "license": "MIT (код)",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:20:43.907603+00:00",
+        "reviewed_content_hash": "3827e66a6298f847d8fc3e56ada5c78c1cfce5d10cc0982c74871c18b318fa81"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "OCR/HTR"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/LICENSE"
+        }
+      ],
+      "discovery_id": "gtw-audit:2026-12-20:iggavrilov-archive-document-research-toolkit",
+      "reviewed_content_hash": "3827e66a6298f847d8fc3e56ada5c78c1cfce5d10cc0982c74871c18b318fa81",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Инструмент OCR и подготовки документов",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-20",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-20T17:20:43.907603+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/README.md",
+            "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "cacack/gedcom-cli",
+    "url": "https://github.com/cacack/gedcom-cli",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Командная утилита для просмотра, проверки и правки GEDCOM, построенная на уже учтённой библиотеке cacack/gedcom-go.",
+    "use_case": "Проверять обезличенные GEDCOM-выгрузки из кабинета пакетно, разделяя синтаксическую валидность и предметные правила.",
+    "limitations": "Релиз 0.14.0. Не считать CLI вторым движком анализа GEDCOM. Правку выполнять только на копии; сохранность полей проверить отдельно.",
+    "license": "MIT (код)",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P2",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-20",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "gtw-audit:2026-12-20:cacack-gedcom-cli",
+        "date": "2026-12-20",
+        "change": "Командная утилита для просмотра, проверки и правки GEDCOM, построенная на уже учтённой библиотеке cacack/gedcom-go.",
+        "previous_state": "Объект не найден в актуальном каталоге.",
+        "new_state": "Подтверждён опубликованный первоисточник. Командная утилита для просмотра, проверки и правки GEDCOM, построенная на уже учтённой библиотеке cacack/gedcom-go.",
+        "significance_reason": "Проверять обезличенные GEDCOM-выгрузки из кабинета пакетно, разделяя синтаксическую валидность и предметные правила.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/README.md",
+        "claims_vs_verified": {
+          "verified": "Сверены конкретные README, LICENSE или релизная заметка и совпадение с существующим ключом.",
+          "author_claims": "Функции перечислены авторами в первоисточнике, эффекты на сторонних данных не подтверждены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились; сценарии пилотов предложены отдельно."
+        },
+        "risks": [
+          "Релиз 0.14.0. Не считать CLI вторым движком анализа GEDCOM. Правку выполнять только на копии; сохранность полей проверить отдельно."
+        ],
+        "license": "MIT (код)",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:20:43.907603+00:00",
+        "reviewed_content_hash": "1517ae58d8af8bd6f08fea912d6621448efd3331c9eba556a15fc26a69208d1e"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "GEDCOM/data model"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Командная утилита для просмотра, проверки и правки GEDCOM, построенная на уже учтённой библиотеке cacack/gedcom-go.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/LICENSE"
+        }
+      ],
+      "discovery_id": "gtw-audit:2026-12-20:cacack-gedcom-cli",
+      "reviewed_content_hash": "1517ae58d8af8bd6f08fea912d6621448efd3331c9eba556a15fc26a69208d1e",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "CLI / утилита GEDCOM",
+    "preliminary_priority": "P2",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-20",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-20T17:20:43.907603+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/README.md",
+            "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "lavich/domorium",
+    "url": "https://github.com/lavich/domorium",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Редактор и инструменты для GEDCOM: контекстное автодополнение, проверка во время правки, переход по перекрёстным ссылкам.",
+    "use_case": "Проверка экспорта и точечный разбор проблемных файлов в кабинете без преобразования в другой формат.",
+    "limitations": "Поддержка GEDCOM 5.5.1 и 7 и локальная работа описаны авторами; полнота совместимости и отсутствие передачи данных независимо не проверены.",
+    "license": "MIT (код)",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P2",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-20",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "gtw-audit:2026-12-20:lavich-domorium",
+        "date": "2026-12-20",
+        "change": "Редактор и инструменты для GEDCOM: контекстное автодополнение, проверка во время правки, переход по перекрёстным ссылкам.",
+        "previous_state": "Объект не найден в актуальном каталоге.",
+        "new_state": "Подтверждён опубликованный первоисточник. Редактор и инструменты для GEDCOM: контекстное автодополнение, проверка во время правки, переход по перекрёстным ссылкам.",
+        "significance_reason": "Проверка экспорта и точечный разбор проблемных файлов в кабинете без преобразования в другой формат.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/README.md",
+        "claims_vs_verified": {
+          "verified": "Сверены конкретные README, LICENSE или релизная заметка и совпадение с существующим ключом.",
+          "author_claims": "Функции перечислены авторами в первоисточнике, эффекты на сторонних данных не подтверждены.",
+          "independent_testing": "Программные испытания в этом выпуске не проводились; сценарии пилотов предложены отдельно."
+        },
+        "risks": [
+          "Поддержка GEDCOM 5.5.1 и 7 и локальная работа описаны авторами; полнота совместимости и отсутствие передачи данных независимо не проверены."
+        ],
+        "license": "MIT (код)",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:20:43.907603+00:00",
+        "reviewed_content_hash": "2da4540f814e0b4af7b6e40a3dcccd38552c93b28569062206a57fbbb0d20af4"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "GEDCOM/data model"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Редактор и инструменты для GEDCOM: контекстное автодополнение, проверка во время правки, переход по перекрёстным ссылкам.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/LICENSE"
+        }
+      ],
+      "discovery_id": "gtw-audit:2026-12-20:lavich-domorium",
+      "reviewed_content_hash": "2da4540f814e0b4af7b6e40a3dcccd38552c93b28569062206a57fbbb0d20af4",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Редактор GEDCOM",
+    "preliminary_priority": "P2",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-20",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-20T17:20:43.907603+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/README.md",
+            "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   }
 ]

@@ -288,6 +288,114 @@
         "research_link": "project.html?repo=mittagessen%2Fkraken",
         "previous_state": "Каталог описывает Kraken без изменений релиза 7.3.",
         "new_state": "Стандартные команды CLI принимают дополнительные настройки плагинов; интерфейсы обучения получили метаданные для расширения."
+      },
+      {
+        "repo": "funkytrain/regesta",
+        "priority": "P1",
+        "change": "Самостоятельный архивный каталог для генеалогических сканов с описанием ISAD(G) и поиском по людям, местам и датам.",
+        "link": "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/README.md",
+        "components": "Research Workspace",
+        "action": "Первичный источник доступен, наличие карточки и аналогов проверено. Практические сценарии указаны как пилоты.",
+        "event_date": "2026-12-14",
+        "significance_reason": "Для кабинета: связать документ, его архивное описание и персону; сравнить чтение копии Gramps без изменения исходного древа.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:20:43.907603+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:funkytrain-regesta",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/funkytrain/Regesta/b3abffcfca9f8729330ecce7da68b620ea245012/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=funkytrain%2Fregesta",
+        "previous_state": "Объект не найден в актуальном каталоге.",
+        "new_state": "Подтверждён опубликованный первоисточник. Самостоятельный архивный каталог для генеалогических сканов с описанием ISAD(G) и поиском по людям, местам и датам."
+      },
+      {
+        "repo": "iggavrilov/archive-document-research-toolkit",
+        "priority": "P1",
+        "change": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+        "link": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/README.md",
+        "components": "OCR/HTR",
+        "action": "Первичный источник доступен, наличие карточки и аналогов проверено. Практические сценарии указаны как пилоты.",
+        "event_date": "2026-12-17",
+        "significance_reason": "Для UNO: исходный файл → рабочая копия → OCR → ручная проверка с сохранённой ссылкой на источник.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:20:43.907603+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:iggavrilov-archive-document-research-toolkit",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=iggavrilov%2Farchive-document-research-toolkit",
+        "previous_state": "Объект не найден в актуальном каталоге.",
+        "new_state": "Подтверждён опубликованный первоисточник. Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных."
+      },
+      {
+        "repo": "cacack/gedcom-cli",
+        "priority": "P2",
+        "change": "Командная утилита для просмотра, проверки и правки GEDCOM, построенная на уже учтённой библиотеке cacack/gedcom-go.",
+        "link": "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/README.md",
+        "components": "GEDCOM/data model",
+        "action": "Первичный источник доступен, наличие карточки и аналогов проверено. Практические сценарии указаны как пилоты.",
+        "event_date": "2026-12-20",
+        "significance_reason": "Проверять обезличенные GEDCOM-выгрузки из кабинета пакетно, разделяя синтаксическую валидность и предметные правила.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:20:43.907603+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:cacack-gedcom-cli",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/cacack/gedcom-cli/857b965c5d32f0805c020ad0badc205a190b59ee/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=cacack%2Fgedcom-cli",
+        "previous_state": "Объект не найден в актуальном каталоге.",
+        "new_state": "Подтверждён опубликованный первоисточник. Командная утилита для просмотра, проверки и правки GEDCOM, построенная на уже учтённой библиотеке cacack/gedcom-go."
+      },
+      {
+        "repo": "lavich/domorium",
+        "priority": "P2",
+        "change": "Редактор и инструменты для GEDCOM: контекстное автодополнение, проверка во время правки, переход по перекрёстным ссылкам.",
+        "link": "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/README.md",
+        "components": "GEDCOM/data model",
+        "action": "Первичный источник доступен, наличие карточки и аналогов проверено. Практические сценарии указаны как пилоты.",
+        "event_date": "2026-12-20",
+        "significance_reason": "Проверка экспорта и точечный разбор проблемных файлов в кабинете без преобразования в другой формат.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-20T17:20:43.907603+00:00",
+        "discovery_id": "gtw-audit:2026-12-20:lavich-domorium",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/lavich/domorium/16225751eb38c871f0ad03083a075aa7406b3827/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=lavich%2Fdomorium",
+        "previous_state": "Объект не найден в актуальном каталоге.",
+        "new_state": "Подтверждён опубликованный первоисточник. Редактор и инструменты для GEDCOM: контекстное автодополнение, проверка во время правки, переход по перекрёстным ссылкам."
       }
     ]
   },

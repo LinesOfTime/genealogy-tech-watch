@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "615accacc5f384e8a9a5b2aef622e3df07a734c418f96aa91e44a6c1d076eda3",
+  "source_hash": "b8e9d731b2342f6c5ed7343f237f302806de934f372b7d8613ea0d4545a13b78",
   "tasks": [
     {
       "id": "transcribe",
@@ -22305,6 +22305,248 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "funkytrain/regesta",
+      "url": "https://github.com/funkytrain/Regesta",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "funkytrain/regesta",
+          "field": "components",
+          "excerpt": "Research Workspace",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Приложение / архивный каталог"
+        }
+      },
+      "purpose": "Самостоятельный архивный каталог для генеалогических сканов с описанием ISAD(G) и поиском по людям, местам и датам.",
+      "use_case": "Для кабинета: связать документ, его архивное описание и персону; сравнить чтение копии Gramps без изменения исходного древа.",
+      "license": "MIT (код)",
+      "limitations": "Релиз 0.1.0; поведение и полнота экспорта независимо не проверены. Права на сканы не определяются лицензией кода.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "transcribe",
+      "project": "iggavrilov/archive-document-research-toolkit",
+      "url": "https://github.com/iggavrilov/Archive-Document-Research-Toolkit",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "iggavrilov/archive-document-research-toolkit",
+          "field": "description",
+          "excerpt": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "iggavrilov/archive-document-research-toolkit",
+          "field": "use_case",
+          "excerpt": "Для UNO: исходный файл → рабочая копия → OCR → ручная проверка с сохранённой ссылкой на источник.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "iggavrilov/archive-document-research-toolkit",
+          "field": "components",
+          "excerpt": "OCR/HTR",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "iggavrilov/archive-document-research-toolkit",
+          "field": "editorial_summary",
+          "excerpt": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "iggavrilov/archive-document-research-toolkit",
+          "field": "editorial_use_case",
+          "excerpt": "Для UNO: исходный файл → рабочая копия → OCR → ручная проверка с сохранённой ссылкой на источник.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент OCR и подготовки документов"
+        }
+      },
+      "purpose": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+      "use_case": "Для UNO: исходный файл → рабочая копия → OCR → ручная проверка с сохранённой ссылкой на источник.",
+      "license": "MIT (код)",
+      "limitations": "Релиз 0.1.0; точность на русских метрических книгах не проверена. Лицензия MIT относится к коду проекта, не к архивным данным и моделям.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "iggavrilov/archive-document-research-toolkit",
+      "url": "https://github.com/iggavrilov/Archive-Document-Research-Toolkit",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "iggavrilov/archive-document-research-toolkit",
+          "field": "description",
+          "excerpt": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "iggavrilov/archive-document-research-toolkit",
+          "field": "editorial_summary",
+          "excerpt": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент OCR и подготовки документов"
+        }
+      },
+      "purpose": "Локальный набор инструментов Node.js для инвентаризации архивных сканов, проверки целостности, подготовки копий, OCR и фиксации происхождения данных.",
+      "use_case": "Для UNO: исходный файл → рабочая копия → OCR → ручная проверка с сохранённой ссылкой на источник.",
+      "license": "MIT (код)",
+      "limitations": "Релиз 0.1.0; точность на русских метрических книгах не проверена. Лицензия MIT относится к коду проекта, не к архивным данным и моделям.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "cacack/gedcom-cli",
+      "url": "https://github.com/cacack/gedcom-cli",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "cacack/gedcom-cli",
+          "field": "description",
+          "excerpt": "Командная утилита для просмотра, проверки и правки GEDCOM, построенная на уже учтённой библиотеке cacack/gedcom-go.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "cacack/gedcom-cli",
+          "field": "use_case",
+          "excerpt": "Проверять обезличенные GEDCOM-выгрузки из кабинета пакетно, разделяя синтаксическую валидность и предметные правила.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "cacack/gedcom-cli",
+          "field": "components",
+          "excerpt": "GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "cacack/gedcom-cli",
+          "field": "editorial_summary",
+          "excerpt": "Командная утилита для просмотра, проверки и правки GEDCOM, построенная на уже учтённой библиотеке cacack/gedcom-go.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "cacack/gedcom-cli",
+          "field": "editorial_use_case",
+          "excerpt": "Проверять обезличенные GEDCOM-выгрузки из кабинета пакетно, разделяя синтаксическую валидность и предметные правила.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "CLI / утилита GEDCOM"
+        }
+      },
+      "purpose": "Командная утилита для просмотра, проверки и правки GEDCOM, построенная на уже учтённой библиотеке cacack/gedcom-go.",
+      "use_case": "Проверять обезличенные GEDCOM-выгрузки из кабинета пакетно, разделяя синтаксическую валидность и предметные правила.",
+      "license": "MIT (код)",
+      "limitations": "Релиз 0.14.0. Не считать CLI вторым движком анализа GEDCOM. Правку выполнять только на копии; сохранность полей проверить отдельно.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "gedcom",
+      "project": "lavich/domorium",
+      "url": "https://github.com/lavich/domorium",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "lavich/domorium",
+          "field": "description",
+          "excerpt": "Редактор и инструменты для GEDCOM: контекстное автодополнение, проверка во время правки, переход по перекрёстным ссылкам.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "lavich/domorium",
+          "field": "components",
+          "excerpt": "GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "lavich/domorium",
+          "field": "editorial_summary",
+          "excerpt": "Редактор и инструменты для GEDCOM: контекстное автодополнение, проверка во время правки, переход по перекрёстным ссылкам.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Редактор GEDCOM"
+        }
+      },
+      "purpose": "Редактор и инструменты для GEDCOM: контекстное автодополнение, проверка во время правки, переход по перекрёстным ссылкам.",
+      "use_case": "Проверка экспорта и точечный разбор проблемных файлов в кабинете без преобразования в другой формат.",
+      "license": "MIT (код)",
+      "limitations": "Поддержка GEDCOM 5.5.1 и 7 и локальная работа описаны авторами; полнота совместимости и отсутствие передачи данных независимо не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
     }
   ]
 }

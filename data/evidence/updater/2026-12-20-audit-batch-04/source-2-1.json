@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/README.md",
+  "checked_at": "2026-12-20T17:19:44.467490+00:00",
+  "http_status": 200,
+  "content": "A local-first Node.js toolkit for preparing archival images, checking file integrity, running multilingual OCR, and keeping research evidence reviewable. It",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "4b58fa4462718b30da32c39bbb281534360f0af6a5106768f9b558b7b225e698",
+  "final_url": "https://raw.githubusercontent.com/iggavrilov/Archive-Document-Research-Toolkit/451af1796e69e54c02b34bdefd771361fe220890/README.md"
+}
