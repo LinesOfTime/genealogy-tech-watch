@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md",
+  "checked_at": "2026-12-20T16:45:10.945582+00:00",
+  "http_status": 200,
+  "content": "This data is sourced from a set of geographic playing cards produced in the 1850s. There is one playing card",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "b93a8381a286107eecbabe4c685895102918cb688ab8ccffdd37eb0b08a6e541",
+  "final_url": "https://raw.githubusercontent.com/HarvardMapCollection/geocards-placeholder/651548698b1c936e2ce8546dce79993cfaef2153/README.md"
+}

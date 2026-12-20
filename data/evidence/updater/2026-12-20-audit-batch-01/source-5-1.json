@@ -1,0 +1,9 @@
+{
+  "url": "https://jankaby.com/",
+  "checked_at": "2026-12-20T16:45:10.945655+00:00",
+  "http_status": 200,
+  "content": "<title>Янка | Janka — история, открытая каждому</title>",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "b90e1fa576ce659900c0d8b40113e3372b21d0db09128ca1ab364a31b346c43a",
+  "final_url": "https://jankaby.com/"
+}

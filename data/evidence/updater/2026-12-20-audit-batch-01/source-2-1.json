@@ -1,0 +1,9 @@
+{
+  "url": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md",
+  "checked_at": "2026-12-20T16:45:10.945408+00:00",
+  "http_status": 200,
+  "content": "license: apache-2.0",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "fd56f4e3f375a4eb6f20002d12791f0f0ecf070224610a4bf7ceb52ff792ca08",
+  "final_url": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten/raw/e2f188dd4269b51fd3b4f0dfaccd0d2e39fd103f/README.md"
+}

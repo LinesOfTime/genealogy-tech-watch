@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "f7b4738a0e4cacae6b7e4a7d86bd7a1012e641fe14d1e1f9950ccbf3bf869f69",
+  "source_hash": "dbf409bea04ab3d561e1b7a0c23ae3ac34ca9c92947229e9cd393c7e9fd909fc",
   "tasks": [
     {
       "id": "transcribe",
@@ -19049,7 +19049,23 @@
           "basis": "Редакционное описание/сценарий"
         }
       ],
-      "practical_priority": null,
+      "practical_priority": {
+        "priority": "P1",
+        "previous_priority": "P1",
+        "project": "artemray/janka",
+        "reviewed_on": "2026-12-20",
+        "rationale": "Новый адрес восстанавливает доступ к ресурсу, но не даёт оснований присваивать иную оценку.",
+        "pilot": "Проверить фильтры, состав материалов, условия и устойчивость ссылки.",
+        "review_status": "approved",
+        "approved_at": "2026-12-20T16:46:07.277076+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "source_urls": [
+          "https://jankaby.com/"
+        ],
+        "independent_test": false,
+        "evidence_level": "E1",
+        "origin_discovery_id": "gtw-audit:2026-12-20:janka-official-site"
+      },
       "role": {
         "id": "unknown",
         "label": "Роль требует уточнения",
@@ -19082,7 +19098,23 @@
           "basis": "Компонент каталога"
         }
       ],
-      "practical_priority": null,
+      "practical_priority": {
+        "priority": "P1",
+        "previous_priority": "P1",
+        "project": "artemray/janka",
+        "reviewed_on": "2026-12-20",
+        "rationale": "Новый адрес восстанавливает доступ к ресурсу, но не даёт оснований присваивать иную оценку.",
+        "pilot": "Проверить фильтры, состав материалов, условия и устойчивость ссылки.",
+        "review_status": "approved",
+        "approved_at": "2026-12-20T16:46:07.277076+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "source_urls": [
+          "https://jankaby.com/"
+        ],
+        "independent_test": false,
+        "evidence_level": "E1",
+        "origin_discovery_id": "gtw-audit:2026-12-20:janka-official-site"
+      },
       "role": {
         "id": "unknown",
         "label": "Роль требует уточнения",
@@ -22007,6 +22039,161 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "transcribe",
+      "project": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten",
+      "url": "https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "https://huggingface.co/kansallisarkisto/cyrillic-large-handwritten",
+          "field": "use_case",
+          "excerpt": "Проверить для компонента OCR/HTR на ограниченной воспроизводимой выборке.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "https://huggingface.co/kansallisarkisto/cyrillic-large-handwritten",
+          "field": "components",
+          "excerpt": "OCR/HTR",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "https://huggingface.co/kansallisarkisto/cyrillic-large-handwritten",
+          "field": "editorial_use_case",
+          "excerpt": "Проверить для компонента OCR/HTR на ограниченной воспроизводимой выборке.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Модель"
+        }
+      },
+      "purpose": "Модель исторической кириллицы Национального архива Финляндии; Apache-2.0 по model card. Нужен пилот по строкам и полям русских МК.",
+      "use_case": "Проверить для компонента OCR/HTR на ограниченной воспроизводимой выборке.",
+      "license": "apache-2.0",
+      "limitations": "Права на исходные данные, охват и эксплуатационная пригодность не подтверждены независимо. Модель исторической кириллицы Национального архива Финляндии; Apache-2.0 по model card. Нужен пилот по строкам и полям русских МК.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "transcribe",
+      "project": "konstantinkozhin/manuscript-ocr",
+      "url": "https://github.com/konstantinkozhin/manuscript-ocr",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "konstantinkozhin/manuscript-ocr",
+          "field": "description",
+          "excerpt": "Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "konstantinkozhin/manuscript-ocr",
+          "field": "use_case",
+          "excerpt": "Проверить для компонента OCR/HTR на ограниченной воспроизводимой выборке.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "konstantinkozhin/manuscript-ocr",
+          "field": "components",
+          "excerpt": "OCR/HTR",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "konstantinkozhin/manuscript-ocr",
+          "field": "editorial_summary",
+          "excerpt": "Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "konstantinkozhin/manuscript-ocr",
+          "field": "editorial_use_case",
+          "excerpt": "Проверить для компонента OCR/HTR на ограниченной воспроизводимой выборке.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент / библиотека"
+        }
+      },
+      "purpose": "Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+      "use_case": "Проверить для компонента OCR/HTR на ограниченной воспроизводимой выборке.",
+      "license": "MIT",
+      "limitations": "Права на исходные данные, охват и эксплуатационная пригодность не подтверждены независимо. Python OCR/HTR для русских рукописей XVIII–XIX вв.; код MIT. Зафиксировать права на модели/данные и сравнить CER и ошибки в ФИО, датах, НП.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "places",
+      "project": "harvardmapcollection/geocards-placeholder",
+      "url": "https://github.com/HarvardMapCollection/geocards-placeholder",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "harvardmapcollection/geocards-placeholder",
+          "field": "use_case",
+          "excerpt": "Проверить для компонента Place Resolver/АТД на ограниченной воспроизводимой выборке.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "harvardmapcollection/geocards-placeholder",
+          "field": "components",
+          "excerpt": "Place Resolver/АТД",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "harvardmapcollection/geocards-placeholder",
+          "field": "editorial_use_case",
+          "excerpt": "Проверить для компонента Place Resolver/АТД на ограниченной воспроизводимой выборке.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Инструмент / библиотека"
+        }
+      },
+      "purpose": "Исторические границы/поселения; зафиксировать временной срез, CRS, правила использования данных и точность геопривязки.",
+      "use_case": "Проверить для компонента Place Resolver/АТД на ограниченной воспроизводимой выборке.",
+      "license": "Не установлена",
+      "limitations": "Права на исходные данные, охват и эксплуатационная пригодность не подтверждены независимо. Исторические границы/поселения; зафиксировать временной срез, CRS, правила использования данных и точность геопривязки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проверьте историческое название, нужный год и административную принадлежность по источнику. Совпадение современного названия не подтверждает место события."
     }
   ]
 }

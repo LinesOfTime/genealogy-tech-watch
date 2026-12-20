@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE-MIT",
+  "checked_at": "2026-12-20T16:45:10.945382+00:00",
+  "http_status": 200,
+  "content": "MIT License Copyright (c) 2026 Dmitry Tretyakov Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "capture": "verbatim excerpt from response",
+  "response_sha256": "3d6095e63af3506c726be83247e252d994063c3acbd9c51cef4f069ef3009416",
+  "final_url": "https://raw.githubusercontent.com/dtretyakov/perepisi-catalog/4c5de40298b467a747cc0e50e65cf2d630c783e0/LICENSE-MIT"
+}
