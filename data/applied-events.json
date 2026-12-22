@@ -127,5 +127,8 @@
   "gtw-audit:2026-12-20:funkytrain-regesta": "d42ad12dd06d92e9e70d8e8d6bd6048d216d1d94096a3b27cbebc9faea9c5961",
   "gtw-audit:2026-12-20:iggavrilov-archive-document-research-toolkit": "3827e66a6298f847d8fc3e56ada5c78c1cfce5d10cc0982c74871c18b318fa81",
   "gtw-audit:2026-12-20:cacack-gedcom-cli": "1517ae58d8af8bd6f08fea912d6621448efd3331c9eba556a15fc26a69208d1e",
-  "gtw-audit:2026-12-20:lavich-domorium": "2da4540f814e0b4af7b6e40a3dcccd38552c93b28569062206a57fbbb0d20af4"
+  "gtw-audit:2026-12-20:lavich-domorium": "2da4540f814e0b4af7b6e40a3dcccd38552c93b28569062206a57fbbb0d20af4",
+  "watch:2026-12-22:gramps-project/gramps-web:v26.12.1": "5493370c4666c6703b98d8a36bac37660c4114697c52c68a23f2a3af7135abf8",
+  "watch:2026-12-22:gramps-project/gramps-web-api:v3.27.2": "135f1cafdfe526efb6a70d0302f3d1566dea744ab0988f06b8926526b34970da",
+  "watch:2026-12-22:serg-norseman/gedkeeper:v3.16.0": "e5be1dab6e296e063c29e2583d4afbdfbd0663b1b8a1ca4db6446950d22b0b87"
 }

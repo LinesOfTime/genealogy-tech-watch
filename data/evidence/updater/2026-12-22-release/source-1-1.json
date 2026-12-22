@@ -1,0 +1,9 @@
+{
+  "url": "https://api.github.com/repos/gramps-project/gramps-web/releases/tags/v26.12.1",
+  "checked_at": "2026-12-22T09:28:04.042803+00:00",
+  "http_status": 200,
+  "content": "Show the task list as a board and hide old done tasks\nAdd a heat map display mode to the map",
+  "capture": "Точный короткий фрагмент первоисточника",
+  "response_sha256": "c255d85d21600b30a3ddff9c2e71bbd62efa1568d545313c860f899b8d6f27ba",
+  "final_url": "https://api.github.com/repos/gramps-project/gramps-web/releases/tags/v26.12.1"
+}

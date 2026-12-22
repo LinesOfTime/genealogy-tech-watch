@@ -1,0 +1,9 @@
+{
+  "url": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.2",
+  "checked_at": "2026-12-22T09:28:19.570763+00:00",
+  "http_status": 200,
+  "content": "Fix timeline bounds for uncertain dates\nimage options of the affected reports are always off",
+  "capture": "Точный короткий фрагмент первоисточника",
+  "response_sha256": "4fcd34022d2fdf3ff3d4b9a5a0c97d8466dd60d4650e36b8d33a32244ec7f19f",
+  "final_url": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.2"
+}

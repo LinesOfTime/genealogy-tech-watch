@@ -1,0 +1,9 @@
+{
+  "url": "https://api.github.com/repos/Serg-Norseman/GEDKeeper/releases/tags/v3.16.0",
+  "checked_at": "2026-12-22T09:28:26.042461+00:00",
+  "http_status": 200,
+  "content": "Added support for exporting to a strict GEDCOM file, with preservation of place coordinates.\nAdded GEDCOM file synchronization tool; early experimental implementation",
+  "capture": "Точный короткий фрагмент первоисточника",
+  "response_sha256": "bda73096d26148c63fcb61062c9f0bd91f0c3f5189758bf0a5b6454cc0b4b32c",
+  "final_url": "https://api.github.com/repos/Serg-Norseman/GEDKeeper/releases/tags/v3.16.0"
+}

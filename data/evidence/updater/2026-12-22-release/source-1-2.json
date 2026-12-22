@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/gramps-project/gramps-web/v26.12.1/LICENSE",
+  "checked_at": "2026-12-22T09:28:04.043014+00:00",
+  "http_status": 200,
+  "content": "GNU AFFERO GENERAL PUBLIC LICENSE\nVersion 3, 19 November 2007",
+  "capture": "Точный короткий фрагмент первоисточника",
+  "response_sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+  "final_url": "https://raw.githubusercontent.com/gramps-project/gramps-web/v26.12.1/LICENSE"
+}

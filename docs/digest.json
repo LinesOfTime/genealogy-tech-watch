@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Значимые изменения проектов",
+    "summary": "Утверждённые события; источники и дельты указаны в записях.",
+    "items": [
+      {
+        "repo": "gramps-project/gramps-web",
+        "priority": "P1",
+        "change": "Gramps Web: новые способы представления семейных данных и доска исследовательских задач",
+        "link": "https://api.github.com/repos/gramps-project/gramps-web/releases/tags/v26.12.1",
+        "components": "Research Workspace · Place Resolver/АТД",
+        "action": "Материальные изменения существующей карточки; идентичность и отсутствие события проверены.",
+        "event_date": "2026-12-20",
+        "significance_reason": "Сопоставить доску задач с моделью исследовательского кабинета; на вымышленных событиях проверить географическую визуализацию и фильтры.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-22T13:32:36.959623+00:00",
+        "discovery_id": "watch:2026-12-22:gramps-project/gramps-web:v26.12.1",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/gramps-project/gramps-web/releases/tags/v26.12.1"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/gramps-project/gramps-web/v26.12.1/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=gramps-project%2Fgramps-web",
+        "previous_state": "Ранее описаны улучшения версии 26.11 и подтверждение изменений ИИ; релиз 26.12.1 в истории не обнаружен.",
+        "new_state": "Добавлены диаграмма родства двух людей, представление задач доской и тепловая карта мест."
+      },
+      {
+        "repo": "gramps-project/gramps-web-api",
+        "priority": "P1",
+        "change": "Gramps Web API: исправления безопасности отчётов и временных границ",
+        "link": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.2",
+        "components": "API/MCP/agent layer · GEDCOM/data model",
+        "action": "Материальные изменения существующей карточки; идентичность и отсутствие события проверены.",
+        "event_date": "2026-12-19",
+        "significance_reason": "Для серверов Gramps Web проверить установленную версию и обновление; в отдельном тесте проверить интервалы приблизительных дат.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-22T13:32:36.959623+00:00",
+        "discovery_id": "watch:2026-12-22:gramps-project/gramps-web-api:v3.27.2",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.2"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/gramps-project/gramps-web-api/v3.27.2/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=gramps-project%2Fgramps-web-api",
+        "previous_state": "Исправления 3.27.2 не найдены в опубликованном журнале; позиция присутствовала в аудите 20 декабря.",
+        "new_state": "В API 3.27.2 исправлены проблемы безопасности при формировании отчётов и границы временной шкалы при неопределённых датах."
+      },
+      {
+        "repo": "GEDKeeper",
+        "priority": "P1",
+        "change": "GEDKeeper 3.16: строгий GEDCOM и экспериментальная синхронизация",
+        "link": "https://api.github.com/repos/Serg-Norseman/GEDKeeper/releases/tags/v3.16.0",
+        "components": "GEDCOM/data model · Place Resolver/АТД",
+        "action": "Материальные изменения существующей карточки; идентичность и отсутствие события проверены.",
+        "event_date": "2026-12-14",
+        "significance_reason": "Испытать сохранность координат мест и цитат после экспорта и импорта на вымышленных данных; не применять экспериментальную синхронизацию к рабочему дереву.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-22T13:32:36.959623+00:00",
+        "discovery_id": "watch:2026-12-22:serg-norseman/gedkeeper:v3.16.0",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/Serg-Norseman/GEDKeeper/releases/tags/v3.16.0"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/Serg-Norseman/GEDKeeper/v3.16.0/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=GEDKeeper",
+        "previous_state": "В каталоге описан настольный редактор GEDCOM; релиз v3.16.0 отсутствует в истории.",
+        "new_state": "По релизу добавлен строгий экспорт GEDCOM с координатами мест и экспериментальный инструмент синхронизации GEDCOM."
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "title": "Значимые изменения проектов",
     "summary": "Утверждённые события; источники и дельты указаны в записях.",

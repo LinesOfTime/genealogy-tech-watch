@@ -4927,6 +4927,41 @@
         "reviewer": "GitHub @LinesOfTime",
         "reviewed_at": "2026-11-18T17:04:23.602625+00:00",
         "reviewed_content_hash": "0d3bb1ce6a0bef266c93159659fd0db3187890ba4eadc49fad17838be3df6c95"
+      },
+      {
+        "discovery_id": "watch:2026-12-22:gramps-project/gramps-web:v26.12.1",
+        "date": "2026-12-20",
+        "change": "Gramps Web: новые способы представления семейных данных и доска исследовательских задач",
+        "previous_state": "Ранее описаны улучшения версии 26.11 и подтверждение изменений ИИ; релиз 26.12.1 в истории не обнаружен.",
+        "new_state": "Добавлены диаграмма родства двух людей, представление задач доской и тепловая карта мест.",
+        "significance_reason": "Сопоставить доску задач с моделью исследовательского кабинета; на вымышленных событиях проверить географическую визуализацию и фильтры.",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/gramps-project/gramps-web/releases/tags/v26.12.1"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/gramps-project/gramps-web/v26.12.1/LICENSE"
+          }
+        ],
+        "url": "https://api.github.com/repos/gramps-project/gramps-web/releases/tags/v26.12.1",
+        "claims_vs_verified": {
+          "verified": "Получены первоисточники релиза и лицензии на указанном теге.",
+          "author_claims": "Изменения перечислены в релизных заметках. Работоспособность и качество на данных пользователя не проверялись.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Не запускались код и установщики; права на сторонние данные не следуют из лицензии кода. Перед использованием проверить на обезличенной копии."
+        ],
+        "license": "AGPL-3.0",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/gramps-project/gramps-web/v26.12.1/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-22T13:32:36.959623+00:00",
+        "reviewed_content_hash": "5493370c4666c6703b98d8a36bac37660c4114697c52c68a23f2a3af7135abf8"
       }
     ],
     "evaluation": {
@@ -4959,14 +4994,14 @@
     },
     "practical_priority": {
       "project": "gramps-project/gramps-web",
-      "reviewed_on": "2026-11-18",
+      "reviewed_on": "2026-12-22",
       "method_version": "2026-11-04",
       "role": "Веб-приложение",
       "task": "Совместно просматривать и редактировать дерево",
       "scope": "Многоязычный интерфейс; страна не ограничена",
       "input_output": "Тестовое дерево на демо → просмотр и проверка ролей",
-      "rationale": "Сохраняется роль Gramps Web в ведении дерева и источников; проверка предложений ИИ перед записью улучшает контроль изменений, но требует пилота на копии дерева.",
-      "pilot": "На копии дерева проверить предложения добавления, изменения и удаления, права пользователя, отказ API и восстановление из резервной копии.",
+      "rationale": "Документальное обновление не заменяет независимую проверку применимости; прежняя оценка сохранена.",
+      "pilot": "Сопоставить доску задач с моделью исследовательского кабинета; на вымышленных событиях проверить географическую визуализацию и фильтры.",
       "recheck_trigger": "Перед своим размещением проверить резервирование, права и синхронизацию.",
       "evidence_level": "E1",
       "independent_test": false,
@@ -4980,7 +5015,7 @@
       "previous_priority": "P1",
       "review_status": "approved",
       "approved_by": "GitHub @LinesOfTime",
-      "approved_at": "2026-11-18T17:04:23.602625+00:00",
+      "approved_at": "2026-12-22T13:32:36.959623+00:00",
       "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
     },
     "legal_notes": [
@@ -5344,6 +5379,41 @@
           "reason": "Независимых испытаний для пересмотра приоритета нет",
           "next_action": "Получить одного человека и его цитаты read-only; сравнить с интерфейсом Gramps Web."
         }
+      },
+      {
+        "discovery_id": "watch:2026-12-22:gramps-project/gramps-web-api:v3.27.2",
+        "date": "2026-12-19",
+        "change": "Gramps Web API: исправления безопасности отчётов и временных границ",
+        "previous_state": "Исправления 3.27.2 не найдены в опубликованном журнале; позиция присутствовала в аудите 20 декабря.",
+        "new_state": "В API 3.27.2 исправлены проблемы безопасности при формировании отчётов и границы временной шкалы при неопределённых датах.",
+        "significance_reason": "Для серверов Gramps Web проверить установленную версию и обновление; в отдельном тесте проверить интервалы приблизительных дат.",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.2"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/gramps-project/gramps-web-api/v3.27.2/LICENSE"
+          }
+        ],
+        "url": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.2",
+        "claims_vs_verified": {
+          "verified": "Получены первоисточники релиза и лицензии на указанном теге.",
+          "author_claims": "Изменения перечислены в релизных заметках. Работоспособность и качество на данных пользователя не проверялись.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Не запускались код и установщики; права на сторонние данные не следуют из лицензии кода. Перед использованием проверить на обезличенной копии."
+        ],
+        "license": "AGPL-3.0-or-later",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/gramps-project/gramps-web-api/v3.27.2/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-22T13:32:36.959623+00:00",
+        "reviewed_content_hash": "135f1cafdfe526efb6a70d0302f3d1566dea744ab0988f06b8926526b34970da"
       }
     ],
     "evaluation": {
@@ -5376,14 +5446,14 @@
     },
     "practical_priority": {
       "project": "gramps-project/gramps-web-api",
-      "reviewed_on": "2026-11-04",
+      "reviewed_on": "2026-12-22",
       "method_version": "2026-11-04",
       "role": "Серверный API",
       "task": "Интегрировать дерево с внешним инструментом",
       "scope": "Данные Gramps, без специальной страны",
       "input_output": "Запрос к тестовому дереву → структурированная запись",
-      "rationale": "Это backend, нужен сервер, авторизация и документация API; README не заменяет проверку контракта.",
-      "pilot": "Получить одного человека и его цитаты read-only; сравнить с интерфейсом Gramps Web.",
+      "rationale": "Документальное обновление не заменяет независимую проверку применимости; прежняя оценка сохранена.",
+      "pilot": "Для серверов Gramps Web проверить установленную версию и обновление; в отдельном тесте проверить интервалы приблизительных дат.",
       "recheck_trigger": "После проверки версии API, авторизации и полноты ответа.",
       "evidence_level": "E1",
       "independent_test": false,
@@ -5394,10 +5464,10 @@
         "https://api.github.com/repos/gramps-project/gramps-web-api/contents/LICENSE?ref=57618907ce0529a893a02207115e3a3db79e0628"
       ],
       "priority": "P2",
-      "previous_priority": "P1",
+      "previous_priority": "P2",
       "review_status": "approved",
-      "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-      "approved_at": "2026-11-04T18:26:40.963239+00:00",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-22T13:32:36.959623+00:00",
       "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
     },
     "legal_notes": [
@@ -25371,6 +25441,78 @@
         }
       ],
       "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "gedkeeper": {
+    "watch_events": [
+      {
+        "discovery_id": "watch:2026-12-22:serg-norseman/gedkeeper:v3.16.0",
+        "date": "2026-12-14",
+        "change": "GEDKeeper 3.16: строгий GEDCOM и экспериментальная синхронизация",
+        "previous_state": "В каталоге описан настольный редактор GEDCOM; релиз v3.16.0 отсутствует в истории.",
+        "new_state": "По релизу добавлен строгий экспорт GEDCOM с координатами мест и экспериментальный инструмент синхронизации GEDCOM.",
+        "significance_reason": "Испытать сохранность координат мест и цитат после экспорта и импорта на вымышленных данных; не применять экспериментальную синхронизацию к рабочему дереву.",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/Serg-Norseman/GEDKeeper/releases/tags/v3.16.0"
+          },
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/Serg-Norseman/GEDKeeper/v3.16.0/LICENSE"
+          }
+        ],
+        "url": "https://api.github.com/repos/Serg-Norseman/GEDKeeper/releases/tags/v3.16.0",
+        "claims_vs_verified": {
+          "verified": "Получены первоисточники релиза и лицензии на указанном теге.",
+          "author_claims": "Изменения перечислены в релизных заметках. Работоспособность и качество на данных пользователя не проверялись.",
+          "independent_testing": "Не проводилось."
+        },
+        "risks": [
+          "Не запускались код и установщики; права на сторонние данные не следуют из лицензии кода. Перед использованием проверить на обезличенной копии."
+        ],
+        "license": "GPL-3.0",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/Serg-Norseman/GEDKeeper/v3.16.0/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-22T13:32:36.959623+00:00",
+        "reviewed_content_hash": "e5be1dab6e296e063c29e2583d4afbdfbd0663b1b8a1ca4db6446950d22b0b87"
+      }
+    ],
+    "practical_priority": {
+      "project": "GEDKeeper",
+      "reviewed_on": "2026-12-22",
+      "method_version": "2026-11-04",
+      "role": "Прикладной инструмент, приложение или конвейер",
+      "task": "Небольшой GEDCOM → настольное ведение родословной",
+      "scope": "Применимость определяется форматом и языком конкретных данных; национальное покрытие здесь не подтверждается.",
+      "input_output": "Небольшой GEDCOM → настольное ведение родословной",
+      "rationale": "Документальное обновление не заменяет независимую проверку применимости; прежняя оценка сохранена.",
+      "pilot": "Испытать сохранность координат мест и цитат после экспорта и импорта на вымышленных данных; не применять экспериментальную синхронизацию к рабочему дереву.",
+      "recheck_trigger": "Проверка указанной пробы, версии, прав доступа и сохранности исходных данных; при расхождениях пересмотреть приоритет.",
+      "evidence_level": "E1",
+      "independent_test": false,
+      "license_review": "document_read",
+      "evidence_file": "data/evidence/priority-2026-11-04/review-GEDKeeper.json",
+      "evidence_sha256": "86bf4bcc4d29617c11ac348aff723c4c8f4214b9586878452e80fb70d3c31a81",
+      "source_urls": [
+        "https://api.github.com/repos/Serg-Norseman/GEDKeeper/contents/README.md?ref=b701a2ec111affcf5e58c4fa70f834d6c94ce5f9",
+        "https://api.github.com/repos/Serg-Norseman/GEDKeeper/contents/LICENSE?ref=b701a2ec111affcf5e58c4fa70f834d6c94ce5f9"
+      ],
+      "priority": "P1",
+      "previous_priority": "P1",
+      "review_status": "approved",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-22T13:32:36.959623+00:00",
+      "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
     },
     "russia_applicability": {
       "rating": "Не оценено",
