@@ -1,0 +1,9 @@
+{
+  "url": "https://api.github.com/repos/Outsourced-Logic-2/open-archive-mcp/releases/tags/v1.3.0",
+  "checked_at": "2026-12-25T09:34:23.401340+00:00",
+  "http_status": 200,
+  "content": "**Full Changelog**",
+  "capture": "Точный краткий фрагмент первоисточника; не полная страница",
+  "response_sha256": "c34f909cbcc5b7bc52e8d72d10ba5ff91b6158aa137cb7e013ef973c63aef0e9",
+  "final_url": "https://api.github.com/repos/Outsourced-Logic-2/open-archive-mcp/releases/tags/v1.3.0"
+}

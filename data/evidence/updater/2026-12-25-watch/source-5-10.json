@@ -1,0 +1,9 @@
+{
+  "url": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.3",
+  "checked_at": "2026-12-25T09:34:43.256474+00:00",
+  "http_status": 200,
+  "content": "Serialize search index writes per tree on PostgreSQL",
+  "capture": "Точный краткий фрагмент первоисточника; не полная страница",
+  "response_sha256": "13cc4690af34bf0cae933e21f4fd3c3124330bae6ce9381aba70c409a2bcef74",
+  "final_url": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.3"
+}

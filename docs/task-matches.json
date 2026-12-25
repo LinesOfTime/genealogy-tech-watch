@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "f2bcd0f87bf486b8fd15fcc7fe36fd1847d8b0a6de4194bcb96e7d4865d7275d",
+  "source_hash": "3b3bdbfea26eda6fc285f89344d8d3009db3e13862b8a4bb5d0f538fa800fd4e",
   "tasks": [
     {
       "id": "transcribe",
@@ -3097,11 +3097,11 @@
         "priority": "P2",
         "previous_priority": "P2",
         "project": "cacack/gedcom-go",
-        "reviewed_on": "2026-12-20",
-        "rationale": "Улучшение сохранности конкретных полей не доказывает полноту двустороннего обмена с другими программами.",
-        "pilot": "Подготовить обезличенный тест round-trip GEDCOM с расширениями цитаты и фиксировать потери.",
+        "reviewed_on": "2026-12-25",
+        "rationale": "Новая документация обосновывает пилот, а не пересмотр практической оценки.",
+        "pilot": "На обезличенном GEDCOM проверить остановку по лимиту, недостижимые записи и учёт цитат.",
         "review_status": "approved",
-        "approved_at": "2026-12-20T17:09:27.034684+00:00",
+        "approved_at": "2026-12-25T09:36:32.264764+00:00",
         "approved_by": "GitHub @LinesOfTime",
         "source_urls": [
           "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
@@ -6028,14 +6028,14 @@
       ],
       "practical_priority": {
         "project": "geiserx/gramps-web-toolkit",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-25",
         "method_version": "2026-11-04",
         "role": "CLI-конвейер",
         "task": "Контролировать подготовку и применение изменений дерева",
         "scope": "Ядро без ограничения страны; spanish-poller и часть загрузчиков — Испания",
         "input_output": "Тестовый JSONL и снимок дерева → dry-run и отчёт проверок",
-        "rationale": "Нужна CLI-среда Python; часть архивов требует учётную запись. Испанские модули не универсальны.",
-        "pilot": "На встроенных вымышленных данных проверить отказ от дубля без --apply; сравнить с ручной проверкой.",
+        "rationale": "Новая документация обосновывает пилот, а не пересмотр практической оценки.",
+        "pilot": "На вымышленной копии и совместимом API проверить конфликт параллельной правки и безопасный отказ без ETag.",
         "recheck_trigger": "После проверки dry-run, совместимости и резервной копии.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -6046,10 +6046,10 @@
           "https://api.github.com/repos/GeiserX/gramps-web-toolkit/contents/LICENSE?ref=01cf2de33c0a926dedf6510a80787f505415b0d8"
         ],
         "priority": "P2",
-        "previous_priority": "Не оценён",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-25T09:36:32.264764+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -6142,14 +6142,14 @@
       ],
       "practical_priority": {
         "project": "geiserx/gramps-web-toolkit",
-        "reviewed_on": "2026-11-04",
+        "reviewed_on": "2026-12-25",
         "method_version": "2026-11-04",
         "role": "CLI-конвейер",
         "task": "Контролировать подготовку и применение изменений дерева",
         "scope": "Ядро без ограничения страны; spanish-poller и часть загрузчиков — Испания",
         "input_output": "Тестовый JSONL и снимок дерева → dry-run и отчёт проверок",
-        "rationale": "Нужна CLI-среда Python; часть архивов требует учётную запись. Испанские модули не универсальны.",
-        "pilot": "На встроенных вымышленных данных проверить отказ от дубля без --apply; сравнить с ручной проверкой.",
+        "rationale": "Новая документация обосновывает пилот, а не пересмотр практической оценки.",
+        "pilot": "На вымышленной копии и совместимом API проверить конфликт параллельной правки и безопасный отказ без ETag.",
         "recheck_trigger": "После проверки dry-run, совместимости и резервной копии.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -6160,10 +6160,10 @@
           "https://api.github.com/repos/GeiserX/gramps-web-toolkit/contents/LICENSE?ref=01cf2de33c0a926dedf6510a80787f505415b0d8"
         ],
         "priority": "P2",
-        "previous_priority": "Не оценён",
+        "previous_priority": "P2",
         "review_status": "approved",
-        "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-        "approved_at": "2026-11-04T18:26:40.963239+00:00",
+        "approved_by": "GitHub @LinesOfTime",
+        "approved_at": "2026-12-25T09:36:32.264764+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -9006,14 +9006,14 @@
       ],
       "practical_priority": {
         "project": "gramps-project/gramps-web-api",
-        "reviewed_on": "2026-12-22",
+        "reviewed_on": "2026-12-25",
         "method_version": "2026-11-04",
         "role": "Серверный API",
         "task": "Интегрировать дерево с внешним инструментом",
         "scope": "Данные Gramps, без специальной страны",
         "input_output": "Запрос к тестовому дереву → структурированная запись",
-        "rationale": "Документальное обновление не заменяет независимую проверку применимости; прежняя оценка сохранена.",
-        "pilot": "Для серверов Gramps Web проверить установленную версию и обновление; в отдельном тесте проверить интервалы приблизительных дат.",
+        "rationale": "Новая документация обосновывает пилот, а не пересмотр практической оценки.",
+        "pilot": "На тестовом дереве проверить параллельную индексацию и актуальность версии API.",
         "recheck_trigger": "После проверки версии API, авторизации и полноты ответа.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -9027,7 +9027,7 @@
         "previous_priority": "P2",
         "review_status": "approved",
         "approved_by": "GitHub @LinesOfTime",
-        "approved_at": "2026-12-22T13:32:36.959623+00:00",
+        "approved_at": "2026-12-25T09:36:32.264764+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -9091,14 +9091,14 @@
       ],
       "practical_priority": {
         "project": "gramps-project/gramps-web-api",
-        "reviewed_on": "2026-12-22",
+        "reviewed_on": "2026-12-25",
         "method_version": "2026-11-04",
         "role": "Серверный API",
         "task": "Интегрировать дерево с внешним инструментом",
         "scope": "Данные Gramps, без специальной страны",
         "input_output": "Запрос к тестовому дереву → структурированная запись",
-        "rationale": "Документальное обновление не заменяет независимую проверку применимости; прежняя оценка сохранена.",
-        "pilot": "Для серверов Gramps Web проверить установленную версию и обновление; в отдельном тесте проверить интервалы приблизительных дат.",
+        "rationale": "Новая документация обосновывает пилот, а не пересмотр практической оценки.",
+        "pilot": "На тестовом дереве проверить параллельную индексацию и актуальность версии API.",
         "recheck_trigger": "После проверки версии API, авторизации и полноты ответа.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -9112,7 +9112,7 @@
         "previous_priority": "P2",
         "review_status": "approved",
         "approved_by": "GitHub @LinesOfTime",
-        "approved_at": "2026-12-22T13:32:36.959623+00:00",
+        "approved_at": "2026-12-25T09:36:32.264764+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -9190,14 +9190,14 @@
       ],
       "practical_priority": {
         "project": "gramps-project/gramps-web-api",
-        "reviewed_on": "2026-12-22",
+        "reviewed_on": "2026-12-25",
         "method_version": "2026-11-04",
         "role": "Серверный API",
         "task": "Интегрировать дерево с внешним инструментом",
         "scope": "Данные Gramps, без специальной страны",
         "input_output": "Запрос к тестовому дереву → структурированная запись",
-        "rationale": "Документальное обновление не заменяет независимую проверку применимости; прежняя оценка сохранена.",
-        "pilot": "Для серверов Gramps Web проверить установленную версию и обновление; в отдельном тесте проверить интервалы приблизительных дат.",
+        "rationale": "Новая документация обосновывает пилот, а не пересмотр практической оценки.",
+        "pilot": "На тестовом дереве проверить параллельную индексацию и актуальность версии API.",
         "recheck_trigger": "После проверки версии API, авторизации и полноты ответа.",
         "evidence_level": "E1",
         "independent_test": false,
@@ -9211,7 +9211,7 @@
         "previous_priority": "P2",
         "review_status": "approved",
         "approved_by": "GitHub @LinesOfTime",
-        "approved_at": "2026-12-22T13:32:36.959623+00:00",
+        "approved_at": "2026-12-25T09:36:32.264764+00:00",
         "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
       },
       "role": {
@@ -22543,6 +22543,166 @@
       "use_case": "Проверка экспорта и точечный разбор проблемных файлов в кабинете без преобразования в другой формат.",
       "license": "MIT (код)",
       "limitations": "Поддержка GEDCOM 5.5.1 и 7 и локальная работа описаны авторами; полнота совместимости и отсутствие передачи данных независимо не проверены.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "research",
+      "project": "outsourced-logic-2/open-archive-mcp",
+      "url": "https://github.com/Outsourced-Logic-2/open-archive-mcp",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "outsourced-logic-2/open-archive-mcp",
+          "field": "components",
+          "excerpt": "Archive Adapter · API/MCP/agent layer · Research Workspace",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "MCP-шлюз архивных каталогов"
+        }
+      },
+      "purpose": "MCP-шлюз для поиска по историческим каталогам и чтения цифровых документов; README версии 1.3.0 указывает 39 адаптеров.",
+      "use_case": "Изучить маршрутизацию адаптеров, явные пробелы покрытия и read-only проверку локаторов на открытом тестовом источнике.",
+      "license": "Apache-2.0 (код)",
+      "limitations": "Поддержка источников и доступ не испытаны; Apache-2.0 относится к коду, а не к записям, сканам и текстам поставщиков. Для доступа и повторного использования нужны отдельные условия.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "agents",
+      "project": "outsourced-logic-2/open-archive-mcp",
+      "url": "https://github.com/Outsourced-Logic-2/open-archive-mcp",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "outsourced-logic-2/open-archive-mcp",
+          "field": "description",
+          "excerpt": "MCP-шлюз для поиска по историческим каталогам и чтения цифровых документов; README версии 1.3.0 указывает 39 адаптеров.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "outsourced-logic-2/open-archive-mcp",
+          "field": "components",
+          "excerpt": "Archive Adapter · API/MCP/agent layer · Research Workspace",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "outsourced-logic-2/open-archive-mcp",
+          "field": "editorial_summary",
+          "excerpt": "MCP-шлюз для поиска по историческим каталогам и чтения цифровых документов; README версии 1.3.0 указывает 39 адаптеров.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "MCP-шлюз архивных каталогов"
+        }
+      },
+      "purpose": "MCP-шлюз для поиска по историческим каталогам и чтения цифровых документов; README версии 1.3.0 указывает 39 адаптеров.",
+      "use_case": "Изучить маршрутизацию адаптеров, явные пробелы покрытия и read-only проверку локаторов на открытом тестовом источнике.",
+      "license": "Apache-2.0 (код)",
+      "limitations": "Поддержка источников и доступ не испытаны; Apache-2.0 относится к коду, а не к записям, сканам и текстам поставщиков. Для доступа и повторного использования нужны отдельные условия.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "research",
+      "project": "mattprusak/autoresearch-genealogy",
+      "url": "https://github.com/mattprusak/autoresearch-genealogy",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "mattprusak/autoresearch-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательские шаблоны и локальные GEDCOM-инструменты"
+        }
+      },
+      "purpose": "Методический набор для исследования родословных с шаблонами журналов и локальными инструментами проверки GEDCOM, выявления пробелов и построения представления.",
+      "use_case": "Сравнить на вымышленном дереве выявление слабых звеньев родства, журнал пробелов и проверку источников без записи в базу.",
+      "license": "MIT (код)",
+      "limitations": "Методика и команды не испытаны; при использовании облачного агента не передавать данные живущих лиц или ДНК. Лицензия инструментария не относится к исходным документам.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "mattprusak/autoresearch-genealogy",
+      "url": "https://github.com/mattprusak/autoresearch-genealogy",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "mattprusak/autoresearch-genealogy",
+          "field": "description",
+          "excerpt": "Методический набор для исследования родословных с шаблонами журналов и локальными инструментами проверки GEDCOM, выявления пробелов и построения представления.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "mattprusak/autoresearch-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "mattprusak/autoresearch-genealogy",
+          "field": "editorial_summary",
+          "excerpt": "Методический набор для исследования родословных с шаблонами журналов и локальными инструментами проверки GEDCOM, выявления пробелов и построения представления.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Исследовательские шаблоны и локальные GEDCOM-инструменты"
+        }
+      },
+      "purpose": "Методический набор для исследования родословных с шаблонами журналов и локальными инструментами проверки GEDCOM, выявления пробелов и построения представления.",
+      "use_case": "Сравнить на вымышленном дереве выявление слабых звеньев родства, журнал пробелов и проверку источников без записи в базу.",
+      "license": "MIT (код)",
+      "limitations": "Методика и команды не испытаны; при использовании облачного агента не передавать данные живущих лиц или ДНК. Лицензия инструментария не относится к исходным документам.",
       "test_status": "Не тестировалось",
       "russia_applicability": "Не оценено",
       "usage_context": null,

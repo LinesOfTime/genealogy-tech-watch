@@ -1,0 +1,9 @@
+{
+  "url": "https://api.github.com/repos/cacack/gedcom-go/releases/tags/v3.29.0",
+  "checked_at": "2026-12-25T09:34:31.807249+00:00",
+  "http_status": 200,
+  "content": "add DecodeOptions.MaxValues to bound typed values\nreport records the rest of the file cannot reach\ncount name, event and attribute citations as sourced",
+  "capture": "Точный краткий фрагмент первоисточника; не полная страница",
+  "response_sha256": "ae41802b58c7313a38eb76f5f9c4ae045397eeda1873e531b46b315aa3b47354",
+  "final_url": "https://api.github.com/repos/cacack/gedcom-go/releases/tags/v3.29.0"
+}
