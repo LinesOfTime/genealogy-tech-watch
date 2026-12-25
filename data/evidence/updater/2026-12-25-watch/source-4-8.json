@@ -1,0 +1,9 @@
+{
+  "url": "https://api.github.com/repos/GeiserX/gramps-web-toolkit/releases/tags/v1.11.0",
+  "checked_at": "2026-12-25T09:34:38.936678+00:00",
+  "http_status": 200,
+  "content": "now ends with status `conflict` (HTTP 412) and is not retried\na pre-write `GET` with no `ETag` falls back to an unconditional `PUT`",
+  "capture": "Точный краткий фрагмент первоисточника; не полная страница",
+  "response_sha256": "be275bebecc17b4f74ede9936e816e440e0fabe5c7df25ed234265503ca60909",
+  "final_url": "https://api.github.com/repos/GeiserX/gramps-web-toolkit/releases/tags/v1.11.0"
+}

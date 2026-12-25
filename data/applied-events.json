@@ -130,5 +130,10 @@
   "gtw-audit:2026-12-20:lavich-domorium": "2da4540f814e0b4af7b6e40a3dcccd38552c93b28569062206a57fbbb0d20af4",
   "watch:2026-12-22:gramps-project/gramps-web:v26.12.1": "5493370c4666c6703b98d8a36bac37660c4114697c52c68a23f2a3af7135abf8",
   "watch:2026-12-22:gramps-project/gramps-web-api:v3.27.2": "135f1cafdfe526efb6a70d0302f3d1566dea744ab0988f06b8926526b34970da",
-  "watch:2026-12-22:serg-norseman/gedkeeper:v3.16.0": "e5be1dab6e296e063c29e2583d4afbdfbd0663b1b8a1ca4db6446950d22b0b87"
+  "watch:2026-12-22:serg-norseman/gedkeeper:v3.16.0": "e5be1dab6e296e063c29e2583d4afbdfbd0663b1b8a1ca4db6446950d22b0b87",
+  "watch:2026-12-25:outsourced-logic-2/open-archive-mcp:v1.3.0": "3d569623a1a0140c7ddfc2b125c85c5c3cea7d1a84467c49ebd070df30d84d02",
+  "watch:2026-12-25:mattprusak/autoresearch-genealogy:main-4d399bcf1b7a": "c4838ace00424969145bed9d22db88f336f6733f3ff863e780d8fc30d9e55761",
+  "watch:2026-12-25:cacack/gedcom-go:v3.29.0": "2a512f8ea7d0fee8a45b4a118e471c4ca65e02891dbd358046b7f87d2dbda00c",
+  "watch:2026-12-25:geiserx/gramps-web-toolkit:v1.11.0": "02a975bb6df929cb40cfe075b8e792bac225f7cd3e3328e7864ba1f3e2afb1e6",
+  "watch:2026-12-25:gramps-project/gramps-web-api:v3.27.3": "594476f233e04bc1d022ea5de9d1db4776485e1c0ef0493a6dacde152e29fc87"
 }

@@ -5414,6 +5414,41 @@
         "reviewer": "GitHub @LinesOfTime",
         "reviewed_at": "2026-12-22T13:32:36.959623+00:00",
         "reviewed_content_hash": "135f1cafdfe526efb6a70d0302f3d1566dea744ab0988f06b8926526b34970da"
+      },
+      {
+        "discovery_id": "watch:2026-12-25:gramps-project/gramps-web-api:v3.27.3",
+        "date": "2026-12-22",
+        "change": "Gramps Web API 3.27.3: согласованность записи поискового индекса",
+        "previous_state": "Карточка обновлена до 3.27.2 в PR 82.",
+        "new_state": "По заметкам релиза запись индекса поиска в PostgreSQL сериализована для каждого дерева; также внесено исправление безопасности.",
+        "significance_reason": "На тестовом дереве проверить параллельную индексацию и актуальность версии API.",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.3"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/gramps-project/gramps-web-api/v3.27.3/LICENSE"
+          }
+        ],
+        "url": "https://api.github.com/repos/gramps-project/gramps-web-api/releases/tags/v3.27.3",
+        "claims_vs_verified": {
+          "verified": "Успешно получены закреплённые первоисточники и текст лицензии; сверены каталог, исследования, дайджест и журнал.",
+          "author_claims": "Описание возможностей основано на первоисточнике автора, без проверки исполнения.",
+          "independent_testing": "Не проводилось; код, модели и данные не запускались."
+        },
+        "risks": [
+          "Надёжность индекса под нагрузкой не измерена; сведения о безопасности не заменяют аудит."
+        ],
+        "license": "AGPL-3.0-or-later",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/gramps-project/gramps-web-api/v3.27.3/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-25T09:36:32.264764+00:00",
+        "reviewed_content_hash": "594476f233e04bc1d022ea5de9d1db4776485e1c0ef0493a6dacde152e29fc87"
       }
     ],
     "evaluation": {
@@ -5446,14 +5481,14 @@
     },
     "practical_priority": {
       "project": "gramps-project/gramps-web-api",
-      "reviewed_on": "2026-12-22",
+      "reviewed_on": "2026-12-25",
       "method_version": "2026-11-04",
       "role": "Серверный API",
       "task": "Интегрировать дерево с внешним инструментом",
       "scope": "Данные Gramps, без специальной страны",
       "input_output": "Запрос к тестовому дереву → структурированная запись",
-      "rationale": "Документальное обновление не заменяет независимую проверку применимости; прежняя оценка сохранена.",
-      "pilot": "Для серверов Gramps Web проверить установленную версию и обновление; в отдельном тесте проверить интервалы приблизительных дат.",
+      "rationale": "Новая документация обосновывает пилот, а не пересмотр практической оценки.",
+      "pilot": "На тестовом дереве проверить параллельную индексацию и актуальность версии API.",
       "recheck_trigger": "После проверки версии API, авторизации и полноты ответа.",
       "evidence_level": "E1",
       "independent_test": false,
@@ -5467,7 +5502,7 @@
       "previous_priority": "P2",
       "review_status": "approved",
       "approved_by": "GitHub @LinesOfTime",
-      "approved_at": "2026-12-22T13:32:36.959623+00:00",
+      "approved_at": "2026-12-25T09:36:32.264764+00:00",
       "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
     },
     "legal_notes": [
@@ -15864,6 +15899,41 @@
         "reviewer": "Пользователь LinesOfTime: явное утверждение всего пакета в чате 2026-11-04",
         "reviewed_at": "2026-11-04T13:37:19.941586+00:00",
         "reviewed_content_hash": "f10abd01958a7f3cbfa91e7ba494b556013863bf7b6837e51fc86c3ef5f2c71f"
+      },
+      {
+        "discovery_id": "watch:2026-12-25:geiserx/gramps-web-toolkit:v1.11.0",
+        "date": "2026-12-23",
+        "change": "Gramps Web Toolkit 1.11: защита от конкурентного перезаписывания",
+        "previous_state": "История карточки до 1.1.0; релиз 1.11.0 отсутствует.",
+        "new_state": "При наличии ETag в последнем чтении конфликт записи между чтением и обновлением останавливается; без ETag остаётся безусловный PUT.",
+        "significance_reason": "На вымышленной копии и совместимом API проверить конфликт параллельной правки и безопасный отказ без ETag.",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/GeiserX/gramps-web-toolkit/releases/tags/v1.11.0"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/GeiserX/gramps-web-toolkit/v1.11.0/LICENSE"
+          }
+        ],
+        "url": "https://api.github.com/repos/GeiserX/gramps-web-toolkit/releases/tags/v1.11.0",
+        "claims_vs_verified": {
+          "verified": "Успешно получены закреплённые первоисточники и текст лицензии; сверены каталог, исследования, дайджест и журнал.",
+          "author_claims": "Описание возможностей основано на первоисточнике автора, без проверки исполнения.",
+          "independent_testing": "Не проводилось; код, модели и данные не запускались."
+        },
+        "risks": [
+          "Без ETag возможно безусловное обновление; не применять к рабочему дереву без испытания."
+        ],
+        "license": "GPL-3.0-or-later",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/GeiserX/gramps-web-toolkit/v1.11.0/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-25T09:36:32.264764+00:00",
+        "reviewed_content_hash": "02a975bb6df929cb40cfe075b8e792bac225f7cd3e3328e7864ba1f3e2afb1e6"
       }
     ],
     "russia_applicability": {
@@ -15894,14 +15964,14 @@
     },
     "practical_priority": {
       "project": "geiserx/gramps-web-toolkit",
-      "reviewed_on": "2026-11-04",
+      "reviewed_on": "2026-12-25",
       "method_version": "2026-11-04",
       "role": "CLI-конвейер",
       "task": "Контролировать подготовку и применение изменений дерева",
       "scope": "Ядро без ограничения страны; spanish-poller и часть загрузчиков — Испания",
       "input_output": "Тестовый JSONL и снимок дерева → dry-run и отчёт проверок",
-      "rationale": "Нужна CLI-среда Python; часть архивов требует учётную запись. Испанские модули не универсальны.",
-      "pilot": "На встроенных вымышленных данных проверить отказ от дубля без --apply; сравнить с ручной проверкой.",
+      "rationale": "Новая документация обосновывает пилот, а не пересмотр практической оценки.",
+      "pilot": "На вымышленной копии и совместимом API проверить конфликт параллельной правки и безопасный отказ без ETag.",
       "recheck_trigger": "После проверки dry-run, совместимости и резервной копии.",
       "evidence_level": "E1",
       "independent_test": false,
@@ -15912,10 +15982,10 @@
         "https://api.github.com/repos/GeiserX/gramps-web-toolkit/contents/LICENSE?ref=01cf2de33c0a926dedf6510a80787f505415b0d8"
       ],
       "priority": "P2",
-      "previous_priority": "Не оценён",
+      "previous_priority": "P2",
       "review_status": "approved",
-      "approved_by": "Пользователь LinesOfTime: публикация показанной полной переоценки",
-      "approved_at": "2026-11-04T18:26:40.963239+00:00",
+      "approved_by": "GitHub @LinesOfTime",
+      "approved_at": "2026-12-25T09:36:32.264764+00:00",
       "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
     },
     "legal_notes": [
@@ -20120,6 +20190,41 @@
         "reviewer": "GitHub @LinesOfTime",
         "reviewed_at": "2026-12-20T17:09:27.034684+00:00",
         "reviewed_content_hash": "843af5d17e75925d16350cc29a347fd0066e7dd8a6bdd7246d16110423c3eb76"
+      },
+      {
+        "discovery_id": "watch:2026-12-25:cacack/gedcom-go:v3.29.0",
+        "date": "2026-12-24",
+        "change": "gedcom-go 3.29: ограничения декодирования и расширение валидации",
+        "previous_state": "В каталоге зафиксирован 3.27.0; 3.29.0 не отражён.",
+        "new_state": "Релиз добавляет ограничение количества типизированных значений при декодировании и проверку недостижимых записей; учитывает цитаты имён, событий и атрибутов.",
+        "significance_reason": "На обезличенном GEDCOM проверить остановку по лимиту, недостижимые записи и учёт цитат.",
+        "source_urls": [
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/cacack/gedcom-go/releases/tags/v3.29.0"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/cacack/gedcom-go/v3.29.0/LICENSE"
+          }
+        ],
+        "url": "https://api.github.com/repos/cacack/gedcom-go/releases/tags/v3.29.0",
+        "claims_vs_verified": {
+          "verified": "Успешно получены закреплённые первоисточники и текст лицензии; сверены каталог, исследования, дайджест и журнал.",
+          "author_claims": "Описание возможностей основано на первоисточнике автора, без проверки исполнения.",
+          "independent_testing": "Не проводилось; код, модели и данные не запускались."
+        },
+        "risks": [
+          "Структурная проверка не доказывает историческую идентичность."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/cacack/gedcom-go/v3.29.0/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-25T09:36:32.264764+00:00",
+        "reviewed_content_hash": "2a512f8ea7d0fee8a45b4a118e471c4ca65e02891dbd358046b7f87d2dbda00c"
       }
     ],
     "editorial_summary": "Библиотека Go для работы с GEDCOM",
@@ -20159,11 +20264,11 @@
       "priority": "P2",
       "previous_priority": "P2",
       "project": "cacack/gedcom-go",
-      "reviewed_on": "2026-12-20",
-      "rationale": "Улучшение сохранности конкретных полей не доказывает полноту двустороннего обмена с другими программами.",
-      "pilot": "Подготовить обезличенный тест round-trip GEDCOM с расширениями цитаты и фиксировать потери.",
+      "reviewed_on": "2026-12-25",
+      "rationale": "Новая документация обосновывает пилот, а не пересмотр практической оценки.",
+      "pilot": "На обезличенном GEDCOM проверить остановку по лимиту, недостижимые записи и учёт цитат.",
       "review_status": "approved",
-      "approved_at": "2026-12-20T17:09:27.034684+00:00",
+      "approved_at": "2026-12-25T09:36:32.264764+00:00",
       "approved_by": "GitHub @LinesOfTime",
       "source_urls": [
         "https://github.com/cacack/gedcom-go/releases/tag/v3.27.0",
@@ -25513,6 +25618,158 @@
       "approved_by": "GitHub @LinesOfTime",
       "approved_at": "2026-12-22T13:32:36.959623+00:00",
       "approval_package_hash": "7c1ec4121fcec3631b5b42a4219c13aecdc9bcd50e9aadaa28e72d2f3d4ba6e3"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "outsourced-logic-2/open-archive-mcp": {
+    "watch_events": [
+      {
+        "discovery_id": "watch:2026-12-25:outsourced-logic-2/open-archive-mcp:v1.3.0",
+        "date": "2026-12-22",
+        "change": "MCP-шлюз для поиска по историческим каталогам и чтения цифровых документов; README версии 1.3.0 указывает 39 адаптеров.",
+        "previous_state": "Отсутствует в каталоге и журнале.",
+        "new_state": "MCP-шлюз для поиска по историческим каталогам и чтения цифровых документов; README версии 1.3.0 указывает 39 адаптеров.",
+        "significance_reason": "Изучить маршрутизацию адаптеров, явные пробелы покрытия и read-only проверку локаторов на открытом тестовом источнике.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/Outsourced-Logic-2/open-archive-mcp/v1.3.0/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/Outsourced-Logic-2/open-archive-mcp/v1.3.0/LICENSE"
+          },
+          {
+            "type": "release",
+            "url": "https://api.github.com/repos/Outsourced-Logic-2/open-archive-mcp/releases/tags/v1.3.0"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/Outsourced-Logic-2/open-archive-mcp/v1.3.0/README.md",
+        "claims_vs_verified": {
+          "verified": "Успешно получены закреплённые первоисточники и текст лицензии; сверены каталог, исследования, дайджест и журнал.",
+          "author_claims": "Описание возможностей основано на первоисточнике автора, без проверки исполнения.",
+          "independent_testing": "Не проводилось; код, модели и данные не запускались."
+        },
+        "risks": [
+          "Поддержка источников и доступ не испытаны; Apache-2.0 относится к коду, а не к записям, сканам и текстам поставщиков. Для доступа и повторного использования нужны отдельные условия."
+        ],
+        "license": "Apache-2.0 (код)",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/Outsourced-Logic-2/open-archive-mcp/v1.3.0/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-25T09:36:32.264764+00:00",
+        "reviewed_content_hash": "3d569623a1a0140c7ddfc2b125c85c5c3cea7d1a84467c49ebd070df30d84d02"
+      }
+    ],
+    "editorial_summary": "MCP-шлюз для поиска по историческим каталогам и чтения цифровых документов; README версии 1.3.0 указывает 39 адаптеров.",
+    "editorial_use_case": "Изучить маршрутизацию адаптеров, явные пробелы покрытия и read-only проверку локаторов на открытом тестовом источнике.",
+    "editorial_limitations": "Поддержка источников и доступ не испытаны; Apache-2.0 относится к коду, а не к записям, сканам и текстам поставщиков. Для доступа и повторного использования нужны отдельные условия.",
+    "project_type": "MCP-шлюз архивных каталогов",
+    "license": "Apache-2.0 (код)",
+    "license_evidence": "https://raw.githubusercontent.com/Outsourced-Logic-2/open-archive-mcp/v1.3.0/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-25",
+    "source_evidence": "https://raw.githubusercontent.com/Outsourced-Logic-2/open-archive-mcp/v1.3.0/README.md",
+    "maturity": "Релиз v1.3.0 опубликован; заявленные адаптеры независимо не испытаны.",
+    "profile_provenance": {
+      "discovery_id": "watch:2026-12-25:outsourced-logic-2/open-archive-mcp:v1.3.0",
+      "reviewed_content_hash": "3d569623a1a0140c7ddfc2b125c85c5c3cea7d1a84467c49ebd070df30d84d02",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/Outsourced-Logic-2/open-archive-mcp/v1.3.0/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/Outsourced-Logic-2/open-archive-mcp/v1.3.0/LICENSE"
+        },
+        {
+          "type": "release",
+          "url": "https://api.github.com/repos/Outsourced-Logic-2/open-archive-mcp/releases/tags/v1.3.0"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
+    },
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    }
+  },
+  "mattprusak/autoresearch-genealogy": {
+    "watch_events": [
+      {
+        "discovery_id": "watch:2026-12-25:mattprusak/autoresearch-genealogy:main-4d399bcf1b7a",
+        "date": "2026-12-24",
+        "change": "Методический набор для исследования родословных с шаблонами журналов и локальными инструментами проверки GEDCOM, выявления пробелов и построения представления.",
+        "previous_state": "Отсутствует в каталоге; ранее созданный проект обнаружен при текущем проходе.",
+        "new_state": "Методический набор для исследования родословных с шаблонами журналов и локальными инструментами проверки GEDCOM, выявления пробелов и построения представления.",
+        "significance_reason": "Сравнить на вымышленном дереве выявление слабых звеньев родства, журнал пробелов и проверку источников без записи в базу.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/mattprusak/autoresearch-genealogy/4d399bcf1b7a5712182772bdfc77af60b8313f33/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/mattprusak/autoresearch-genealogy/4d399bcf1b7a5712182772bdfc77af60b8313f33/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/mattprusak/autoresearch-genealogy/4d399bcf1b7a5712182772bdfc77af60b8313f33/README.md",
+        "claims_vs_verified": {
+          "verified": "Успешно получены закреплённые первоисточники и текст лицензии; сверены каталог, исследования, дайджест и журнал.",
+          "author_claims": "Описание возможностей основано на первоисточнике автора, без проверки исполнения.",
+          "independent_testing": "Не проводилось; код, модели и данные не запускались."
+        },
+        "risks": [
+          "Методика и команды не испытаны; при использовании облачного агента не передавать данные живущих лиц или ДНК. Лицензия инструментария не относится к исходным документам."
+        ],
+        "license": "MIT (код)",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/mattprusak/autoresearch-genealogy/4d399bcf1b7a5712182772bdfc77af60b8313f33/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-25T09:36:32.264764+00:00",
+        "reviewed_content_hash": "c4838ace00424969145bed9d22db88f336f6733f3ff863e780d8fc30d9e55761"
+      }
+    ],
+    "editorial_summary": "Методический набор для исследования родословных с шаблонами журналов и локальными инструментами проверки GEDCOM, выявления пробелов и построения представления.",
+    "editorial_use_case": "Сравнить на вымышленном дереве выявление слабых звеньев родства, журнал пробелов и проверку источников без записи в базу.",
+    "editorial_limitations": "Методика и команды не испытаны; при использовании облачного агента не передавать данные живущих лиц или ДНК. Лицензия инструментария не относится к исходным документам.",
+    "project_type": "Исследовательские шаблоны и локальные GEDCOM-инструменты",
+    "license": "MIT (код)",
+    "license_evidence": "https://raw.githubusercontent.com/mattprusak/autoresearch-genealogy/4d399bcf1b7a5712182772bdfc77af60b8313f33/LICENSE",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "test_status": "Не тестировалось",
+    "verification_basis": "Редакционная проверка источников события; см. историю",
+    "verification_date": "2026-12-25",
+    "source_evidence": "https://raw.githubusercontent.com/mattprusak/autoresearch-genealogy/4d399bcf1b7a5712182772bdfc77af60b8313f33/README.md",
+    "maturity": "Документация и исходный код на закреплённом коммите; релизный тег не установлен.",
+    "profile_provenance": {
+      "discovery_id": "watch:2026-12-25:mattprusak/autoresearch-genealogy:main-4d399bcf1b7a",
+      "reviewed_content_hash": "c4838ace00424969145bed9d22db88f336f6733f3ff863e780d8fc30d9e55761",
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/mattprusak/autoresearch-genealogy/4d399bcf1b7a5712182772bdfc77af60b8313f33/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/mattprusak/autoresearch-genealogy/4d399bcf1b7a5712182772bdfc77af60b8313f33/LICENSE"
+        }
+      ],
+      "basis": "Начальный редакционный профиль по первоисточникам; не независимое испытание"
     },
     "russia_applicability": {
       "rating": "Не оценено",

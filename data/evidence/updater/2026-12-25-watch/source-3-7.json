@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/cacack/gedcom-go/v3.29.0/LICENSE",
+  "checked_at": "2026-12-25T09:34:34.903205+00:00",
+  "http_status": 200,
+  "content": "MIT License\nPermission is hereby granted",
+  "capture": "Точный краткий фрагмент первоисточника; не полная страница",
+  "response_sha256": "4c1fe9731d16ad708cb120f8bcd5fc7f45c7da81543dbcc9cb38324033ccce2f",
+  "final_url": "https://raw.githubusercontent.com/cacack/gedcom-go/v3.29.0/LICENSE"
+}
