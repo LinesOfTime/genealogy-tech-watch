@@ -2,10 +2,10 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 260,
+    "total": 263,
     "priorities": {
-      "P3": 5,
-      "P2": 105,
+      "P3": 6,
+      "P2": 107,
       "P1": 102,
       "Не оценён": 48
     },
@@ -13,7 +13,7 @@
       "reference_issue": 5,
       "missing": 33,
       "changed": 0,
-      "triaged": 42,
+      "triaged": 45,
       "proposed": 0,
       "approved": 0,
       "practical_approved": 180
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 85,
+    "missing_evaluations": 88,
     "independent_reports": 0
   },
   "states": {
@@ -25821,6 +25821,179 @@
       "integration_effort": null,
       "reviewed_at": null,
       "latest_source_review": "2026-12-25",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "kravtsovd/agentic-genealogy",
+      "url": "https://github.com/kravtsovd/agentic-genealogy",
+      "legacy_priority": "P2",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-29",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-29T09:37:59.488693+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/README.md",
+              "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/03-evidence-and-coverage.md",
+              "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/05-privacy.md",
+              "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "reference",
+        "label": "Спецификации и методики",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Методика / форматы доказательных исследований"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-29",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "origins-project/origins",
+      "url": "https://github.com/origins-project/origins",
+      "legacy_priority": "P2",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-29",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-29T09:37:59.488693+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/README.md",
+              "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогическое ПО / текстовая модель и версионирование"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-29",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "iand/gdate",
+      "url": "https://github.com/iand/gdate",
+      "legacy_priority": "P3",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2026-12-29",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2026-12-29T09:37:59.488693+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/README.md",
+              "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/UNLICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека / генеалогические даты"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2026-12-29",
       "rationale": "Обоснование оценки отсутствует.",
       "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
       "source_urls": [],

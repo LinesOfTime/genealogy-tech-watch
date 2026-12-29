@@ -45533,5 +45533,391 @@
       "evidence_level": null,
       "assessment_sources": []
     }
+  },
+  {
+    "name": "kravtsovd/agentic-genealogy",
+    "url": "https://github.com/kravtsovd/agentic-genealogy",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Методика и форматы для генеалогических исследовательских агентов: раздельные документированные и предположительные выводы, охват источника, независимость доказательств и журнал изменений.",
+    "use_case": "Для исследовательского кабинета: проверить совместимость статусов, группы происхождения свидетельств и полноту просмотренных архивных страниц с собственным доказательным досье.",
+    "limitations": "Методический репозиторий, не готовая исследовательская система. Авторские примеры и заявления не являются независимым испытанием; внешние семейные материалы не проверялись и не включаются.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P2",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-25",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:kravtsovd/agentic-genealogy:a2a1d006fc7bdd021f5628303d24ea0aa382d0ef",
+        "date": "2026-12-25",
+        "change": "Методика агентного генеалогического исследования с форматом реестра, журналом проверок, явным статусом доказательства и охватом просмотренного источника.",
+        "previous_state": "На дату проверки отдельной карточки и события в main не найдено.",
+        "new_state": "Методика агентного генеалогического исследования с форматом реестра, журналом проверок, явным статусом доказательства и охватом просмотренного источника.",
+        "significance_reason": "Сопоставить с Autoresearch Genealogy: журнал охвата и групп независимости конкретизирует требования доказательного слоя; не дублирует готовый интерфейс или движок.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/03-evidence-and-coverage.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/05-privacy.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены доступная закреплённая документация, текст лицензии и отсутствие карточки, исследования, события и дубля в main.",
+          "author_claims": "Функциональность и зрелость описаны на основании документации автора; отсутствие ошибок и точность не подтверждены.",
+          "independent_testing": "Не проводилось; код, модели и данные не запускались."
+        },
+        "risks": [
+          "Методический репозиторий, не готовая исследовательская система. Авторские примеры и заявления не являются независимым испытанием; внешние семейные материалы не проверялись и не включаются."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-29T09:37:59.488693+00:00",
+        "reviewed_content_hash": "3d6709ccfa32abb70d4fc46f6c4cfe2eec99e6950c259ce0450e6bca053ceac2"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Research Workspace",
+      "provenance/evidence",
+      "API/MCP/agent layer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Методика агентного генеалогического исследования с форматом реестра, журналом проверок, явным статусом доказательства и охватом просмотренного источника.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/03-evidence-and-coverage.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/05-privacy.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/LICENSE"
+        }
+      ],
+      "discovery_id": "github:kravtsovd/agentic-genealogy:a2a1d006fc7bdd021f5628303d24ea0aa382d0ef",
+      "reviewed_content_hash": "3d6709ccfa32abb70d4fc46f6c4cfe2eec99e6950c259ce0450e6bca053ceac2",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Методика / форматы доказательных исследований",
+    "preliminary_priority": "P2",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-29",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-29T09:37:59.488693+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/README.md",
+            "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/03-evidence-and-coverage.md",
+            "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/05-privacy.md",
+            "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "origins-project/origins",
+    "url": "https://github.com/origins-project/origins",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Текстовая модель семейного дерева: Markdown с YAML для персон, семей, мест, источников и гипотез; Git для истории правок. Заявлены импорт GEDCOM и Gramps, проверка противоречий.",
+    "use_case": "Изучить взаимосвязь источника, гипотезы и истории правок; проверить импорт и сохранность исходных фактов на искусственном наборе, не на рабочем дереве.",
+    "limitations": "По документации alpha; форматы могут меняться, реальные исследования испытаны ограниченно. Не публиковать семейный корпус или чувствительные файлы в Git без отдельной политики доступа.",
+    "license": "Apache-2.0",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P2",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-10-21",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:origins-project/origins:d489b3d8be78ff4fd43bbf10bf6b236728103ead",
+        "date": "2026-10-21",
+        "change": "Origins хранит генеалогические объекты и гипотезы в текстовых файлах Git с историей изменений.",
+        "previous_state": "На дату проверки отдельной карточки и события в main не найдено.",
+        "new_state": "Origins хранит генеалогические объекты и гипотезы в текстовых файлах Git с историей изменений.",
+        "significance_reason": "Независимая ретроспективная находка: версионирование исследовательских сущностей как читаемых файлов дополняет GEDCOM-ориентированные инструменты.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены доступная закреплённая документация, текст лицензии и отсутствие карточки, исследования, события и дубля в main.",
+          "author_claims": "Функциональность и зрелость описаны на основании документации автора; отсутствие ошибок и точность не подтверждены.",
+          "independent_testing": "Не проводилось; код, модели и данные не запускались."
+        },
+        "risks": [
+          "По документации alpha; форматы могут меняться, реальные исследования испытаны ограниченно. Не публиковать семейный корпус или чувствительные файлы в Git без отдельной политики доступа."
+        ],
+        "license": "Apache-2.0",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-29T09:37:59.488693+00:00",
+        "reviewed_content_hash": "db6e205e90739ea0d6ffb6f4b3bc6cdc4bea1199777913e43132a4ea527be26d"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Research Workspace",
+      "provenance/evidence",
+      "GEDCOM/data model"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Origins хранит генеалогические объекты и гипотезы в текстовых файлах Git с историей изменений.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/LICENSE"
+        }
+      ],
+      "discovery_id": "github:origins-project/origins:d489b3d8be78ff4fd43bbf10bf6b236728103ead",
+      "reviewed_content_hash": "db6e205e90739ea0d6ffb6f4b3bc6cdc4bea1199777913e43132a4ea527be26d",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Генеалогическое ПО / текстовая модель и версионирование",
+    "preliminary_priority": "P2",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-29",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-29T09:37:59.488693+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/README.md",
+            "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "iand/gdate",
+    "url": "https://github.com/iand/gdate",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Парсинг и упорядочивание генеалогических дат с явными типами для точного, годового, приблизительного и неизвестного значения.",
+    "use_case": "Сопоставить модель неопределённости дат с требованиями кабинета, проверить интервалы и исторические календари на искусственных тестах; переносить принцип, не готовые выводы.",
+    "limitations": "Библиотека на Go; применимость к русским источникам, старому и новому стилю и GEDCOM round-trip отдельно проверяется. Независимый запуск не проводился.",
+    "license": "Unlicense",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P3",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2022-09-20",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:iand/gdate:b65700e918b86592ef89af0be92a7b1a06f9d985",
+        "date": "2022-09-20",
+        "change": "gdate — Go-библиотека разбора и упорядочивания генеалогических дат, включая неполные и приблизительные значения.",
+        "previous_state": "На дату проверки отдельной карточки и события в main не найдено.",
+        "new_state": "gdate — Go-библиотека разбора и упорядочивания генеалогических дат, включая неполные и приблизительные значения.",
+        "significance_reason": "Неопределённые даты важны для предотвращения ошибочных выводов о хронологии. Старый кандидат из ревизии 20 декабря после проверки первоисточника.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/UNLICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены доступная закреплённая документация, текст лицензии и отсутствие карточки, исследования, события и дубля в main.",
+          "author_claims": "Функциональность и зрелость описаны на основании документации автора; отсутствие ошибок и точность не подтверждены.",
+          "independent_testing": "Не проводилось; код, модели и данные не запускались."
+        },
+        "risks": [
+          "Библиотека на Go; применимость к русским источникам, старому и новому стилю и GEDCOM round-trip отдельно проверяется. Независимый запуск не проводился."
+        ],
+        "license": "Unlicense",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/UNLICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-29T09:37:59.488693+00:00",
+        "reviewed_content_hash": "d52c005a645dd60256961b92c746bd267b5654e37a436338bcd912680c7df457"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "GEDCOM/data model",
+      "Person Resolver"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "gdate — Go-библиотека разбора и упорядочивания генеалогических дат, включая неполные и приблизительные значения.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/UNLICENSE"
+        }
+      ],
+      "discovery_id": "github:iand/gdate:b65700e918b86592ef89af0be92a7b1a06f9d985",
+      "reviewed_content_hash": "d52c005a645dd60256961b92c746bd267b5654e37a436338bcd912680c7df457",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Библиотека / генеалогические даты",
+    "preliminary_priority": "P3",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2026-12-29",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2026-12-29T09:37:59.488693+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/README.md",
+            "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/UNLICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   }
 ]

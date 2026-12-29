@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "3b3bdbfea26eda6fc285f89344d8d3009db3e13862b8a4bb5d0f538fa800fd4e",
+  "source_hash": "c886796e7684a67831f56be506871d506538698e9c58edecb9adbd2d455e784c",
   "tasks": [
     {
       "id": "transcribe",
@@ -22703,6 +22703,274 @@
       "use_case": "Сравнить на вымышленном дереве выявление слабых звеньев родства, журнал пробелов и проверку источников без записи в базу.",
       "license": "MIT (код)",
       "limitations": "Методика и команды не испытаны; при использовании облачного агента не передавать данные живущих лиц или ДНК. Лицензия инструментария не относится к исходным документам.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "research",
+      "project": "kravtsovd/agentic-genealogy",
+      "url": "https://github.com/kravtsovd/agentic-genealogy",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "kravtsovd/agentic-genealogy",
+          "field": "description",
+          "excerpt": "Методика и форматы для генеалогических исследовательских агентов: раздельные документированные и предположительные выводы, охват источника, независимость доказательств и журнал изменений.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "kravtsovd/agentic-genealogy",
+          "field": "use_case",
+          "excerpt": "Для исследовательского кабинета: проверить совместимость статусов, группы происхождения свидетельств и полноту просмотренных архивных страниц с собственным доказательным досье.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "kravtsovd/agentic-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "kravtsovd/agentic-genealogy",
+          "field": "editorial_summary",
+          "excerpt": "Методика и форматы для генеалогических исследовательских агентов: раздельные документированные и предположительные выводы, охват источника, независимость доказательств и журнал изменений.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "kravtsovd/agentic-genealogy",
+          "field": "editorial_use_case",
+          "excerpt": "Для исследовательского кабинета: проверить совместимость статусов, группы происхождения свидетельств и полноту просмотренных архивных страниц с собственным доказательным досье.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "reference",
+        "label": "Спецификации и методики",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Методика / форматы доказательных исследований"
+        }
+      },
+      "purpose": "Методика и форматы для генеалогических исследовательских агентов: раздельные документированные и предположительные выводы, охват источника, независимость доказательств и журнал изменений.",
+      "use_case": "Для исследовательского кабинета: проверить совместимость статусов, группы происхождения свидетельств и полноту просмотренных архивных страниц с собственным доказательным досье.",
+      "license": "MIT",
+      "limitations": "Методический репозиторий, не готовая исследовательская система. Авторские примеры и заявления не являются независимым испытанием; внешние семейные материалы не проверялись и не включаются.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "agents",
+      "project": "kravtsovd/agentic-genealogy",
+      "url": "https://github.com/kravtsovd/agentic-genealogy",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "kravtsovd/agentic-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "reference",
+        "label": "Спецификации и методики",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Методика / форматы доказательных исследований"
+        }
+      },
+      "purpose": "Методика и форматы для генеалогических исследовательских агентов: раздельные документированные и предположительные выводы, охват источника, независимость доказательств и журнал изменений.",
+      "use_case": "Для исследовательского кабинета: проверить совместимость статусов, группы происхождения свидетельств и полноту просмотренных архивных страниц с собственным доказательным досье.",
+      "license": "MIT",
+      "limitations": "Методический репозиторий, не готовая исследовательская система. Авторские примеры и заявления не являются независимым испытанием; внешние семейные материалы не проверялись и не включаются.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "research",
+      "project": "origins-project/origins",
+      "url": "https://github.com/origins-project/origins",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "origins-project/origins",
+          "field": "description",
+          "excerpt": "Текстовая модель семейного дерева: Markdown с YAML для персон, семей, мест, источников и гипотез; Git для истории правок. Заявлены импорт GEDCOM и Gramps, проверка противоречий.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "origins-project/origins",
+          "field": "use_case",
+          "excerpt": "Изучить взаимосвязь источника, гипотезы и истории правок; проверить импорт и сохранность исходных фактов на искусственном наборе, не на рабочем дереве.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "origins-project/origins",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "origins-project/origins",
+          "field": "editorial_summary",
+          "excerpt": "Текстовая модель семейного дерева: Markdown с YAML для персон, семей, мест, источников и гипотез; Git для истории правок. Заявлены импорт GEDCOM и Gramps, проверка противоречий.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "origins-project/origins",
+          "field": "editorial_use_case",
+          "excerpt": "Изучить взаимосвязь источника, гипотезы и истории правок; проверить импорт и сохранность исходных фактов на искусственном наборе, не на рабочем дереве.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогическое ПО / текстовая модель и версионирование"
+        }
+      },
+      "purpose": "Текстовая модель семейного дерева: Markdown с YAML для персон, семей, мест, источников и гипотез; Git для истории правок. Заявлены импорт GEDCOM и Gramps, проверка противоречий.",
+      "use_case": "Изучить взаимосвязь источника, гипотезы и истории правок; проверить импорт и сохранность исходных фактов на искусственном наборе, не на рабочем дереве.",
+      "license": "Apache-2.0",
+      "limitations": "По документации alpha; форматы могут меняться, реальные исследования испытаны ограниченно. Не публиковать семейный корпус или чувствительные файлы в Git без отдельной политики доступа.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "origins-project/origins",
+      "url": "https://github.com/origins-project/origins",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "origins-project/origins",
+          "field": "description",
+          "excerpt": "Текстовая модель семейного дерева: Markdown с YAML для персон, семей, мест, источников и гипотез; Git для истории правок. Заявлены импорт GEDCOM и Gramps, проверка противоречий.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "origins-project/origins",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "origins-project/origins",
+          "field": "editorial_summary",
+          "excerpt": "Текстовая модель семейного дерева: Markdown с YAML для персон, семей, мест, источников и гипотез; Git для истории правок. Заявлены импорт GEDCOM и Gramps, проверка противоречий.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогическое ПО / текстовая модель и версионирование"
+        }
+      },
+      "purpose": "Текстовая модель семейного дерева: Markdown с YAML для персон, семей, мест, источников и гипотез; Git для истории правок. Заявлены импорт GEDCOM и Gramps, проверка противоречий.",
+      "use_case": "Изучить взаимосвязь источника, гипотезы и истории правок; проверить импорт и сохранность исходных фактов на искусственном наборе, не на рабочем дереве.",
+      "license": "Apache-2.0",
+      "limitations": "По документации alpha; форматы могут меняться, реальные исследования испытаны ограниченно. Не публиковать семейный корпус или чувствительные файлы в Git без отдельной политики доступа.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "resolve",
+      "project": "iand/gdate",
+      "url": "https://github.com/iand/gdate",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "iand/gdate",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Person Resolver",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека / генеалогические даты"
+        }
+      },
+      "purpose": "Парсинг и упорядочивание генеалогических дат с явными типами для точного, годового, приблизительного и неизвестного значения.",
+      "use_case": "Сопоставить модель неопределённости дат с требованиями кабинета, проверить интервалы и исторические календари на искусственных тестах; переносить принцип, не готовые выводы.",
+      "license": "Unlicense",
+      "limitations": "Библиотека на Go; применимость к русским источникам, старому и новому стилю и GEDCOM round-trip отдельно проверяется. Независимый запуск не проводился.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "На копии данных проверьте известный дубль и двух разных однофамильцев. Сравните источники и убедитесь, что ошибочное объединение можно отменить."
+    },
+    {
+      "task": "gedcom",
+      "project": "iand/gdate",
+      "url": "https://github.com/iand/gdate",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "iand/gdate",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Person Resolver",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека / генеалогические даты"
+        }
+      },
+      "purpose": "Парсинг и упорядочивание генеалогических дат с явными типами для точного, годового, приблизительного и неизвестного значения.",
+      "use_case": "Сопоставить модель неопределённости дат с требованиями кабинета, проверить интервалы и исторические календари на искусственных тестах; переносить принцип, не готовые выводы.",
+      "license": "Unlicense",
+      "limitations": "Библиотека на Go; применимость к русским источникам, старому и новому стилю и GEDCOM round-trip отдельно проверяется. Независимый запуск не проводился.",
       "test_status": "Не тестировалось",
       "russia_applicability": "Не оценено",
       "usage_context": null,
