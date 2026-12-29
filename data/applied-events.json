@@ -135,5 +135,8 @@
   "watch:2026-12-25:mattprusak/autoresearch-genealogy:main-4d399bcf1b7a": "c4838ace00424969145bed9d22db88f336f6733f3ff863e780d8fc30d9e55761",
   "watch:2026-12-25:cacack/gedcom-go:v3.29.0": "2a512f8ea7d0fee8a45b4a118e471c4ca65e02891dbd358046b7f87d2dbda00c",
   "watch:2026-12-25:geiserx/gramps-web-toolkit:v1.11.0": "02a975bb6df929cb40cfe075b8e792bac225f7cd3e3328e7864ba1f3e2afb1e6",
-  "watch:2026-12-25:gramps-project/gramps-web-api:v3.27.3": "594476f233e04bc1d022ea5de9d1db4776485e1c0ef0493a6dacde152e29fc87"
+  "watch:2026-12-25:gramps-project/gramps-web-api:v3.27.3": "594476f233e04bc1d022ea5de9d1db4776485e1c0ef0493a6dacde152e29fc87",
+  "github:kravtsovd/agentic-genealogy:a2a1d006fc7bdd021f5628303d24ea0aa382d0ef": "3d6709ccfa32abb70d4fc46f6c4cfe2eec99e6950c259ce0450e6bca053ceac2",
+  "github:origins-project/origins:d489b3d8be78ff4fd43bbf10bf6b236728103ead": "db6e205e90739ea0d6ffb6f4b3bc6cdc4bea1199777913e43132a4ea527be26d",
+  "github:iand/gdate:b65700e918b86592ef89af0be92a7b1a06f9d985": "d52c005a645dd60256961b92c746bd267b5654e37a436338bcd912680c7df457"
 }

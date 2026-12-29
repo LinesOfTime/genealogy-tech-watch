@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "Значимые изменения проектов",
+    "summary": "Утверждённые события; источники и дельты указаны в записях.",
+    "items": [
+      {
+        "repo": "kravtsovd/agentic-genealogy",
+        "priority": "P2",
+        "change": "Методика агентного генеалогического исследования с форматом реестра, журналом проверок, явным статусом доказательства и охватом просмотренного источника.",
+        "link": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/README.md",
+        "components": "Research Workspace · provenance/evidence · API/MCP/agent layer",
+        "action": "Нейтральное описание технологии по минимальным проверенным фрагментам. Не включены данные семей, сторонние материалы, установщики или ссылки на реальные семейные кейсы.",
+        "event_date": "2026-12-25",
+        "significance_reason": "Сопоставить с Autoresearch Genealogy: журнал охвата и групп независимости конкретизирует требования доказательного слоя; не дублирует готовый интерфейс или движок.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-29T09:37:59.488693+00:00",
+        "discovery_id": "github:kravtsovd/agentic-genealogy:a2a1d006fc7bdd021f5628303d24ea0aa382d0ef",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/03-evidence-and-coverage.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/docs/05-privacy.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/kravtsovd/agentic-genealogy/a2a1d006fc7bdd021f5628303d24ea0aa382d0ef/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=kravtsovd%2Fagentic-genealogy",
+        "previous_state": "На дату проверки отдельной карточки и события в main не найдено.",
+        "new_state": "Методика агентного генеалогического исследования с форматом реестра, журналом проверок, явным статусом доказательства и охватом просмотренного источника."
+      },
+      {
+        "repo": "origins-project/origins",
+        "priority": "P2",
+        "change": "Origins хранит генеалогические объекты и гипотезы в текстовых файлах Git с историей изменений.",
+        "link": "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/README.md",
+        "components": "Research Workspace · provenance/evidence · GEDCOM/data model",
+        "action": "Нейтральное описание технологии по минимальным проверенным фрагментам. Не включены данные семей, сторонние материалы, установщики или ссылки на реальные семейные кейсы.",
+        "event_date": "2026-10-21",
+        "significance_reason": "Независимая ретроспективная находка: версионирование исследовательских сущностей как читаемых файлов дополняет GEDCOM-ориентированные инструменты.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-29T09:37:59.488693+00:00",
+        "discovery_id": "github:origins-project/origins:d489b3d8be78ff4fd43bbf10bf6b236728103ead",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/origins-project/origins/d489b3d8be78ff4fd43bbf10bf6b236728103ead/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=origins-project%2Forigins",
+        "previous_state": "На дату проверки отдельной карточки и события в main не найдено.",
+        "new_state": "Origins хранит генеалогические объекты и гипотезы в текстовых файлах Git с историей изменений."
+      },
+      {
+        "repo": "iand/gdate",
+        "priority": "P3",
+        "change": "gdate — Go-библиотека разбора и упорядочивания генеалогических дат, включая неполные и приблизительные значения.",
+        "link": "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/README.md",
+        "components": "GEDCOM/data model · Person Resolver",
+        "action": "Нейтральное описание технологии по минимальным проверенным фрагментам. Не включены данные семей, сторонние материалы, установщики или ссылки на реальные семейные кейсы.",
+        "event_date": "2022-09-20",
+        "significance_reason": "Неопределённые даты важны для предотвращения ошибочных выводов о хронологии. Старый кандидат из ревизии 20 декабря после проверки первоисточника.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2026-12-29T09:37:59.488693+00:00",
+        "discovery_id": "github:iand/gdate:b65700e918b86592ef89af0be92a7b1a06f9d985",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/iand/gdate/b65700e918b86592ef89af0be92a7b1a06f9d985/UNLICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=iand%2Fgdate",
+        "previous_state": "На дату проверки отдельной карточки и события в main не найдено.",
+        "new_state": "gdate — Go-библиотека разбора и упорядочивания генеалогических дат, включая неполные и приблизительные значения."
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "Значимые изменения проектов",
     "summary": "Утверждённые события; источники и дельты указаны в записях.",
