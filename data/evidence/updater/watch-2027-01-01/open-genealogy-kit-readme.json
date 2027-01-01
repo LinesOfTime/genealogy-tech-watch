@@ -1,0 +1,6 @@
+{
+  "url": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/README.md",
+  "checked_at": "2027-01-01T09:27:39.809048+00:00",
+  "http_status": 200,
+  "content": "check a GEDCOM export for broken links, conflicting dates and missing sources\nread-only MCP server can audit GEDCOM 5.5.1 and 7.0 files"
+}

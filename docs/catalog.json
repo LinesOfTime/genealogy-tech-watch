@@ -45919,5 +45919,501 @@
       "evidence_level": null,
       "assessment_sources": []
     }
+  },
+  {
+    "name": "typhon0/stemma-genealogy",
+    "url": "https://github.com/Typhon0/stemma-genealogy",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+    "use_case": "Сопоставить с UNO: проверка области изображения до распознавания, раздельный бюджет обращений к моделям, очередь независимых прочтений.",
+    "limitations": "По документации предусмотрены MCP и интерфейс ручной проверки, но независимого запуска нет; качество распознавания кириллицы не доказано.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-30",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:typhon0/stemma-genealogy:c2f66ef0205a9ccae4a64a114fe484026bdd537f",
+        "date": "2026-12-30",
+        "change": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+        "previous_state": "Отдельной карточки и зарегистрированного события в актуальном каталоге нет.",
+        "new_state": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+        "significance_reason": "Сопоставить с UNO: проверка области изображения до распознавания, раздельный бюджет обращений к моделям, очередь независимых прочтений.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены существование репозитория, дата коммита, документация и файл лицензии кода.",
+          "author_claims": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+          "independent_testing": "Не проводилось; качество, надёжность и полнота требуют отдельного пилота."
+        },
+        "risks": [
+          "По документации предусмотрены MCP и интерфейс ручной проверки, но независимого запуска нет; качество распознавания кириллицы не доказано."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2027-01-01T09:30:15.211447+00:00",
+        "reviewed_content_hash": "b399c53b392eb8cc008708c608943581400d0cfd26a811d53bf7e9c5ae66a2b9"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Research Workspace",
+      "OCR/HTR",
+      "provenance/evidence",
+      "API/MCP/agent layer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/LICENSE"
+        }
+      ],
+      "discovery_id": "github:typhon0/stemma-genealogy:c2f66ef0205a9ccae4a64a114fe484026bdd537f",
+      "reviewed_content_hash": "b399c53b392eb8cc008708c608943581400d0cfd26a811d53bf7e9c5ae66a2b9",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Индексатор / исследовательский кабинет",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2027-01-01",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2027-01-01T09:30:15.211447+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/README.md",
+            "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "starvy/pramen",
+    "url": "https://github.com/starvy/pramen",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+    "use_case": "Проверить для кабинета журнал полноты поиска, координацию агентов и связь текстового чтения с участком записи; сравнить с собственным досье.",
+    "limitations": "Ранняя стадия до 1.0; интерфейсы могут меняться. По документации однокомпьютерный режим; качество GEDCOM round-trip и многопользовательских конфликтов не проверено.",
+    "license": "Apache-2.0",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-29",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:starvy/pramen:d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b",
+        "date": "2026-12-29",
+        "change": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+        "previous_state": "Отдельной карточки и зарегистрированного события в актуальном каталоге нет.",
+        "new_state": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+        "significance_reason": "Проверить для кабинета журнал полноты поиска, координацию агентов и связь текстового чтения с участком записи; сравнить с собственным досье.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены существование репозитория, дата коммита, документация и файл лицензии кода.",
+          "author_claims": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+          "independent_testing": "Не проводилось; качество, надёжность и полнота требуют отдельного пилота."
+        },
+        "risks": [
+          "Ранняя стадия до 1.0; интерфейсы могут меняться. По документации однокомпьютерный режим; качество GEDCOM round-trip и многопользовательских конфликтов не проверено."
+        ],
+        "license": "Apache-2.0",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2027-01-01T09:30:15.211447+00:00",
+        "reviewed_content_hash": "201511eff06ef2e8baf160db2a720c40a2e75e053747ff855e57bf8ff5f7920d"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Research Workspace",
+      "provenance/evidence",
+      "GEDCOM/data model",
+      "API/MCP/agent layer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/LICENSE"
+        }
+      ],
+      "discovery_id": "github:starvy/pramen:d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b",
+      "reviewed_content_hash": "201511eff06ef2e8baf160db2a720c40a2e75e053747ff855e57bf8ff5f7920d",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Генеалогический исследовательский кабинет",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2027-01-01",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2027-01-01T09:30:15.211447+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/README.md",
+            "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "basiliksys/lineage-kit",
+    "url": "https://github.com/Basiliksys/lineage-kit",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+    "use_case": "Сравнить с импортом из UNO и кабинетом: допуск предложений только после проверки, контроль точных архивных шифров, отдельный публичный экспорт.",
+    "limitations": "Заявления о полноте сохранения и фильтрации частных данных не проверены. Архивные документы и внешние корпуса не лицензируются автоматически кодовой лицензией.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P1",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2026-12-31",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:basiliksys/lineage-kit:0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4",
+        "date": "2026-12-31",
+        "change": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+        "previous_state": "Отдельной карточки и зарегистрированного события в актуальном каталоге нет.",
+        "new_state": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+        "significance_reason": "Сравнить с импортом из UNO и кабинетом: допуск предложений только после проверки, контроль точных архивных шифров, отдельный публичный экспорт.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены существование репозитория, дата коммита, документация и файл лицензии кода.",
+          "author_claims": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+          "independent_testing": "Не проводилось; качество, надёжность и полнота требуют отдельного пилота."
+        },
+        "risks": [
+          "Заявления о полноте сохранения и фильтрации частных данных не проверены. Архивные документы и внешние корпуса не лицензируются автоматически кодовой лицензией."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2027-01-01T09:30:15.211447+00:00",
+        "reviewed_content_hash": "2edcc718c7a865b1b3e1aea0667be63eb2f897569f8b60f6e7f5ccf17e8526ab"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "Research Workspace",
+      "provenance/evidence",
+      "GEDCOM/data model",
+      "API/MCP/agent layer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/LICENSE"
+        }
+      ],
+      "discovery_id": "github:basiliksys/lineage-kit:0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4",
+      "reviewed_content_hash": "2edcc718c7a865b1b3e1aea0667be63eb2f897569f8b60f6e7f5ccf17e8526ab",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Генеалогическое ПО / шлюз доказательств",
+    "preliminary_priority": "P1",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2027-01-01",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2027-01-01T09:30:15.211447+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/README.md",
+            "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
+  },
+  {
+    "name": "paraproservices/open-genealogy-kit",
+    "url": "https://github.com/ParaProServices/open-genealogy-kit",
+    "section": "Новые исследования / GitHub Watch",
+    "description": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+    "use_case": "Сопоставить с валидатором кабинета на искусственном дереве; проверить раздельное представление ошибок, предупреждений и пробелов в доказательствах.",
+    "limitations": "Независимый запуск не проводился. Автоматический аудит не подтверждает родство; качество сохранения расширений GEDCOM и приватного экспорта требует проверки.",
+    "license": "MIT",
+    "license_status": "См. источники события; независимая проверка не заявлена",
+    "priority": "P2",
+    "priority_original": "Не оценён",
+    "verification": "Редакционная проверка источников события; см. историю",
+    "verified_at": "2027-01-01",
+    "test_status": "Не тестировалось",
+    "source": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/README.md",
+    "status": "Дополнение из GitHub Watch",
+    "history": [
+      {
+        "discovery_id": "github:paraproservices/open-genealogy-kit:b57b7b12689add749863f3268ee9ca36ac6e8860",
+        "date": "2027-01-01",
+        "change": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+        "previous_state": "Отдельной карточки и зарегистрированного события в актуальном каталоге нет.",
+        "new_state": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+        "significance_reason": "Сопоставить с валидатором кабинета на искусственном дереве; проверить раздельное представление ошибок, предупреждений и пробелов в доказательствах.",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/LICENSE"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/README.md",
+        "claims_vs_verified": {
+          "verified": "Проверены существование репозитория, дата коммита, документация и файл лицензии кода.",
+          "author_claims": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+          "independent_testing": "Не проводилось; качество, надёжность и полнота требуют отдельного пилота."
+        },
+        "risks": [
+          "Независимый запуск не проводился. Автоматический аудит не подтверждает родство; качество сохранения расширений GEDCOM и приватного экспорта требует проверки."
+        ],
+        "license": "MIT",
+        "license_evidence": [
+          "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/LICENSE"
+        ],
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2027-01-01T09:30:15.211447+00:00",
+        "reviewed_content_hash": "be64e8f751ce81b78c9ac176aa42d65214de396415914d12aaa92c8b9b73046a"
+      }
+    ],
+    "origin": "GitHub Watch",
+    "components": [
+      "GEDCOM/data model",
+      "Research Workspace",
+      "provenance/evidence",
+      "API/MCP/agent layer"
+    ],
+    "catalog_profile_provenance": {
+      "previous_values": {
+        "description": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+        "use_case": "Не оценено",
+        "limitations": "Не оценено",
+        "project_type": null
+      },
+      "source_urls": [
+        {
+          "type": "README",
+          "url": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/README.md"
+        },
+        {
+          "type": "documentation",
+          "url": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/LICENSE"
+        }
+      ],
+      "discovery_id": "github:paraproservices/open-genealogy-kit:b57b7b12689add749863f3268ee9ca36ac6e8860",
+      "reviewed_content_hash": "be64e8f751ce81b78c9ac176aa42d65214de396415914d12aaa92c8b9b73046a",
+      "basis": "Редакционное описание по первоисточникам; не независимое испытание"
+    },
+    "project_type": "Библиотека / аудит GEDCOM",
+    "preliminary_priority": "P2",
+    "russia_applicability": {
+      "rating": "Не оценено",
+      "original_line": null,
+      "source": null,
+      "basis": "Нет оценки в путеводителе"
+    },
+    "classification": {
+      "version": 1,
+      "primary_type": "unknown",
+      "type_label": "Не определено",
+      "domains": [],
+      "domain_labels": [],
+      "origin": "unknown",
+      "origin_label": "Не установлено",
+      "original_section": "Новые исследования / GitHub Watch",
+      "sources": [],
+      "reason": "Новая запись ожидает редакционной классификации."
+    },
+    "assessment_currency": {
+      "status": "insufficient",
+      "label": "Недостаточно данных",
+      "reason": "Утверждённая практическая оценка отсутствует.",
+      "assessment_approved_at": null,
+      "assessment_reviewed_on": null,
+      "last_substantive_source_check": "2027-01-01",
+      "reviewed_at": null,
+      "sources": [
+        {
+          "checked_at": "2027-01-01T09:30:15.211447+00:00",
+          "kind": "watch_source_review",
+          "urls": [
+            "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/README.md",
+            "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/LICENSE"
+          ]
+        }
+      ],
+      "pending_proposal": null,
+      "evidence_level": null,
+      "assessment_sources": []
+    }
   }
 ]

@@ -1,5 +1,120 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Значимые изменения проектов",
+    "summary": "Утверждённые события; источники и дельты указаны в записях.",
+    "items": [
+      {
+        "repo": "typhon0/stemma-genealogy",
+        "priority": "P1",
+        "change": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+        "link": "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/README.md",
+        "components": "Research Workspace · OCR/HTR · provenance/evidence · API/MCP/agent layer",
+        "action": "Новая предметная технология с ясной лицензией кода; только нейтральное описание и ссылки, без сторонних данных.",
+        "event_date": "2026-12-30",
+        "significance_reason": "Сопоставить с UNO: проверка области изображения до распознавания, раздельный бюджет обращений к моделям, очередь независимых прочтений.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2027-01-01T09:30:15.211447+00:00",
+        "discovery_id": "github:typhon0/stemma-genealogy:c2f66ef0205a9ccae4a64a114fe484026bdd537f",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=typhon0%2Fstemma-genealogy",
+        "previous_state": "Отдельной карточки и зарегистрированного события в актуальном каталоге нет.",
+        "new_state": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов."
+      },
+      {
+        "repo": "starvy/pramen",
+        "priority": "P1",
+        "change": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+        "link": "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/README.md",
+        "components": "Research Workspace · provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+        "action": "Новая предметная технология с ясной лицензией кода; только нейтральное описание и ссылки, без сторонних данных.",
+        "event_date": "2026-12-29",
+        "significance_reason": "Проверить для кабинета журнал полноты поиска, координацию агентов и связь текстового чтения с участком записи; сравнить с собственным досье.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2027-01-01T09:30:15.211447+00:00",
+        "discovery_id": "github:starvy/pramen:d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=starvy%2Fpramen",
+        "previous_state": "Отдельной карточки и зарегистрированного события в актуальном каталоге нет.",
+        "new_state": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок."
+      },
+      {
+        "repo": "basiliksys/lineage-kit",
+        "priority": "P1",
+        "change": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+        "link": "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/README.md",
+        "components": "Research Workspace · provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+        "action": "Новая предметная технология с ясной лицензией кода; только нейтральное описание и ссылки, без сторонних данных.",
+        "event_date": "2026-12-31",
+        "significance_reason": "Сравнить с импортом из UNO и кабинетом: допуск предложений только после проверки, контроль точных архивных шифров, отдельный публичный экспорт.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2027-01-01T09:30:15.211447+00:00",
+        "discovery_id": "github:basiliksys/lineage-kit:0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=basiliksys%2Flineage-kit",
+        "previous_state": "Отдельной карточки и зарегистрированного события в актуальном каталоге нет.",
+        "new_state": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM."
+      },
+      {
+        "repo": "paraproservices/open-genealogy-kit",
+        "priority": "P2",
+        "change": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+        "link": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/README.md",
+        "components": "GEDCOM/data model · Research Workspace · provenance/evidence · API/MCP/agent layer",
+        "action": "Новая предметная технология с ясной лицензией кода; только нейтральное описание и ссылки, без сторонних данных.",
+        "event_date": "2027-01-01",
+        "significance_reason": "Сопоставить с валидатором кабинета на искусственном дереве; проверить раздельное представление ошибок, предупреждений и пробелов в доказательствах.",
+        "review_status": "approved",
+        "reviewer": "GitHub @LinesOfTime",
+        "reviewed_at": "2027-01-01T09:30:15.211447+00:00",
+        "discovery_id": "github:paraproservices/open-genealogy-kit:b57b7b12689add749863f3268ee9ca36ac6e8860",
+        "source_urls": [
+          {
+            "type": "README",
+            "url": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/README.md"
+          },
+          {
+            "type": "documentation",
+            "url": "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/LICENSE"
+          }
+        ],
+        "research_link": "project.html?repo=paraproservices%2Fopen-genealogy-kit",
+        "previous_state": "Отдельной карточки и зарегистрированного события в актуальном каталоге нет.",
+        "new_state": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения."
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "title": "Значимые изменения проектов",
     "summary": "Утверждённые события; источники и дельты указаны в записях.",
