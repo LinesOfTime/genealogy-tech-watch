@@ -2,18 +2,18 @@
   "version": 1,
   "method": "Практический выбор по задаче и роли; аудит сохранённых оценок, без новых баллов и утверждений",
   "counts": {
-    "total": 263,
+    "total": 267,
     "priorities": {
       "P3": 6,
-      "P2": 107,
-      "P1": 102,
+      "P2": 108,
+      "P1": 105,
       "Не оценён": 48
     },
     "states": {
       "reference_issue": 5,
       "missing": 33,
       "changed": 0,
-      "triaged": 45,
+      "triaged": 49,
       "proposed": 0,
       "approved": 0,
       "practical_approved": 180
@@ -25,7 +25,7 @@
       "P3": 19
     },
     "p1_e0": 46,
-    "missing_evaluations": 88,
+    "missing_evaluations": 92,
     "independent_reports": 0
   },
   "states": {
@@ -25994,6 +25994,234 @@
       "integration_effort": null,
       "reviewed_at": null,
       "latest_source_review": "2026-12-29",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "typhon0/stemma-genealogy",
+      "url": "https://github.com/Typhon0/stemma-genealogy",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2027-01-01",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2027-01-01T09:30:15.211447+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/README.md",
+              "https://raw.githubusercontent.com/Typhon0/stemma-genealogy/c2f66ef0205a9ccae4a64a114fe484026bdd537f/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Индексатор / исследовательский кабинет"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2027-01-01",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "starvy/pramen",
+      "url": "https://github.com/starvy/pramen",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2027-01-01",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2027-01-01T09:30:15.211447+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/README.md",
+              "https://raw.githubusercontent.com/starvy/pramen/d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогический исследовательский кабинет"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2027-01-01",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "basiliksys/lineage-kit",
+      "url": "https://github.com/Basiliksys/lineage-kit",
+      "legacy_priority": "P1",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2027-01-01",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2027-01-01T09:30:15.211447+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/README.md",
+              "https://raw.githubusercontent.com/Basiliksys/lineage-kit/0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогическое ПО / шлюз доказательств"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2027-01-01",
+      "rationale": "Обоснование оценки отсутствует.",
+      "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
+      "source_urls": [],
+      "flags": [],
+      "independent_report": null,
+      "evaluation_status": null,
+      "practical_proposal": null
+    },
+    {
+      "project": "paraproservices/open-genealogy-kit",
+      "url": "https://github.com/ParaProServices/open-genealogy-kit",
+      "legacy_priority": "P2",
+      "classification": {
+        "type_label": "Не определено"
+      },
+      "assessment_currency": {
+        "status": "insufficient",
+        "label": "Недостаточно данных",
+        "reason": "Утверждённая практическая оценка отсутствует.",
+        "assessment_approved_at": null,
+        "assessment_reviewed_on": null,
+        "last_substantive_source_check": "2027-01-01",
+        "reviewed_at": null,
+        "sources": [
+          {
+            "checked_at": "2027-01-01T09:30:15.211447+00:00",
+            "kind": "watch_source_review",
+            "urls": [
+              "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/README.md",
+              "https://raw.githubusercontent.com/ParaProServices/open-genealogy-kit/b57b7b12689add749863f3268ee9ca36ac6e8860/LICENSE"
+            ]
+          }
+        ],
+        "pending_proposal": null,
+        "evidence_level": null,
+        "assessment_sources": []
+      },
+      "practical_priority": null,
+      "priority_original": "Не оценён",
+      "state": "triaged",
+      "legacy_state": "triaged",
+      "state_label": "Только каталожный триаж",
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека / аудит GEDCOM"
+        }
+      },
+      "evidence_level": null,
+      "maturity": null,
+      "license_state": null,
+      "integration_effort": null,
+      "reviewed_at": null,
+      "latest_source_review": "2027-01-01",
       "rationale": "Обоснование оценки отсутствует.",
       "next_action": "Проверить первоисточник, конкретный сценарий, вход и результат. Сохранённая метка не обоснована повторной оценкой.",
       "source_urls": [],

@@ -138,5 +138,9 @@
   "watch:2026-12-25:gramps-project/gramps-web-api:v3.27.3": "594476f233e04bc1d022ea5de9d1db4776485e1c0ef0493a6dacde152e29fc87",
   "github:kravtsovd/agentic-genealogy:a2a1d006fc7bdd021f5628303d24ea0aa382d0ef": "3d6709ccfa32abb70d4fc46f6c4cfe2eec99e6950c259ce0450e6bca053ceac2",
   "github:origins-project/origins:d489b3d8be78ff4fd43bbf10bf6b236728103ead": "db6e205e90739ea0d6ffb6f4b3bc6cdc4bea1199777913e43132a4ea527be26d",
-  "github:iand/gdate:b65700e918b86592ef89af0be92a7b1a06f9d985": "d52c005a645dd60256961b92c746bd267b5654e37a436338bcd912680c7df457"
+  "github:iand/gdate:b65700e918b86592ef89af0be92a7b1a06f9d985": "d52c005a645dd60256961b92c746bd267b5654e37a436338bcd912680c7df457",
+  "github:typhon0/stemma-genealogy:c2f66ef0205a9ccae4a64a114fe484026bdd537f": "b399c53b392eb8cc008708c608943581400d0cfd26a811d53bf7e9c5ae66a2b9",
+  "github:starvy/pramen:d7aa1e57ec4e407d711a77f1f6b3c59a94e6176b": "201511eff06ef2e8baf160db2a720c40a2e75e053747ff855e57bf8ff5f7920d",
+  "github:basiliksys/lineage-kit:0852bcec0bdc8ea7f3c042ba222b18f263b0a3e4": "2edcc718c7a865b1b3e1aea0667be63eb2f897569f8b60f6e7f5ccf17e8526ab",
+  "github:paraproservices/open-genealogy-kit:b57b7b12689add749863f3268ee9ca36ac6e8860": "be64e8f751ce81b78c9ac176aa42d65214de396415914d12aaa92c8b9b73046a"
 }

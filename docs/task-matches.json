@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "Лексическое соответствие существующим редакционным полям; не испытание и не рейтинг качества",
-  "source_hash": "c886796e7684a67831f56be506871d506538698e9c58edecb9adbd2d455e784c",
+  "source_hash": "79665233ba6f38ecbd8f40e7b05ea955f105cd1f378a47f7ff95662ec44a595e",
   "tasks": [
     {
       "id": "transcribe",
@@ -22975,6 +22975,500 @@
       "russia_applicability": "Не оценено",
       "usage_context": null,
       "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "transcribe",
+      "project": "typhon0/stemma-genealogy",
+      "url": "https://github.com/Typhon0/stemma-genealogy",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "typhon0/stemma-genealogy",
+          "field": "use_case",
+          "excerpt": "Сопоставить с UNO: проверка области изображения до распознавания, раздельный бюджет обращений к моделям, очередь независимых прочтений.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "typhon0/stemma-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · OCR/HTR · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "typhon0/stemma-genealogy",
+          "field": "editorial_use_case",
+          "excerpt": "Сопоставить с UNO: проверка области изображения до распознавания, раздельный бюджет обращений к моделям, очередь независимых прочтений.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Индексатор / исследовательский кабинет"
+        }
+      },
+      "purpose": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+      "use_case": "Сопоставить с UNO: проверка области изображения до распознавания, раздельный бюджет обращений к моделям, очередь независимых прочтений.",
+      "license": "MIT",
+      "limitations": "По документации предусмотрены MCP и интерфейс ручной проверки, но независимого запуска нет; качество распознавания кириллицы не доказано.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Возьмите страницу с известной расшифровкой. Сравните ошибки имён, дат и порядок строк; сохраните оригинал рядом с результатом."
+    },
+    {
+      "task": "research",
+      "project": "typhon0/stemma-genealogy",
+      "url": "https://github.com/Typhon0/stemma-genealogy",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "typhon0/stemma-genealogy",
+          "field": "description",
+          "excerpt": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "typhon0/stemma-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · OCR/HTR · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "typhon0/stemma-genealogy",
+          "field": "editorial_summary",
+          "excerpt": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Индексатор / исследовательский кабинет"
+        }
+      },
+      "purpose": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+      "use_case": "Сопоставить с UNO: проверка области изображения до распознавания, раздельный бюджет обращений к моделям, очередь независимых прочтений.",
+      "license": "MIT",
+      "limitations": "По документации предусмотрены MCP и интерфейс ручной проверки, но независимого запуска нет; качество распознавания кириллицы не доказано.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "agents",
+      "project": "typhon0/stemma-genealogy",
+      "url": "https://github.com/Typhon0/stemma-genealogy",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "typhon0/stemma-genealogy",
+          "field": "components",
+          "excerpt": "Research Workspace · OCR/HTR · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Индексатор / исследовательский кабинет"
+        }
+      },
+      "purpose": "Рамочный инструмент с журналом доказательств, локаторами и хешами, отдельным чтением рукописей и ручным разрешением конкурирующих вариантов.",
+      "use_case": "Сопоставить с UNO: проверка области изображения до распознавания, раздельный бюджет обращений к моделям, очередь независимых прочтений.",
+      "license": "MIT",
+      "limitations": "По документации предусмотрены MCP и интерфейс ручной проверки, но независимого запуска нет; качество распознавания кириллицы не доказано.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "research",
+      "project": "starvy/pramen",
+      "url": "https://github.com/starvy/pramen",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "starvy/pramen",
+          "field": "description",
+          "excerpt": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "starvy/pramen",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "starvy/pramen",
+          "field": "editorial_summary",
+          "excerpt": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогический исследовательский кабинет"
+        }
+      },
+      "purpose": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+      "use_case": "Проверить для кабинета журнал полноты поиска, координацию агентов и связь текстового чтения с участком записи; сравнить с собственным досье.",
+      "license": "Apache-2.0",
+      "limitations": "Ранняя стадия до 1.0; интерфейсы могут меняться. По документации однокомпьютерный режим; качество GEDCOM round-trip и многопользовательских конфликтов не проверено.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "starvy/pramen",
+      "url": "https://github.com/starvy/pramen",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "starvy/pramen",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогический исследовательский кабинет"
+        }
+      },
+      "purpose": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+      "use_case": "Проверить для кабинета журнал полноты поиска, координацию агентов и связь текстового чтения с участком записи; сравнить с собственным досье.",
+      "license": "Apache-2.0",
+      "limitations": "Ранняя стадия до 1.0; интерфейсы могут меняться. По документации однокомпьютерный режим; качество GEDCOM round-trip и многопользовательских конфликтов не проверено.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "agents",
+      "project": "starvy/pramen",
+      "url": "https://github.com/starvy/pramen",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "starvy/pramen",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогический исследовательский кабинет"
+        }
+      },
+      "purpose": "Локальный кабинет для совместной работы исследовательских агентов: источник и локатор, конкурирующие гипотезы, отрицательные поиски, резервирование задач и история правок.",
+      "use_case": "Проверить для кабинета журнал полноты поиска, координацию агентов и связь текстового чтения с участком записи; сравнить с собственным досье.",
+      "license": "Apache-2.0",
+      "limitations": "Ранняя стадия до 1.0; интерфейсы могут меняться. По документации однокомпьютерный режим; качество GEDCOM round-trip и многопользовательских конфликтов не проверено.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "research",
+      "project": "basiliksys/lineage-kit",
+      "url": "https://github.com/Basiliksys/lineage-kit",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "basiliksys/lineage-kit",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогическое ПО / шлюз доказательств"
+        }
+      },
+      "purpose": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+      "use_case": "Сравнить с импортом из UNO и кабинетом: допуск предложений только после проверки, контроль точных архивных шифров, отдельный публичный экспорт.",
+      "license": "MIT",
+      "limitations": "Заявления о полноте сохранения и фильтрации частных данных не проверены. Архивные документы и внешние корпуса не лицензируются автоматически кодовой лицензией.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "basiliksys/lineage-kit",
+      "url": "https://github.com/Basiliksys/lineage-kit",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "basiliksys/lineage-kit",
+          "field": "description",
+          "excerpt": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "basiliksys/lineage-kit",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "basiliksys/lineage-kit",
+          "field": "editorial_summary",
+          "excerpt": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогическое ПО / шлюз доказательств"
+        }
+      },
+      "purpose": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+      "use_case": "Сравнить с импортом из UNO и кабинетом: допуск предложений только после проверки, контроль точных архивных шифров, отдельный публичный экспорт.",
+      "license": "MIT",
+      "limitations": "Заявления о полноте сохранения и фильтрации частных данных не проверены. Архивные документы и внешние корпуса не лицензируются автоматически кодовой лицензией.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "agents",
+      "project": "basiliksys/lineage-kit",
+      "url": "https://github.com/Basiliksys/lineage-kit",
+      "status": "candidate",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "basiliksys/lineage-kit",
+          "field": "components",
+          "excerpt": "Research Workspace · provenance/evidence · GEDCOM/data model · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "unknown",
+        "label": "Роль требует уточнения",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Генеалогическое ПО / шлюз доказательств"
+        }
+      },
+      "purpose": "Локальное рабочее пространство для украинских и восточноевропейских источников: журнал свидетельств, промежуточные кандидаты, проверка и отдельное принятие изменений GEDCOM.",
+      "use_case": "Сравнить с импортом из UNO и кабинетом: допуск предложений только после проверки, контроль точных архивных шифров, отдельный публичный экспорт.",
+      "license": "MIT",
+      "limitations": "Заявления о полноте сохранения и фильтрации частных данных не проверены. Архивные документы и внешние корпуса не лицензируются автоматически кодовой лицензией.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
+    },
+    {
+      "task": "research",
+      "project": "paraproservices/open-genealogy-kit",
+      "url": "https://github.com/ParaProServices/open-genealogy-kit",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "paraproservices/open-genealogy-kit",
+          "field": "use_case",
+          "excerpt": "Сопоставить с валидатором кабинета на искусственном дереве; проверить раздельное представление ошибок, предупреждений и пробелов в доказательствах.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "paraproservices/open-genealogy-kit",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Research Workspace · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "paraproservices/open-genealogy-kit",
+          "field": "editorial_use_case",
+          "excerpt": "Сопоставить с валидатором кабинета на искусственном дереве; проверить раздельное представление ошибок, предупреждений и пробелов в доказательствах.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека / аудит GEDCOM"
+        }
+      },
+      "purpose": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+      "use_case": "Сопоставить с валидатором кабинета на искусственном дереве; проверить раздельное представление ошибок, предупреждений и пробелов в доказательствах.",
+      "license": "MIT",
+      "limitations": "Независимый запуск не проводился. Автоматический аудит не подтверждает родство; качество сохранения расширений GEDCOM и приватного экспорта требует проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Проследите одно утверждение до документа и страницы. Проверьте, что цитата, гипотеза, исправление и противоречащие сведения сохраняются раздельно."
+    },
+    {
+      "task": "gedcom",
+      "project": "paraproservices/open-genealogy-kit",
+      "url": "https://github.com/ParaProServices/open-genealogy-kit",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "paraproservices/open-genealogy-kit",
+          "field": "description",
+          "excerpt": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "paraproservices/open-genealogy-kit",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Research Workspace · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "paraproservices/open-genealogy-kit",
+          "field": "editorial_summary",
+          "excerpt": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека / аудит GEDCOM"
+        }
+      },
+      "purpose": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+      "use_case": "Сопоставить с валидатором кабинета на искусственном дереве; проверить раздельное представление ошибок, предупреждений и пробелов в доказательствах.",
+      "license": "MIT",
+      "limitations": "Независимый запуск не проводился. Автоматический аудит не подтверждает родство; качество сохранения расширений GEDCOM и приватного экспорта требует проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Используйте копию GEDCOM. Сравните до и после количество людей, связи, даты, ссылки на источники и неподдержанные поля; сохраните исходный файл."
+    },
+    {
+      "task": "agents",
+      "project": "paraproservices/open-genealogy-kit",
+      "url": "https://github.com/ParaProServices/open-genealogy-kit",
+      "status": "editorial",
+      "evidence": [
+        {
+          "file": "catalog.json",
+          "key": "paraproservices/open-genealogy-kit",
+          "field": "description",
+          "excerpt": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+          "basis": "Редакционное описание/сценарий"
+        },
+        {
+          "file": "catalog.json",
+          "key": "paraproservices/open-genealogy-kit",
+          "field": "components",
+          "excerpt": "GEDCOM/data model · Research Workspace · provenance/evidence · API/MCP/agent layer",
+          "basis": "Компонент каталога"
+        },
+        {
+          "file": "docs/research.json",
+          "key": "paraproservices/open-genealogy-kit",
+          "field": "editorial_summary",
+          "excerpt": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+          "basis": "Редакционное описание/сценарий"
+        }
+      ],
+      "practical_priority": null,
+      "role": {
+        "id": "tool",
+        "label": "Инструменты и библиотеки",
+        "source": {
+          "file": "docs/research.json",
+          "field": "project_type",
+          "excerpt": "Библиотека / аудит GEDCOM"
+        }
+      },
+      "purpose": "Локальный анализ экспорта GEDCOM: предупреждения о битых связях, конфликтующих датах и недостающих источниках, автономный HTML-атлас и интерфейс MCP только для чтения.",
+      "use_case": "Сопоставить с валидатором кабинета на искусственном дереве; проверить раздельное представление ошибок, предупреждений и пробелов в доказательствах.",
+      "license": "MIT",
+      "limitations": "Независимый запуск не проводился. Автоматический аудит не подтверждает родство; качество сохранения расширений GEDCOM и приватного экспорта требует проверки.",
+      "test_status": "Не тестировалось",
+      "russia_applicability": "Не оценено",
+      "usage_context": null,
+      "next_check": "Начните с чтения одной записи на тестовых данных. Перед записью проверьте права, подтверждение изменения, резервную копию и способ восстановления."
     }
   ]
 }
